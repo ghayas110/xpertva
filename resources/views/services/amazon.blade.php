@@ -59,6 +59,7 @@
                     Six disciplines inside one Seller Central account, worked by operators who have run
                     accounts of their own. No reselling to a third agency.
                 </p>
+                @include('site.updated')
                 <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
                     <button type="button" class="btn btn--primary" data-open="consult">
                         Book a consultation
@@ -85,7 +86,7 @@
             </li>
             <li data-anim data-anim-delay="0.16">
                 <p class="stat__value"><span data-count="500" data-suffix="+">500+</span></p>
-                <p class="stat__label">Brands supported since we opened in 2017</p>
+                <p class="stat__label">Brands supported since we opened in 2011</p>
             </li>
             <li data-anim data-anim-delay="0.24">
                 <p class="stat__value"><span data-count="98" data-suffix="%">98%</span></p>

@@ -71,6 +71,7 @@
                     A dedicated Amazon virtual assistant who already knows Seller Central, working your
                     account every business day so you can get back to running the business.
                 </p>
+                @include('site.updated')
                 <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
                     <button type="button" class="btn btn--primary" data-open="consult">
                         Hire an Amazon VA

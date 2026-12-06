@@ -58,6 +58,7 @@
             <p class="lede mb-3">
                 Data-driven Amazon keyword research using Helium 10, Brand Analytics Search Query Performance, and DataDive, mapped to your listings, backend search terms, and PPC campaigns to rank higher in Amazon's A10 algorithm.
             </p>
+            @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>

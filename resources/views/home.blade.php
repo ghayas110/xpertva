@@ -5,7 +5,7 @@
      would keep ranking the stronger homepage for a query it answers worse.
      The hero links to that page with the phrase as its anchor instead. --}}
 @section('title', 'Amazon, Shopify & Walmart Marketplace Management | XpertVA')
-@section('meta_description', 'XpertVA runs Amazon, Shopify, Walmart and eBay accounts for eCommerce brands: listings, PPC, account health and creative, by in-house operators since 2017.')
+@section('meta_description', 'XpertVA runs Amazon, Shopify, Walmart and eBay accounts for eCommerce brands: listings, PPC, account health and creative, by in-house operators since 2011.')
 
 @push('head')
 <link rel="canonical" href="{{ url('/') }}">
@@ -113,7 +113,7 @@
             </li>
             <li data-anim data-anim-delay="0.16">
                 <p class="stat__value"><span data-count="500" data-suffix="+">500+</span></p>
-                <p class="stat__label">Brands supported since we opened in 2017</p>
+                <p class="stat__label">Brands supported since we opened in 2011</p>
             </li>
             <li data-anim data-anim-delay="0.24">
                 <p class="stat__value"><span data-count="98" data-suffix="%">98%</span></p>

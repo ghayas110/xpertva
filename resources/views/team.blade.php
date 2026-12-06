@@ -1,14 +1,14 @@
 @extends('layouts.site')
 
 @section('title', 'About XpertVA: The Team Behind Your Marketplace')
-@section('meta_description', 'Learn about XpertVA, founded in 2017, 9+ years helping eCommerce sellers on Amazon, Shopify, eBay, and Walmart. Meet our leadership team in Englishtown, NJ.')
+@section('meta_description', 'Learn about XpertVA, founded in 2011, 15 years helping eCommerce sellers on Amazon, Shopify, eBay, and Walmart. Meet our leadership team in Englishtown, NJ.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
 <link rel="canonical" href="{{ url('/team') }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="About XpertVA">
-<meta property="og:description" content="Founded 2017 in Englishtown, New Jersey. We run marketplace operations for eCommerce brands.">
+<meta property="og:description" content="Founded 2011 in Englishtown, New Jersey. We run marketplace operations for eCommerce brands.">
 <meta property="og:url" content="{{ url('/team') }}">
 <meta property="og:image" content="{{ asset('assets/photos/team-workshop.jpg') }}">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,10 +20,10 @@
     <x-img class="phead__bg" src="{{ asset('assets/photos/team-workshop.jpg') }}" alt="A working session mapping account priorities across a wall of notes." fetchpriority="high" decoding="async" />
     <div class="wrap">
         <div class="phead__grid">
-            <h1 class="display">Nine years of<br>other people's<br>catalogues.</h1>
+            <h1 class="display">Fifteen years of<br>other people's<br>catalogues.</h1>
             <div>
                 <p class="lede">
-                    XpertVA started in 2017 in Englishtown, New Jersey, doing the marketplace work
+                    XpertVA started in 2011 in Englishtown, New Jersey, doing the marketplace work
                     founders could not get to. That is still the job.
                 </p>
                 <div class="mt-3">
@@ -42,7 +42,7 @@
         <ul class="stats">
             <li data-anim>
                 <p class="stat__value"><span data-count="500" data-suffix="+">500+</span></p>
-                <p class="stat__label">Brands supported since we opened in 2017</p>
+                <p class="stat__label">Brands supported since we opened in 2011</p>
             </li>
             <li data-anim data-anim-delay="0.08">
                 <p class="stat__value"><span data-count="100" data-suffix="+">100+</span></p>

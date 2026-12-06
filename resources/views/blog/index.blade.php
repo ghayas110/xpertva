@@ -5,6 +5,13 @@
 
 @push('head')
 <link rel="canonical" href="{{ url('/blog') }}">
+{{-- Filtered and searched views are for visitors, not the index: their
+     content is a subset of /blog. noindex,follow keeps the posts they link
+     to discoverable while keeping hundreds of filter combinations out of
+     Google. Plain /blog and its pages (?page=2) stay indexable. --}}
+@if (request()->filled('q') || request()->filled('category'))
+<meta name="robots" content="noindex, follow">
+@endif
 <meta property="og:type" content="website">
 <meta property="og:title" content="Blog & Insights | XpertVA">
 <meta property="og:description" content="Playbooks, case studies, and expert insights for Amazon, eBay, Shopify, and Walmart sellers.">
@@ -15,49 +22,61 @@
 
 @section('content')
 
-<section class="phead">
+{{-- Header: the heading and the tools to find an article sit together, so
+     the page opens with something to do rather than a block of empty space.
+     The old two-column grid put "Writing" alone on the left and squeezed the
+     heading into the narrow right column, four lines tall. --}}
+<section class="phead bloghead">
     <div class="wrap">
-        <div class="phead__grid">
-            <p class="eyebrow">Writing</p>
-            <h1 class="display">Amazon and eCommerce Growth Insights</h1>
+        <div class="bloghead__grid">
             <div>
+                <p class="eyebrow mb-2">The XpertVA blog</p>
+                <h1 class="display display--sm">Amazon and eCommerce Growth Insights</h1>
+            </div>
+            <div class="bloghead__side">
                 <p class="lede">
-                    What we learn running marketplace accounts, written up so you can use it
+                    Playbooks from running Amazon, Shopify and Walmart accounts every day:
+                    PPC, listings, account health and hiring, written so you can use them
                     whether or not you ever hire us.
                 </p>
+                <form method="GET" action="{{ route('blog.index') }}" class="searchbar" role="search">
+                    <label for="blog-q" class="sr-only">Search articles</label>
+                    <input id="blog-q" type="search" name="q" value="{{ request('q') }}" placeholder="Search articles">
+                    @if (request('category'))
+                        <input type="hidden" name="category" value="{{ request('category') }}">
+                    @endif
+                    <button type="submit" class="btn btn--primary">Search</button>
+                </form>
             </div>
+        </div>
+
+        <div class="bloghead__bar">
+            @if ($categories->count())
+                <div class="chips" role="group" aria-label="Filter articles by category">
+                    <a class="chip" href="{{ route('blog.index') }}"
+                       aria-pressed="{{ request('category') ? 'false' : 'true' }}">All</a>
+                    @foreach ($categories as $category)
+                        {{-- Category links never carry the search term: category x search term
+                             was the source of the URL explosion in Search Console. --}}
+                        <a class="chip" href="{{ route('blog.index', ['category' => $category]) }}"
+                           aria-pressed="{{ request('category') === $category ? 'true' : 'false' }}">{{ $category }}</a>
+                    @endforeach
+                </div>
+            @endif
+            <p class="bloghead__count">
+                @if (request('q') || request('category'))
+                    {{ $blogs->total() }} {{ \Illuminate\Support\Str::plural('article', $blogs->total()) }} found
+                    &middot; <a class="tlink" href="{{ route('blog.index') }}">Clear filters</a>
+                @else
+                    {{ $blogs->total() }} articles
+                @endif
+            </p>
         </div>
     </div>
 </section>
 
-<section class="section" style="padding-top:clamp(1.5rem,3vw,2.5rem)">
+<section class="section" style="padding-top:clamp(1rem,2vw,1.75rem)">
     <div class="wrap">
-
-        {{-- Search and category filters --}}
-        <form method="GET" action="{{ route('blog.index') }}" class="mb-4">
-            <div class="field" style="max-width:26rem;margin-bottom:1rem">
-                <label for="blog-q">Search articles</label>
-                <input id="blog-q" type="search" name="q" value="{{ request('q') }}" placeholder="Listing optimisation, ACoS, reimbursement">
-            </div>
-            @if (request('category'))
-                <input type="hidden" name="category" value="{{ request('category') }}">
-            @endif
-            <button type="submit" class="btn btn--ghost">Search</button>
-            @if (request('q') || request('category'))
-                <a class="btn btn--ghost" href="{{ route('blog.index') }}">Clear</a>
-            @endif
-        </form>
-
-        @if ($categories->count())
-            <div class="chips mb-4" role="group" aria-label="Filter articles by category">
-                <a class="chip" href="{{ route('blog.index', array_filter(['q' => request('q')])) }}"
-                   aria-pressed="{{ request('category') ? 'false' : 'true' }}">All</a>
-                @foreach ($categories as $category)
-                    <a class="chip" href="{{ route('blog.index', array_filter(['category' => $category, 'q' => request('q')])) }}"
-                       aria-pressed="{{ request('category') === $category ? 'true' : 'false' }}">{{ $category }}</a>
-                @endforeach
-            </div>
-        @endif
 
         @if ($blogs->count())
             @php

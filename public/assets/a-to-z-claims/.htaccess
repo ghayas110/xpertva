@@ -1,0 +1,7 @@
+# Seller Central screenshots from client accounts. They are shown on the
+# site's pages, but the image files themselves should not appear in Google
+# Images or in Search Console's page reports. Pages that show them stay
+# fully indexable; this header only applies to the image files.
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex"
+</IfModule>

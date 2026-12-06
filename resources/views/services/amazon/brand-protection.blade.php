@@ -58,6 +58,7 @@
             <p class="lede mb-3">
                 Remove hijackers, take down counterfeits, enforce MAP, and protect your trademarked brand on Amazon with Brand Registry-trained specialists.
             </p>
+            @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>

@@ -35,8 +35,8 @@
             "@type": "ImageObject",
             "url": "https://xpertva.com/assets/images/logo-xpertva.png"
           },
-          "foundingDate": "2017",
-          "description": "Professional virtual assistant services for eCommerce sellers on Amazon, eBay, Shopify, and Walmart. Founded 2017.",
+          "foundingDate": "2011",
+          "description": "Professional virtual assistant services for eCommerce sellers on Amazon, eBay, Shopify, and Walmart. Founded 2011.",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "EnglishTown",

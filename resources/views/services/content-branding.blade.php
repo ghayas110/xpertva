@@ -80,7 +80,7 @@
         ['name' => 'Catalogue rollout', 'desc' => 'Whole ranges produced to one standard, so listing one hundred and listing five look like the same brand.'],
     ],
     'proof' => [
-        ['value' => '500+', 'label' => 'Brands supported since we opened in 2017'],
+        ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
         ['value' => '98%', 'label' => 'Client satisfaction across active accounts'],
     ],
     'related' => [

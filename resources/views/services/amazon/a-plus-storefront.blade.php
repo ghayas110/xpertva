@@ -57,6 +57,7 @@
             <p class="lede mb-3">
                 Lift conversion by 5-10% with on-brand Amazon A+ Content, Premium A+, Brand Story modules, and shoppable Storefront pages, designed for Brand Registered sellers.
             </p>
+            @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>

@@ -80,7 +80,7 @@
         ['name' => 'Cross channel sync', 'desc' => 'Stock and pricing kept in step with Amazon, Walmart and Shopify so you do not oversell.'],
     ],
     'proof' => [
-        ['value' => '500+', 'label' => 'Brands supported since we opened in 2017'],
+        ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
         ['value' => '9 yrs', 'label' => 'Running marketplace accounts for sellers'],
     ],
     'related' => [

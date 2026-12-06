@@ -151,7 +151,7 @@
             @if ($blog->tags)
                 <ul class="chips mt-4" style="flex-wrap:wrap">
                     @foreach (array_filter(array_map('trim', explode(',', $blog->tags))) as $tag)
-                        <li><a class="chip" href="{{ route('blog.index', ['q' => $tag]) }}">{{ $tag }}</a></li>
+                        <li><a class="chip" href="{{ route('blog.index', ['q' => $tag]) }}" rel="nofollow">{{ $tag }}</a></li>
                     @endforeach
                 </ul>
             @endif

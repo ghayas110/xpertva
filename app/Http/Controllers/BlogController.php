@@ -9,6 +9,17 @@ class BlogController extends Controller
 {
     public function index(Request $request)
     {
+        // Misspelled categories that Google has already crawled. The posts
+        // themselves should be moved to the right category in the admin;
+        // this sends the old filter URL to the right one meanwhile.
+        $aliases = ['Webssite Deveelopment' => 'Website Development'];
+        if (isset($aliases[$request->category])) {
+            return redirect()->route('blog.index', array_filter([
+                'category' => $aliases[$request->category],
+                'q' => $request->q,
+            ]), 301);
+        }
+
         $query = Blog::query()->listed()->latest();
 
         if ($request->filled('category')) {

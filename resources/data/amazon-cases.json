@@ -1,5 +1,5 @@
 {
-  "_comment": "Amazon case files shown at /work/amazon-cases/{slug}. Facts come only from the Seller Central case replies in public/assets/amazon-cases. Brand names, ASINs, FNSKUs and support-agent names are deliberately left out of the text. 'steps' and 'faqs' are general guidance on the case type, not claims about this account.",
+  "_comment": "Amazon case files shown at /work/amazon-cases/{slug}. Facts come only from the Seller Central case replies in public/assets/amazon-cases. Brand names, ASINs, FNSKUs and support-agent names are deliberately left out of the text. 'steps' and 'faqs' are general guidance on the case type, not claims about this account. 'published' and 'updated' are shown on the page and sent as datePublished/dateModified: change 'updated' only when the case text changes.",
   "product-title-change-brand-registry": {
     "title": "Amazon Product Title Change via Brand Registry",
     "h1": "Changing an Amazon product title through Brand Registry Support",
@@ -64,7 +64,9 @@
     "services": [
       "services.amazon.listing-optimization",
       "services.amazon.account-management"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "fba-lost-inventory-reimbursement": {
     "title": "FBA Lost Inventory Reimbursement Case Study",
@@ -137,7 +139,9 @@
     "services": [
       "services.amazon.account-management",
       "services.amazon-ops"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "fix-amazon-product-page-images": {
     "title": "Fixing Wrong Images on an Amazon Product Page",
@@ -202,7 +206,9 @@
     "services": [
       "services.amazon.listing-optimization",
       "services.amazon.account-management"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "amazon-brand-byline-store-link-fix": {
     "title": "Fixing the Amazon \"Visit the Store\" Byline Link",
@@ -268,7 +274,9 @@
     "services": [
       "services.amazon.a-plus-storefront",
       "services.amazon.brand-protection"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "amazon-list-price-correction": {
     "title": "Amazon List Price Correction With MSRP Proof",
@@ -334,7 +342,9 @@
     "services": [
       "services.amazon.account-management",
       "services.amazon.listing-optimization"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "amazon-asin-reinstatement": {
     "title": "Amazon ASIN Reinstatement Case Study",
@@ -403,7 +413,9 @@
     "services": [
       "services.amazon.account-management",
       "services.amazon.listing-optimization"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "remove-negative-seller-feedback-amazon": {
     "title": "Removing Negative Seller Feedback on Amazon",
@@ -469,7 +481,9 @@
     "services": [
       "services.amazon.account-management",
       "services.amazon-va"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "amazon-featured-offer-buy-box-restored": {
     "title": "Amazon Featured Offer (Buy Box) Restored",
@@ -534,7 +548,9 @@
     "services": [
       "services.amazon.account-management",
       "services.amazon.brand-protection"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   },
   "amazon-dangerous-goods-capacity-increase": {
     "title": "Amazon Dangerous Goods Capacity Increase Approved",
@@ -600,6 +616,8 @@
     "services": [
       "services.amazon-ops",
       "services.amazon.account-management"
-    ]
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26"
   }
 }

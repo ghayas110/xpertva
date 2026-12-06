@@ -80,7 +80,7 @@
         ['name' => 'Performance standards', 'desc' => 'Order defect rate, on time delivery and cancellation monitoring, with the fixes made before Walmart flags them.'],
     ],
     'proof' => [
-        ['value' => '500+', 'label' => 'Brands supported since we opened in 2017'],
+        ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
         ['value' => '98%', 'label' => 'Client satisfaction across active accounts'],
     ],
     'related' => [

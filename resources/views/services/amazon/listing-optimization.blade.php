@@ -87,6 +87,7 @@
             <p class="lede mb-3">
                 Rank higher in Amazon search and convert more shoppers with SEO-optimized titles, bullet points, A+ content, images and backend keywords, all built by experienced Amazon Seller Central specialists.
             </p>
+            @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>
@@ -128,7 +129,7 @@
     <section class="section">
         <div class="wrap">
         <h2 class="h2 mb-3" data-split-heading>How Our Amazon Listing Optimization Process Works</h2>
-        <p class="body mb-4">A four-step workflow used on more than 1,200 Amazon listings since 2017.</p>
+        <p class="body mb-4">A four-step workflow used on more than 1,200 Amazon listings since 2011.</p>
         <div class="seq">
             @foreach([
                 ['1', 'Audit', 'We benchmark your current listing against the top three competitors using Helium 10 Cerebro, Brand Analytics, and Amazon\'s organic rank data.'],

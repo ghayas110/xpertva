@@ -60,6 +60,7 @@
             <p class="lede mb-3">
                 Lower ACoS, scale profitable ad spend, and own branded search with certified Amazon Ads specialists managing Sponsored Products, Sponsored Brands, Sponsored Display, and Amazon DSP.
             </p>
+            @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>

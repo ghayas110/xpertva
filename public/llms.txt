@@ -1,0 +1,72 @@
+# XpertVA
+
+> XpertVA is an eCommerce account management company. It runs Amazon, Shopify, Walmart and eBay seller accounts for brands: listings, advertising, account health, inventory and creative, handled by in-house operators, with one named operator and a trained backup on every account. Founded in 2011 in Englishtown, New Jersey, USA.
+
+Key facts:
+
+- Founded: 2011, Englishtown, New Jersey, USA
+- Marketplaces: Amazon (main focus), Shopify, Walmart, eBay
+- Model: dedicated operators and virtual assistants working inside the client's own accounts, with access through limited user permissions, never a shared primary login
+- Proof: Seller Central reports and resolved Amazon support cases, published with brand names removed
+- Pricing: quoted in writing after a free consultation
+
+## Amazon services
+
+- [Amazon virtual assistant services](https://xpertva.com/services/amazon-virtual-assistant): a dedicated Amazon VA trained on Seller Central for listings, buyer messages, FBA shipments, cases and weekly reporting
+- [Amazon seller account management](https://xpertva.com/services/amazon): day-to-day management of a whole Seller Central account
+- [Amazon account health management](https://xpertva.com/services/amazon/account-management): account health monitoring, cases, suspension appeals, listing reinstatement and FBA reimbursements
+- [Amazon PPC management](https://xpertva.com/services/amazon/ppc-management): Sponsored Products, Sponsored Brands, Sponsored Display and DSP, managed against break-even ACoS
+- [Amazon listing optimization](https://xpertva.com/services/amazon/listing-optimization): keyword research, titles, bullet points, images and backend search terms
+- [Amazon SEO and keyword research](https://xpertva.com/services/amazon/seo-keyword-research)
+- [Amazon A+ Content and Storefront design](https://xpertva.com/services/amazon/a-plus-storefront)
+- [Amazon brand protection](https://xpertva.com/services/amazon/brand-protection): hijacker removal, counterfeit reports and MAP enforcement through Brand Registry
+- [Amazon operations](https://xpertva.com/services/amazon-operations): forecasting, replenishment and Brand Registry
+
+## Other services
+
+- [eCommerce virtual assistant services](https://xpertva.com/services/virtual-assistant)
+- [Walmart Marketplace management](https://xpertva.com/services/walmart)
+- [Shopify store management](https://xpertva.com/services/shopify)
+- [eBay store management](https://xpertva.com/services/ebay)
+- [eCommerce web development](https://xpertva.com/services/web-development)
+- [eCommerce marketing and SEO](https://xpertva.com/services/marketing-solutions)
+- [All services](https://xpertva.com/services)
+
+## Amazon case files (resolved Seller Central cases, with Amazon's replies)
+
+- [All Amazon case files](https://xpertva.com/work/amazon-cases)
+- [FBA lost inventory: 169 units reimbursed and 27 units found](https://xpertva.com/work/amazon-cases/fba-lost-inventory-reimbursement)
+- [Getting several deactivated ASINs reinstated](https://xpertva.com/work/amazon-cases/amazon-asin-reinstatement)
+- [Winning back the Featured Offer (Buy Box)](https://xpertva.com/work/amazon-cases/amazon-featured-offer-buy-box-restored)
+- [Getting negative seller feedback removed](https://xpertva.com/work/amazon-cases/remove-negative-seller-feedback-amazon)
+- [Correcting an Amazon list price with manufacturer documentation](https://xpertva.com/work/amazon-cases/amazon-list-price-correction)
+- [Changing a product title through Brand Registry Support](https://xpertva.com/work/amazon-cases/product-title-change-brand-registry)
+- [Fixing the wrong images on a product detail page](https://xpertva.com/work/amazon-cases/fix-amazon-product-page-images)
+- [Fixing a byline that would not link to the brand Store](https://xpertva.com/work/amazon-cases/amazon-brand-byline-store-link-fix)
+- [Raising a dangerous goods storage limit for aerosols](https://xpertva.com/work/amazon-cases/amazon-dangerous-goods-capacity-increase)
+
+## Case studies (figures from the clients' Seller Central reports)
+
+- [An Amazon brand: $9.2 million in sales over 14 months](https://xpertva.com/work/amazon-brand-9-2-million-in-14-months)
+- [A toy brand: Q4 sales up 6.6x year on year](https://xpertva.com/work/toy-brand-amazon-q4-sales-up-6-6x)
+
+## Guides
+
+- [What does an Amazon virtual assistant do?](https://xpertva.com/blog/what-does-an-amazon-virtual-assistant-do-a-complete-guide-for-sellers)
+- [How to hire an Amazon virtual assistant](https://xpertva.com/blog/how-to-choose-the-right-amazon-virtual-assistant-service-in-2026)
+- [How to lower ACoS on Amazon](https://xpertva.com/blog/amazon-ppc-management-in-2026-how-to-lower-acos-and-scale-profitably)
+- [How to optimize an Amazon listing](https://xpertva.com/blog/amazon-listing-optimization-in-2026-how-to-rank-higher-and-convert-more-shoppers)
+- [Amazon account health: how to avoid suspension](https://xpertva.com/blog/why-amazon-account-management-can-make-or-break-your-store-and-how-xpertva-handles-it-for-you)
+- [Virtual assistant cost: offshore VA vs in-house hire](https://xpertva.com/blog/virtual-assistant-cost-in-2026-offshore-va-vs-in-house-hire)
+- [All articles](https://xpertva.com/blog)
+
+## Company
+
+- [About XpertVA and the team](https://xpertva.com/team)
+- [Ali Zaidi, Chief Executive Officer and founder](https://xpertva.com/team/ali-zaidi)
+- [Ebraheem Azhar, Chief Operating Officer](https://xpertva.com/team/ebraheem-azhar)
+- [Contact](https://xpertva.com/contact): hello@xpertva.com, +1 (732) 490-6272
+
+## Optional
+
+- [Sitemap](https://xpertva.com/sitemap.xml)

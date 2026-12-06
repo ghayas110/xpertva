@@ -32,6 +32,26 @@
     'current' => $case['h1'],
 ])
 
+{{-- Article schema with real dates, so the page's age is machine-readable.
+     Dates live with the content (published / updated) and change only when
+     the text does. --}}
+@push('schema')
+<script type="application/ld+json">
+{!! json_encode(array_filter([
+    '@context' => 'https://schema.org',
+    '@type' => 'Article',
+    'headline' => $case['h1'],
+    'description' => $case['summary'],
+    'image' => asset($case['image']),
+    'datePublished' => $case['published'] ?? null,
+    'dateModified' => $case['updated'] ?? null,
+    'author' => ['@id' => 'https://xpertva.com/#organization'],
+    'publisher' => ['@id' => 'https://xpertva.com/#organization'],
+    'mainEntityOfPage' => $url,
+]), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+</script>
+@endpush
+
 @section('content')
 
 <section class="phead phead--photo">
@@ -49,6 +69,9 @@
             <div><dt>Outcome</dt><dd>{{ $case['resolution'] }}</dd></div>
             @if ($primary)
                 <div><dt>Service</dt><dd><a class="tlink" href="{{ route($primary['route']) }}">{{ $primary['label'] }}</a></dd></div>
+            @endif
+            @if (! empty($case['updated']))
+                <div><dt>Updated</dt><dd><time datetime="{{ $case['updated'] }}">{{ \Illuminate\Support\Carbon::parse($case['updated'])->format('j F Y') }}</time></dd></div>
             @endif
         </dl>
     </div>

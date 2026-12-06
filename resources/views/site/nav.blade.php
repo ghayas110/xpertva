@@ -61,7 +61,7 @@
                         @include('site.arrow')
                     </button>
                 </p>
-                <p>XpertVA runs eCommerce operations for brands selling on Amazon, Shopify, Walmart and eBay. Founded 2017, Englishtown NJ.</p>
+                <p>XpertVA runs eCommerce operations for brands selling on Amazon, Shopify, Walmart and eBay. Founded 2011, Englishtown NJ.</p>
                 <p>
                     <a href="mailto:hello@xpertva.com">hello@xpertva.com</a><br>
                     <a href="tel:+17324906272">+1 (732) 490-6272</a>

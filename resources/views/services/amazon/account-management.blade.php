@@ -58,6 +58,7 @@
             <p class="lede mb-3">
                 Full-service Amazon Seller Central management, account health monitoring, case handling, suspension appeals, listing reinstatement, FBA shipment support, and reimbursement recovery.
             </p>
+            @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>

@@ -1,22 +1,83 @@
+# robots.txt for xpertva.com
+#
+# One rule group for everyone. The AI crawlers are named in it on purpose:
+# a crawler that finds its own name obeys only the group it is named in, so
+# listing them here (rather than in groups of their own) gives every bot
+# exactly the same rules and keeps a single list to maintain.
+#
+# AI search and answer engines (these decide whether pages can be cited):
+#   OAI-SearchBot, ChatGPT-User      ChatGPT search and browsing
+#   Claude-SearchBot, Claude-User    Claude search and browsing
+#   PerplexityBot, Perplexity-User   Perplexity
+#   Googlebot, Bingbot, Applebot     Google (incl. AI Overviews), Bing/Copilot, Apple
+#
+# AI model training (no effect on search citations). Allowed by choice; to
+# opt out of training only, move these into a group of their own with
+# "Disallow: /":
+#   GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot
+#
+# Robots rules only cover crawlers that honour them. Cloudflare and
+# SiteGround can still block bots at the firewall, so check those too.
+
 User-agent: *
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+
+# Everything not listed below is allowed. (No "Allow: /" line: Google picks
+# the most specific rule, but some simpler crawlers take the first match and
+# would then ignore every Disallow underneath it.)
+
+# Staff portal and account pages: nothing public here.
 Disallow: /dashboard
 Disallow: /admin
 Disallow: /login
+Disallow: /logout
 Disallow: /users
 Disallow: /tasks
 Disallow: /clients
 Disallow: /financials
 Disallow: /hr
 Disallow: /messages
-Disallow: /attendance-management
+Disallow: /attendance
 Disallow: /my-attendance
 Disallow: /leaves
 Disallow: /email
 Disallow: /activities
+Disallow: /notes
+Disallow: /profile
+Disallow: /settings
+Disallow: /notifications
+Disallow: /push
+Disallow: /employee-activity
 
 # Cloudflare rewrites mailto: links to /cdn-cgi/l/email-protection, which
 # returns 404 to any crawler that does not run JavaScript. Every page carries
 # one, so without this line a site audit reports 60+ "links to broken page".
 Disallow: /cdn-cgi/
+
+# Blog search results (?q=). Every search term, and every search term in
+# every category, was its own crawlable URL: Search Console listed hundreds
+# of them as "Alternate page with proper canonical". Google's guidance is to
+# keep internal search results out of the crawl. Category pages without a
+# search term stay crawlable and carry noindex,follow instead.
+Disallow: /blog?*q=
+Disallow: /blog/?*q=
+
+# No Crawl-delay: Google ignores it, and it only slowed Bing, Copilot and
+# the AI crawlers that do honour it.
+
+# A plain-text map of the site for AI tools (optional; Google ignores it).
+# https://xpertva.com/llms.txt
 
 Sitemap: https://xpertva.com/sitemap.xml

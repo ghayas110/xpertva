@@ -317,6 +317,20 @@ Route::get('/about', function () {
     return redirect()->route('team', [], 301);
 })->name('about');
 
+// Old and truncated URLs Search Console reported as 404, sent to the page
+// each one was clearly meant to reach. Removed blog posts with no close
+// replacement (order-disappeared-guide, amazon-refund-timeline-to-expect)
+// are left as 404 on purpose: redirecting them to an unrelated page would
+// be reported as a soft 404 instead.
+foreach ([
+    'amazon-virtual-assistan'   => 'services.amazon-va',
+    'amazon-virtual-assistant'  => 'services.amazon-va',
+    'schedule-your-free-'       => 'contact',
+    'schedule-your-free-consultation' => 'contact',
+] as $legacy => $target) {
+    Route::get('/' . $legacy, fn () => redirect()->route($target, [], 301));
+}
+
 Route::get('/sitemap.xml', function () {
     /*
      | lastmod for a page is the modified time of the view that renders it,

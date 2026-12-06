@@ -80,7 +80,7 @@
         ['name' => 'Ongoing store operations', 'desc' => 'Orders, returns, customer emails, discount codes and campaign pages handled by a named operator every working day.'],
     ],
     'proof' => [
-        ['value' => '500+', 'label' => 'Brands supported since we opened in 2017'],
+        ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
         ['value' => '9 yrs', 'label' => 'Running eCommerce operations for founders'],
     ],
     'related' => [

@@ -1,0 +1,42 @@
+# ==========================================================================
+# .htaccess for the folder ABOVE public/ on the xpertva.com server
+# (the domain's current document root). This file is not used locally.
+#
+# Better fix, if the hosting panel allows it: point the domain's document
+# root at the public/ folder itself. Then this file is not needed at all.
+#
+# Why it exists: the old root rules served any file that exists anywhere in
+# the project. /phpunit.xml, /resources/data/amazon-cases.json and
+# /database/content/amazon-va-cluster.json all returned 200, and every image
+# and stylesheet answered at a second address under /public/assets/..., which
+# is how /public URLs got into Search Console.
+#
+# BEFORE REPLACING the live file: copy any lines your host added to it, such
+# as an "AddHandler ... php" or "# php -- BEGIN cPanel-generated handler"
+# block, to the top of this file. Removing those can change the PHP version.
+# ==========================================================================
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1. Any request that names /public, pages and static files alike, gets
+    #    a 301 to the clean URL. THE_REQUEST is the original request line, so
+    #    the internal rewrite in rule 2 can never trigger this and loop.
+    RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+    RewriteCond %{THE_REQUEST} \s/+public(?:/+([^\s?]*))?[\s?]
+    RewriteRule ^ /%1 [L,R=301]
+
+    # 2. Everything else is served from public/. Nothing in the project root
+    #    (composer files, resources/, database/, phpunit.xml, backups) is ever
+    #    served directly. A path that does not exist in public/ reaches
+    #    Laravel and gets a normal 404.
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Belt and braces if mod_rewrite is ever off: refuse to serve project files.
+# .json and .xml are left out on purpose: this rule also applies inside
+# public/, where a web manifest or feed may legitimately live.
+<FilesMatch "\.(env|lock|md|yml|yaml|sqlite|log|sh|zip|bat)$">
+    Require all denied
+</FilesMatch>

@@ -23,6 +23,15 @@
     # body, so form submissions must never be caught by them.
     # ======================================================================
 
+    # /index.php/anything and /public/index.php/anything  ->  /anything
+    # Laravel will happily serve /index.php/services/walmart, so without this
+    # every page had a third and fourth address. Search Console listed them
+    # as "Duplicate, Google chose different canonical than user". One hop,
+    # so /public/index.php/x does not bounce through /index.php/x first.
+    RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+    RewriteCond %{THE_REQUEST} \s/+(?:public/+)?index\.php/+([^\s?]*)
+    RewriteRule ^ /%1 [L,R=301]
+
     # /public/anything  ->  /anything
     # [^\s?]* deliberately stops before the query string — mod_rewrite
     # re-appends it on its own. Capturing it with \S* puts a literal "?"

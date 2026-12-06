@@ -80,7 +80,7 @@
         ['name' => 'Measurement', 'desc' => 'One monthly view of spend, revenue and blended acquisition cost, with the assumptions written down.'],
     ],
     'proof' => [
-        ['value' => '500+', 'label' => 'Brands supported since we opened in 2017'],
+        ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
         ['value' => '98%', 'label' => 'Client satisfaction across active accounts'],
     ],
     'related' => [

@@ -24,6 +24,26 @@
 
 @include('site.breadcrumbs', ['trail' => [['Work', route('work')]], 'current' => $study['h1']])
 
+{{-- Article schema with real dates, so the page's age is machine-readable.
+     Dates live with the content (published / updated) and change only when
+     the text does. --}}
+@push('schema')
+<script type="application/ld+json">
+{!! json_encode(array_filter([
+    '@context' => 'https://schema.org',
+    '@type' => 'Article',
+    'headline' => $study['h1'],
+    'description' => $study['summary'],
+    'image' => asset($study['cover']),
+    'datePublished' => $study['published'] ?? null,
+    'dateModified' => $study['updated'] ?? null,
+    'author' => ['@id' => 'https://xpertva.com/#organization'],
+    'publisher' => ['@id' => 'https://xpertva.com/#organization'],
+    'mainEntityOfPage' => $url,
+]), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+</script>
+@endpush
+
 @section('content')
 
 <section class="phead">
@@ -39,6 +59,9 @@
             <div><dt>Timeframe</dt><dd>{{ $study['timeframe'] }}</dd></div>
             <div><dt>Channel</dt><dd>{{ $study['channel'] }}</dd></div>
             <div><dt>Source</dt><dd>Seller Central sales dashboard</dd></div>
+            @if (! empty($study['updated']))
+                <div><dt>Updated</dt><dd><time datetime="{{ $study['updated'] }}">{{ \Illuminate\Support\Carbon::parse($study['updated'])->format('j F Y') }}</time></dd></div>
+            @endif
         </dl>
     </div>
 </section>
@@ -87,8 +110,13 @@
                     @if (! empty($side['note']))
                         <p class="small mt-2">{{ $side['note'] }}</p>
                     @endif
+                    {{-- Shown inline, never linked: an <a href> to a raw .jpg makes
+                         Google treat the image file as a page, and it then sits in
+                         Search Console's "not indexed" list. --}}
                     @if ($side['source'])
-                        <p class="small mt-2"><a class="tlink" href="{{ asset($side['source']) }}" target="_blank" rel="noopener">View the report</a></p>
+                        <div class="photo mt-3">
+                            <x-img src="{{ asset($side['source']) }}" alt="Seller Central sales report for {{ $side['label'] }}. Brand name blurred." loading="lazy" decoding="async" sizes="(min-width: 760px) 45vw, 100vw" />
+                        </div>
                     @endif
                 </div>
             @endforeach
@@ -117,18 +145,17 @@
         <h2 class="h2 mb-4" data-split-heading>Report by report</h2>
         <p class="body mb-4" style="max-width:62ch">
             Each row is a separate Seller Central sales dashboard for this account. The figures are copied from the
-            report exactly; click through to see the screenshot.
+            report exactly.
         </p>
         <div class="tablewrap">
             <table class="dtable">
-                <thead><tr><th>Period</th><th>Ordered product sales</th><th>Detail</th><th>Screenshot</th></tr></thead>
+                <thead><tr><th>Period</th><th>Ordered product sales</th><th>Detail</th></tr></thead>
                 <tbody>
                     @foreach ($study['timeline'] as [$period, $figure, $detail, $source])
                         <tr>
                             <td>{{ $period }}</td>
                             <td class="num">{{ $figure }}</td>
                             <td>{{ $detail }}</td>
-                            <td>@if ($source)<a class="tlink" href="{{ asset($source) }}" target="_blank" rel="noopener">View</a>@endif</td>
                         </tr>
                     @endforeach
                 </tbody>

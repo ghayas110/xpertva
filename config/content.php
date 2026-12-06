@@ -119,6 +119,38 @@ return [
 
     /*
     |----------------------------------------------------------------------
+    | When each service page's content last really changed
+    |----------------------------------------------------------------------
+    |
+    | Shown as "Updated <date>" under the page heading and sent as
+    | dateModified in the page's schema (site/updated.blade.php). Taken from
+    | the git history of each view, not from file times, which reset on
+    | every upload. Change a date only when the page's content changes.
+    |
+    */
+    'page_updated' => [
+        'services.amazon'                      => '2026-11-25',
+        'services.amazon-va'                   => '2026-11-25',
+        'services.amazon-ops'                  => '2026-11-25',
+        'services.va'                          => '2026-11-25',
+        'services.shopify'                     => '2026-11-25',
+        'services.walmart'                     => '2026-11-25',
+        'services.ebay'                        => '2026-11-25',
+        'services.marketing'                   => '2026-11-25',
+        'services.web-dev'                     => '2026-11-25',
+        'services.content-branding'            => '2026-11-25',
+        'services.mobile-app'                  => '2026-11-25',
+        'services.design'                      => '2026-11-25',
+        'services.amazon.listing-optimization' => '2026-11-26',
+        'services.amazon.ppc-management'       => '2026-11-26',
+        'services.amazon.seo-keyword-research' => '2026-11-26',
+        'services.amazon.a-plus-storefront'    => '2026-11-26',
+        'services.amazon.account-management'   => '2026-11-26',
+        'services.amazon.brand-protection'     => '2026-11-26',
+    ],
+
+    /*
+    |----------------------------------------------------------------------
     | Search titles for posts
     |----------------------------------------------------------------------
     |
@@ -174,7 +206,7 @@ return [
             'photo'    => 'assets/images/alizaidi.jpeg',
             'linkedin' => null,
             'bio'      => [
-                'Ali Zaidi founded XpertVA in 2017 in Englishtown, New Jersey, and leads the company as Chief Executive Officer.',
+                'Ali Zaidi founded XpertVA in 2011 in Englishtown, New Jersey, and leads the company as Chief Executive Officer.',
                 'XpertVA runs marketplace operations for brands selling on Amazon, Shopify, Walmart and eBay: listings, advertising, account health and creative, handled by in-house operators.',
             ],
             'knowsAbout' => ['Amazon Seller Central', 'Amazon PPC', 'Amazon listing optimization', 'eCommerce operations'],
@@ -268,6 +300,8 @@ return [
             ],
             'challenge' => null,
             'actions'   => null,
+            'published' => '2026-11-26',
+            'updated'   => '2026-11-26',
         ],
         'toy-brand-amazon-q4-sales-up-6-6x' => [
             'title'     => 'Amazon Toy Brand Case Study: Q4 Sales Up 6.6x',
@@ -308,6 +342,8 @@ return [
             ],
             'challenge' => null,
             'actions'   => null,
+            'published' => '2026-11-26',
+            'updated'   => '2026-11-26',
         ],
     ],
 

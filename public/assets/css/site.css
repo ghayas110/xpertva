@@ -833,3 +833,20 @@ picture{display:contents}
 .phead--photo .casefacts dt{color:var(--on-dark-dim)}
 .phead--photo .casefacts dd{color:var(--on-dark)}
 .phead--photo .casefacts .tlink{color:var(--on-dark)}
+/* "Updated <date>" under service-page and case-page headings */
+.updated{margin-top:.75rem;font-family:var(--ff-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.phead--photo .updated{color:var(--on-dark-dim)}
+
+/* Blog index header */
+.bloghead{padding-bottom:clamp(1.5rem,3vw,2.25rem)}
+.bloghead__grid{display:grid;gap:1.75rem}
+@media (min-width:900px){.bloghead__grid{grid-template-columns:1.15fr .85fr;gap:clamp(2.5rem,5vw,4.5rem);align-items:end}}
+.bloghead__side{display:grid;gap:1.25rem}
+.searchbar{display:flex;gap:.5rem;min-width:0}
+.searchbar input{flex:1;min-width:0;font:inherit;font-size:.95rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--ink)}
+.searchbar input::placeholder{color:var(--muted);opacity:.85}
+.searchbar input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.20)}
+.searchbar .btn{flex:none}
+.bloghead__bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;margin-top:clamp(2rem,4vw,3rem);padding-top:1.25rem;border-top:1px solid var(--line)}
+.bloghead__bar .chips{min-width:0;flex:1 1 32rem}
+.bloghead__count{font-family:var(--ff-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:0;white-space:nowrap}

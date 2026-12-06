@@ -46,6 +46,7 @@
             <h1 class="display display--sm">{{ $title }}</h1>
             <div>
                 <p class="lede">{{ $lede }}</p>
+                @include('site.updated')
                 <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
                     <button type="button" class="btn btn--primary" data-open="consult">
                         Book a consultation

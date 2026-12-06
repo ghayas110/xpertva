@@ -80,7 +80,7 @@
         ['name' => 'Reporting you can read', 'desc' => 'A weekly written summary of what was done, what changed and what needs your decision.'],
     ],
     'proof' => [
-        ['value' => '500+', 'label' => 'Brands supported since we opened in 2017'],
+        ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
         ['value' => '98%', 'label' => 'Client satisfaction across active accounts'],
     ],
     'related' => [
