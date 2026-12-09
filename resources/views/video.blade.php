@@ -5,7 +5,7 @@
      (videos). The same file still plays inline on the home and team pages;
      this page is the one Google indexes it from. --}}
 @section('title', $video['title'])
-@section('meta_description', \Illuminate\Support\Str::limit($video['description'], 155))
+@section('meta_description', \Illuminate\Support\Str::limit($video['description'], 155, '…', true))
 
 @php
     $url = route('videos.show', $slug);
@@ -18,6 +18,8 @@
 
 @push('head')
 <link rel="canonical" href="{{ $url }}">
+{{-- The poster is the page's largest paint on phones; fetch it first. --}}
+<link rel="preload" as="image" href="{{ asset($video['poster']) }}" fetchpriority="high">
 <meta property="og:type" content="video.other">
 <meta property="og:title" content="{{ $video['h1'] }}">
 <meta property="og:description" content="{{ $video['description'] }}">

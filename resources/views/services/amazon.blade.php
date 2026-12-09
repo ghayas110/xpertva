@@ -1,13 +1,13 @@
 @extends('layouts.site')
 
-@section('title', 'Amazon Seller Account Management | XpertVA')
+@section('title', 'Amazon Account Management Services | XpertVA')
 @section('meta_description', 'XpertVA Amazon Seller Central management, listing optimization, PPC advertising, inventory management, BSR improvement, and full account management.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
 <link rel="canonical" href="{{ url('/services/amazon') }}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Amazon Services | XpertVA">
+<meta property="og:title" content="Amazon Account Management Services | XpertVA">
 <meta property="og:description" content="Amazon Seller Central run end to end: listings, advertising, creative, account health and brand protection.">
 <meta property="og:url" content="{{ url('/services/amazon') }}">
 <meta property="og:image" content="{{ asset('assets/proof/case-year.jpg') }}">
@@ -53,7 +53,7 @@
             {{-- The brand line stays as the eyebrow; the H1 names the service so
                  a searcher can tell what the page is about. --}}
             <p class="eyebrow">Amazon, run properly.</p>
-            <h1 class="display display--sm">Amazon Seller Account Management Services</h1>
+            <h1 class="display display--sm">Amazon Account Management Services</h1>
             <div>
                 <p class="lede">
                     Six disciplines inside one Seller Central account, worked by operators who have run
@@ -89,8 +89,8 @@
                 <p class="stat__label">Brands supported since we opened in 2011</p>
             </li>
             <li data-anim data-anim-delay="0.24">
-                <p class="stat__value"><span data-count="98" data-suffix="%">98%</span></p>
-                <p class="stat__label">Client satisfaction across active accounts</p>
+                <p class="stat__value"><span data-count="15" data-suffix=" yrs">15 yrs</span></p>
+                <p class="stat__label">Running marketplace accounts for sellers</p>
             </li>
         </ul>
     </div>
@@ -123,7 +123,7 @@
                             ['ppc',     'PPC management',       'Sponsored Products, Brands, Display and DSP, structured for a target ACoS.', 'services.amazon.ppc-management'],
                             ['seo',     'SEO and keyword research', 'Helium 10, Cerebro and Brand Analytics mapped to the terms that actually sell.', 'services.amazon.seo-keyword-research'],
                             ['aplus',   'A+ content and storefront', 'Premium A+, Brand Story and shoppable storefronts built around the catalogue.', 'services.amazon.a-plus-storefront'],
-                            ['health',  'Account management',   'Cases, suspensions, stranded inventory and FBA reimbursement recovery.', 'services.amazon.account-management'],
+                            ['health',  'Account health',   'Cases, suspensions, stranded inventory and FBA reimbursement recovery.', 'services.amazon.account-management'],
                             ['brand',   'Brand protection',     'Hijacker removal, MAP enforcement, counterfeit takedowns and Brand Registry.', 'services.amazon.brand-protection'],
                         ];
                     @endphp

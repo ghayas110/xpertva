@@ -81,7 +81,7 @@
     ],
     'proof' => [
         ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
-        ['value' => '9 yrs', 'label' => 'Running eCommerce operations for founders'],
+        ['value' => '15 yrs', 'label' => 'Running eCommerce operations for founders'],
     ],
     'related' => [
         ['Web development', 'services.web-dev'],

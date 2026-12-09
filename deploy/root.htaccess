@@ -26,6 +26,20 @@
     RewriteCond %{THE_REQUEST} \s/+public(?:/+([^\s?]*))?[\s?]
     RewriteRule ^ /%1 [L,R=301]
 
+    # 1b. Collapse doubled slashes (//services/amazon) with one 301. Two
+    #     forms, because Apache may or may not have merged the slashes in
+    #     REQUEST_URI already (MergeSlashes). Neither can loop: the first
+    #     removes a "//" each time, the second only fires once the path is
+    #     already clean, and the redirected request has no "//" to match.
+    RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+    RewriteCond %{THE_REQUEST} \s[^?\s]*//
+    RewriteCond %{REQUEST_URI} ^(.*?)//+(.*)$
+    RewriteRule ^ %1/%2 [L,R=301,NE]
+    RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+    RewriteCond %{THE_REQUEST} \s[^?\s]*//
+    RewriteCond %{REQUEST_URI} !//
+    RewriteRule ^ %{REQUEST_URI} [L,R=301,NE]
+
     # 2. Everything else is served from public/. Nothing in the project root
     #    (composer files, resources/, database/, phpunit.xml, backups) is ever
     #    served directly. A path that does not exist in public/ reaches
@@ -38,5 +52,12 @@
 # .json and .xml are left out on purpose: this rule also applies inside
 # public/, where a web manifest or feed may legitimately live.
 <FilesMatch "\.(env|lock|md|yml|yaml|sqlite|log|sh|zip|bat)$">
+    Require all denied
+</FilesMatch>
+
+# Project files by name. None of these has a reason to exist in public/,
+# so refusing them everywhere is safe. composer.json and phpunit.xml were
+# still answering 200 on 9 Dec 2026 under the old live root file.
+<FilesMatch "^(composer\.json|package(-lock)?\.json|phpunit\.xml(\.dist)?|vite\.config\.js|artisan|\.env.*)$">
     Require all denied
 </FilesMatch>

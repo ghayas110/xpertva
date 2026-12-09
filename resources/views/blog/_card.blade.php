@@ -16,6 +16,6 @@
             {{-- The stretched link makes the whole card clickable while keeping one focus target. --}}
             <a class="post__link" href="{{ route('blog.show', $post->slug) }}">{{ $post->title }}</a>
         </h3>
-        <p class="small mt-1">{{ \Illuminate\Support\Str::limit(strip_tags($post->description ?? $post->content), 130) }}</p>
+        <p class="small mt-1">{{ \Illuminate\Support\Str::limit(strip_tags($post->description ?? $post->content), 130, '…', true) }}</p>
     </div>
 </article>

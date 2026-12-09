@@ -81,7 +81,7 @@
     ],
     'proof' => [
         ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],
-        ['value' => '98%', 'label' => 'Client satisfaction across active accounts'],
+        ['value' => '15 yrs', 'label' => 'Running marketplace accounts since 2011'],
     ],
     'related' => [
         ['Amazon virtual assistant services', 'services.amazon-va'],

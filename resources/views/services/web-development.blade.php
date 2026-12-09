@@ -81,7 +81,7 @@
     ],
     'proof' => [
         ['value' => '100+', 'label' => 'Websites delivered for client brands'],
-        ['value' => '9 yrs', 'label' => 'Building and running eCommerce systems'],
+        ['value' => '15 yrs', 'label' => 'Building and running eCommerce systems'],
     ],
     'related' => [
         ['Mobile app development', 'services.mobile-app'],

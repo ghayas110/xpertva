@@ -42,7 +42,7 @@ return [
             'pitch' => 'Hijacker removal, counterfeit reports and MAP enforcement through Brand Registry, with a monthly record of what was filed.',
         ],
         'services.amazon.account-management' => [
-            'label' => 'Amazon account management',
+            'label' => 'Amazon account health management',
             'pitch' => 'We watch account health daily, handle cases and appeals, and fix listing errors before they turn into suspensions.',
         ],
         'services.amazon-ops' => [
@@ -129,7 +129,9 @@ return [
     |
     */
     'page_updated' => [
-        'services.amazon'                      => '2026-11-25',
+        'home'                                 => '2026-12-09',
+        'team'                                 => '2026-12-09',
+        'services.amazon'                      => '2026-12-09',
         'services.amazon-va'                   => '2026-11-25',
         'services.amazon-ops'                  => '2026-11-25',
         'services.va'                          => '2026-11-25',
@@ -142,10 +144,10 @@ return [
         'services.mobile-app'                  => '2026-11-25',
         'services.design'                      => '2026-11-25',
         'services.amazon.listing-optimization' => '2026-11-26',
-        'services.amazon.ppc-management'       => '2026-11-26',
+        'services.amazon.ppc-management'       => '2026-12-09',
         'services.amazon.seo-keyword-research' => '2026-11-26',
         'services.amazon.a-plus-storefront'    => '2026-11-26',
-        'services.amazon.account-management'   => '2026-11-26',
+        'services.amazon.account-management'   => '2026-12-09',
         'services.amazon.brand-protection'     => '2026-11-26',
     ],
 
@@ -205,6 +207,8 @@ return [
             'role'     => 'Chief Executive Officer and founder',
             'photo'    => 'assets/images/alizaidi.jpeg',
             'linkedin' => null,
+            // Meta description for the profile page; under 155 characters.
+            'meta'     => 'Ali Zaidi founded XpertVA in 2011 in Englishtown, New Jersey, and leads its Amazon, Shopify, Walmart and eBay account management as CEO.',
             'bio'      => [
                 'Ali Zaidi founded XpertVA in 2011 in Englishtown, New Jersey, and leads the company as Chief Executive Officer.',
                 'XpertVA runs marketplace operations for brands selling on Amazon, Shopify, Walmart and eBay: listings, advertising, account health and creative, handled by in-house operators.',
@@ -216,6 +220,7 @@ return [
             'role'     => 'Chief Operating Officer',
             'photo'    => 'assets/images/Ebraheem.jpeg',
             'linkedin' => null,
+            'meta'     => 'Ebraheem Azhar is Chief Operating Officer at XpertVA, in charge of day-to-day operations on Amazon, Shopify, Walmart and eBay client accounts.',
             'bio'      => [
                 'Ebraheem Azhar is Chief Operating Officer at XpertVA.',
                 'XpertVA puts one named operator on each client account, with a trained backup, across Amazon, Shopify, Walmart and eBay.',
@@ -372,11 +377,14 @@ return [
         'amazon-seller-video-testimonial' => [
             'title'       => 'Amazon Seller Video Testimonial | XpertVA',
             'h1'          => 'An Amazon seller on working with XpertVA',
-            'description' => 'A US Amazon seller in the home and lighting category talks, in their own words, about having XpertVA run their Seller Central account. A 1 minute 32 second unscripted client video.',
+            // Kept under 155 characters: it is also the meta description.
+            'description' => 'A US Amazon seller in home and lighting explains, unscripted and in their own words, what it is like having XpertVA run their Seller Central account.',
             'file'        => 'assets/videos/customer.mp4',
             'poster'      => 'assets/images/customer-poster.jpg',
-            'width'       => 480,
-            'height'      => 528,
+            // Display size. The file is coded 480x528 with a -90 rotation
+            // flag, so it plays landscape: these must be the rotated size.
+            'width'       => 528,
+            'height'      => 480,
             'duration'    => 'PT1M32S',
             'length'      => '1 min 32 s',
             'uploaded'    => '2026-11-03',

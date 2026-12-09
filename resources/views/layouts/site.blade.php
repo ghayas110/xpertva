@@ -19,7 +19,7 @@
 
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/bricolage.woff2') }}" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/geist.woff2') }}" crossorigin>
-    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=15">
+    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=16">
 
     @if ($gaId = config('services.google_analytics.id'))
         {{-- Google tag, exactly as Google issued it for this property.
@@ -123,7 +123,7 @@
     <script src="{{ asset('assets/js/vendor/ScrollTrigger.min.js') }}" defer></script>
     <script src="{{ asset('assets/js/vendor/lenis.min.js') }}" defer></script>
     <script src="{{ asset('assets/js/site.js') }}?v=9" defer></script>
-    <script src="{{ asset('assets/js/chat.js') }}?v=2" defer></script>
+    <script src="{{ asset('assets/js/chat.js') }}?v=3" defer></script>
     @stack('scripts')
 </body>
 </html>

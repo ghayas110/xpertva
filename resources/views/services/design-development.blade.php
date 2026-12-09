@@ -81,7 +81,7 @@
     ],
     'proof' => [
         ['value' => '100+', 'label' => 'Digital products delivered for client brands'],
-        ['value' => '98%', 'label' => 'Client satisfaction across active accounts'],
+        ['value' => '15 yrs', 'label' => 'Running marketplace accounts since 2011'],
     ],
     'related' => [
         ['Web development', 'services.web-dev'],

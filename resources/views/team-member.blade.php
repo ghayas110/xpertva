@@ -4,7 +4,7 @@
      adding a LinkedIn URL or a longer bio there updates this page, every
      byline and the Person schema at once. --}}
 @section('title', $author['name'] . ', ' . $author['role'] . ' | XpertVA')
-@section('meta_description', \Illuminate\Support\Str::limit($author['name'] . ' is ' . $author['role'] . ' at XpertVA. ' . implode(' ', $author['bio']), 155))
+@section('meta_description', $author['meta'] ?? \Illuminate\Support\Str::limit($author['name'] . ' is ' . $author['role'] . ' at XpertVA. ' . implode(' ', $author['bio']), 155, '…', true))
 
 @push('head')
 <link rel="canonical" href="{{ $author['url'] }}">

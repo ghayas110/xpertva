@@ -81,7 +81,7 @@
     ],
     'proof' => [
         ['value' => '100+', 'label' => 'Digital products delivered for client brands'],
-        ['value' => '9 yrs', 'label' => 'Building software for eCommerce operators'],
+        ['value' => '15 yrs', 'label' => 'Building software for eCommerce operators'],
     ],
     'related' => [
         ['Web development', 'services.web-dev'],

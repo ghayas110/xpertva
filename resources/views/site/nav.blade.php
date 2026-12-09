@@ -11,7 +11,7 @@
 <header class="site-head {{ $headTone ?? '' }}">
     <div class="site-head__inner">
         <a href="{{ route('home') }}" class="brand" aria-label="XpertVA home">
-            <img src="{{ asset('assets/images/logo-xpertva.png') }}" alt="" width="34" height="34">
+            <x-img src="{{ asset('assets/images/logo-xpertva-96.png') }}" alt="" width="34" height="34" />
             <span>XpertVA</span>
         </a>
 
@@ -38,7 +38,7 @@
 <div class="overlay" data-panel="menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site menu">
     <div class="overlay__bar">
         <span class="brand">
-            <img src="{{ asset('assets/images/logo-xpertva.png') }}" alt="" width="34" height="34">
+            <x-img src="{{ asset('assets/images/logo-xpertva-96.png') }}" alt="" width="34" height="34" />
             <span>XpertVA</span>
         </span>
         <button type="button" class="close-btn" data-close>

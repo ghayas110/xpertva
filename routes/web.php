@@ -341,18 +341,25 @@ foreach ([
 
 Route::get('/sitemap.xml', function () {
     /*
-     | lastmod for a page is the modified time of the view that renders it,
-     | so it moves when the page's content actually changes and not on every
-     | deploy. changefreq and priority are gone: Google ignores both.
+     | lastmod is the date a page's content last really changed, taken from
+     | the dates the site already shows readers: page_updated in
+     | config/content.php for service pages, 'updated' on each case study and
+     | Amazon case file, the upload date of a video, and the database for
+     | posts. A page with no recorded date gets no lastmod at all.
      |
-     | Deploys must preserve file mtimes for this to mean anything. A plain
-     | git pull does (it only touches changed files); an upload tool that
-     | resets every timestamp would make every page look freshly edited.
+     | It used to be the view file's modified time. Deploys are uploads,
+     | which reset every timestamp, so every page claimed to have changed on
+     | every deploy, and Google learns to ignore a lastmod that does that.
+     | Change a date in content.php only when the page's content changes.
     */
-    $viewTime = function (string $view): ?string {
-        $file = resource_path('views/' . str_replace('.', '/', $view) . '.blade.php');
-
-        return is_file($file) ? date(DATE_ATOM, filemtime($file)) : null;
+    $atom = fn (?string $date) => $date ? date(DATE_ATOM, strtotime($date)) : null;
+    $updated = config('content.page_updated', []);
+    $routeName = function (string $path): ?string {
+        try {
+            return app('router')->getRoutes()->match(\Illuminate\Http\Request::create($path))->getName();
+        } catch (\Throwable $e) {
+            return null;
+        }
     };
 
     $pages = [
@@ -384,27 +391,25 @@ Route::get('/sitemap.xml', function () {
 
     $urls = [];
     foreach ($pages as $path => $view) {
-        $urls[] = ['loc' => url($path), 'lastmod' => $viewTime($view)];
+        $urls[] = ['loc' => url($path), 'lastmod' => $atom($updated[$routeName($path)] ?? null)];
     }
 
-    // Config-driven pages: the later of the view and config/content.php.
-    $contentTime = filemtime(config_path('content.php'));
-    $later = fn (?string $a) => date(DATE_ATOM, max($a ? strtotime($a) : 0, $contentTime));
-    foreach (array_keys(config('content.case_studies', [])) as $slug) {
-        $urls[] = ['loc' => route('work.case', $slug), 'lastmod' => $later($viewTime('work-case'))];
+    foreach (config('content.case_studies', []) as $slug => $study) {
+        $urls[] = ['loc' => route('work.case', $slug), 'lastmod' => $atom($study['updated'] ?? null)];
     }
-    $casesTime = fn (string $view) => date(DATE_ATOM, max(strtotime($viewTime($view) ?? '@0'), \App\Support\AmazonCases::lastModified()));
-    $urls[] = ['loc' => route('work.amazon-cases'), 'lastmod' => $casesTime('work-amazon-cases')];
-    foreach (array_keys(\App\Support\AmazonCases::all()) as $slug) {
-        $urls[] = ['loc' => route('work.amazon-case', $slug), 'lastmod' => $casesTime('work-amazon-case')];
+    $cases = \App\Support\AmazonCases::all();
+    $caseDates = array_filter(array_map(fn ($c) => $c['updated'] ?? null, $cases));
+    $urls[] = ['loc' => route('work.amazon-cases'), 'lastmod' => $atom($caseDates ? max($caseDates) : null)];
+    foreach ($cases as $slug => $case) {
+        $urls[] = ['loc' => route('work.amazon-case', $slug), 'lastmod' => $atom($case['updated'] ?? null)];
     }
     foreach (array_keys(config('content.authors', [])) as $key) {
-        $urls[] = ['loc' => route('team.member', $key), 'lastmod' => $later($viewTime('team-member'))];
+        $urls[] = ['loc' => route('team.member', $key)];
     }
     // Watch pages carry a <video:video> block (Google's video sitemap
     // extension) so the file, thumbnail and length are found without a render.
     foreach (config('content.videos', []) as $slug => $video) {
-        $urls[] = ['loc' => route('videos.show', $slug), 'lastmod' => $later($viewTime('video')), 'video' => $video];
+        $urls[] = ['loc' => route('videos.show', $slug), 'lastmod' => $atom($video['uploaded'] ?? null), 'video' => $video];
     }
 
     $blogs = \App\Models\Blog::listed()->select('slug', 'updated_at')->orderBy('created_at', 'desc')->get();

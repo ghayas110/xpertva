@@ -77,13 +77,18 @@ class ImportBlogs extends Command
                 }
             }
 
-            $fields = [
-                'title' => $title,
-                'category' => $blogData['category'] ?? 'General',
-                'description' => $blogData['description'] ?? '',
-                'content' => $blogData['content'] ?? '',
-                'tags' => $blogData['tags'] ?? '',
-            ];
+            // Updating an existing post changes only the fields the JSON
+            // gives, so a file that restructures a post's body does not
+            // blank its tags or description. New posts get the defaults.
+            $fields = ['title' => $title];
+            foreach (['category', 'description', 'content', 'tags'] as $key) {
+                if (array_key_exists($key, $blogData)) {
+                    $fields[$key] = $blogData[$key];
+                }
+            }
+            if (!Blog::where('slug', $slug)->exists()) {
+                $fields += ['category' => 'General', 'description' => '', 'content' => '', 'tags' => ''];
+            }
 
             // Only touch the image when the import supplies one. Writing null
             // here used to wipe the cover of any existing post being updated.

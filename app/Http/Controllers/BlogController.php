@@ -9,10 +9,15 @@ class BlogController extends Controller
 {
     public function index(Request $request)
     {
-        // Misspelled categories that Google has already crawled. The posts
-        // themselves should be moved to the right category in the admin;
-        // this sends the old filter URL to the right one meanwhile.
-        $aliases = ['Webssite Deveelopment' => 'Website Development'];
+        // Categories merged by the 2026_12_09 tidy_blog_categories migration
+        // (keep the two lists the same). Google has crawled the old filter
+        // URLs, so each one 301s to the category its posts moved to.
+        $aliases = [
+            'Webssite Deveelopment' => 'Website Development',
+            'Amazon VA Services'    => 'Amazon Virtual Assistant',
+            'PPC'                   => 'Amazon PPC',
+            'Amazon, E-commerce'    => 'Amazon',
+        ];
         if (isset($aliases[$request->category])) {
             return redirect()->route('blog.index', array_filter([
                 'category' => $aliases[$request->category],

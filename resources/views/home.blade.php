@@ -116,8 +116,8 @@
                 <p class="stat__label">Brands supported since we opened in 2011</p>
             </li>
             <li data-anim data-anim-delay="0.24">
-                <p class="stat__value"><span data-count="98" data-suffix="%">98%</span></p>
-                <p class="stat__label">Client satisfaction across active accounts</p>
+                <p class="stat__value"><span data-count="15" data-suffix=" yrs">15 yrs</span></p>
+                <p class="stat__label">Running marketplace accounts for sellers</p>
             </li>
         </ul>
     </div>

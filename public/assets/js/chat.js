@@ -305,4 +305,24 @@
       .catch(function () { forget(); });
     timer = setInterval(poll, 45000);
   }
+
+  /* On phones the bubble sits over the text being read (SEO audit, 9 Dec
+     2026). Tuck it away while the reader scrolls down, bring it back the
+     moment they scroll up, stop, or reach the end of the page. Never while
+     the panel is open, and never when the visitor prefers reduced motion
+     (the class then only hides, without the slide). */
+  var small = window.matchMedia('(max-width: 700px)');
+  var lastY = window.scrollY;
+  var idle  = null;
+  function untuck() { root.classList.remove('chat--tucked'); }
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    var atEnd = window.innerHeight + y >= document.documentElement.scrollHeight - 40;
+    if (!small.matches || open || atEnd || y < 200) { untuck(); lastY = y; return; }
+    if (y > lastY + 6) root.classList.add('chat--tucked');
+    else if (y < lastY - 6) untuck();
+    lastY = y;
+    clearTimeout(idle);
+    idle = setTimeout(untuck, 1200);
+  }, { passive: true });
 })();

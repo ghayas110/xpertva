@@ -4,7 +4,7 @@
      Every figure there was read off a Seller Central screenshot, and each
      row on this page links to the screenshot it came from. --}}
 @section('title', $study['title'] . ' | XpertVA')
-@section('meta_description', \Illuminate\Support\Str::limit($study['summary'], 155))
+@section('meta_description', \Illuminate\Support\Str::limit($study['summary'], 155, '…', true))
 
 @php
     $url = route('work.case', $slug);

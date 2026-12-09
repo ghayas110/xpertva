@@ -730,6 +730,10 @@ html.lenis,html.lenis body{height:auto}
 }
 .chat__bubble:hover{background:#0C5F58;transform:translateY(-2px)}
 .chat__bubble:active{transform:translateY(0) scale(.96)}
+.chat{transition:transform .3s var(--ease),opacity .3s var(--ease)}
+.chat--tucked{transform:translateY(calc(100% + 1.5rem));opacity:0;pointer-events:none}
+@media (max-width:700px){.chat__bubble{width:50px;height:50px}}
+@media (prefers-reduced-motion:reduce){.chat{transition:none}}
 .chat__dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:var(--r-pill);
   background:#E5484D;border:2px solid var(--paper)}
 
@@ -856,5 +860,5 @@ picture{display:contents}
 .watch{display:grid;gap:clamp(1.75rem,4vw,3.5rem);align-items:center;margin-top:1.25rem}
 @media (min-width:900px){.watch{grid-template-columns:minmax(0,26rem) 1fr}}
 .watch__player{border-radius:var(--r);overflow:hidden;background:var(--surface-dark)}
-.watch__player video{display:block;width:100%;height:auto;aspect-ratio:480/528}
+.watch__player video{display:block;width:100%;height:auto;aspect-ratio:528/480}
 .quote__watch{display:inline-block;margin-top:.9rem;font-size:.9rem;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}

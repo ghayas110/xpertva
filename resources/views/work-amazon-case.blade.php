@@ -4,7 +4,7 @@
      Each page links to the service pages it belongs to, and those pages
      link back through site/case-files.blade.php. --}}
 @section('title', $case['title'] . ' | XpertVA')
-@section('meta_description', \Illuminate\Support\Str::limit($case['summary'], 155))
+@section('meta_description', \Illuminate\Support\Str::limit($case['summary'], 155, '…', true))
 @section('head_tone', 'site-head--on-dark')
 
 @php

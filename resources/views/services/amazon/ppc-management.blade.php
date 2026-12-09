@@ -1,14 +1,14 @@
 @extends('layouts.site')
 
 @section('title', 'Amazon PPC Management Services | XpertVA')
-@section('meta_description', 'Amazon PPC management that lowers ACoS and scales revenue. Sponsored Products, Brands, Display and DSP campaigns run by certified Amazon Ads experts.')
+@section('meta_description', 'Amazon PPC management that lowers ACoS and scales revenue. Sponsored Products, Brands, Display and DSP campaigns managed against your break-even ACoS.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
 <link rel="canonical" href="{{ url('/services/amazon/ppc-management') }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Amazon PPC Management Services | XpertVA">
-<meta property="og:description" content="Lower ACoS, raise TACoS-aware profit, and scale Amazon ad spend with certified Amazon Ads specialists.">
+<meta property="og:description" content="Lower ACoS, raise TACoS-aware profit, and scale Amazon ad spend, managed against your break-even ACoS.">
 <meta property="og:url" content="{{ url('/services/amazon/ppc-management') }}">
 <meta name="keywords" content="amazon ppc management, amazon advertising agency, sponsored products management, amazon ppc agency, lower acos amazon, amazon ads management, amazon dsp, amazon sponsored brands">
 <meta property="og:image" content="{{ asset('assets/proof/hero-dashboard.jpg') }}">
@@ -58,13 +58,13 @@
         </a>
             <h1 class="display display--sm mb-3">Amazon PPC Management Services</h1>
             <p class="lede mb-3">
-                Lower ACoS, scale profitable ad spend, and own branded search with certified Amazon Ads specialists managing Sponsored Products, Sponsored Brands, Sponsored Display, and Amazon DSP.
+                Lower ACoS, scale profitable ad spend, and own branded search, with one named specialist managing Sponsored Products, Sponsored Brands, Sponsored Display, and Amazon DSP.
             </p>
             @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>
-                    <strong>Amazon PPC management</strong> is the ongoing optimization of Sponsored Products, Sponsored Brands, Sponsored Display, and DSP campaigns to drive profitable sales while controlling ACoS and TACoS. A well-managed Amazon Ads account typically lowers ACoS by 20-35% within 60 days.
+                    <strong>Amazon PPC management</strong> is the ongoing optimization of Sponsored Products, Sponsored Brands, Sponsored Display, and DSP campaigns to drive profitable sales while controlling ACoS and TACoS. Every bid change is judged against the break-even ACoS worked out from your own margins.
                 </p>
             </div>
         <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
@@ -174,7 +174,7 @@
 
     @include('site.cta', [
     'heading' => 'Lower Your Amazon ACoS This Quarter',
-    'body'    => 'Free PPC audit with a 90-day scaling plan from a certified Amazon Ads specialist.',
+    'body'    => 'Free PPC audit with a 90-day scaling plan, written from your own search term and margin data.',
 ])
 
 @endsection

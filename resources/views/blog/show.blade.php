@@ -5,7 +5,7 @@
 {{-- The <title> uses the short keyword-first version from config/content.php
      (seo_titles); the H1 below keeps the full title from the admin. --}}
 @section('title', $blog->seoTitle() . ' | XpertVA')
-@section('meta_description', \Illuminate\Support\Str::limit(strip_tags($blog->description ?? $blog->content), 155))
+@section('meta_description', \Illuminate\Support\Str::limit(strip_tags($blog->description ?? $blog->content), 155, '…', true))
 
 @php
     /*
@@ -28,7 +28,7 @@
 <link rel="canonical" href="{{ url()->current() }}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{{ $blog->seoTitle() }}">
-<meta property="og:description" content="{{ \Illuminate\Support\Str::limit(strip_tags($blog->description ?? $blog->content), 155) }}">
+<meta property="og:description" content="{{ \Illuminate\Support\Str::limit(strip_tags($blog->description ?? $blog->content), 155, '…', true) }}">
 <meta property="og:url" content="{{ url()->current() }}">
 <meta property="og:image" content="{{ $cover }}">
 <meta property="article:published_time" content="{{ $blog->created_at->toIso8601String() }}">
@@ -43,7 +43,7 @@
   "@@context": "https://schema.org",
   "@@type": "BlogPosting",
   "headline": {!! json_encode($blog->title) !!},
-  "description": {!! json_encode(\Illuminate\Support\Str::limit(strip_tags($blog->description ?? $blog->content), 155)) !!},
+  "description": {!! json_encode(\Illuminate\Support\Str::limit(strip_tags($blog->description ?? $blog->content), 155, '…', true)) !!},
   "image": "{{ $cover }}",
   "wordCount": {{ $wordCount }},
   "articleSection": {!! json_encode($blog->category) !!},

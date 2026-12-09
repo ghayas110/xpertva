@@ -49,12 +49,12 @@
                 <p class="stat__label">Websites and digital products delivered</p>
             </li>
             <li data-anim data-anim-delay="0.16">
-                <p class="stat__value"><span data-count="98" data-suffix="%">98%</span></p>
-                <p class="stat__label">Client satisfaction across active accounts</p>
+                <p class="stat__value"><span data-count="15" data-suffix=" yrs">15 yrs</span></p>
+                <p class="stat__label">Running marketplace accounts for sellers</p>
             </li>
             <li data-anim data-anim-delay="0.24">
-                <p class="stat__value"><span data-count="4.9" data-decimals="1">4.9</span></p>
-                <p class="stat__label">Average client rating out of five</p>
+                <p class="stat__value"><span data-count="9">9</span></p>
+                <p class="stat__label">Amazon cases published with Amazon's own replies</p>
             </li>
         </ul>
     </div>
