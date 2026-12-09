@@ -354,4 +354,37 @@ return [
     */
     'review_profile' => null,
 
+    /*
+    | Videos, one watch page each at /videos/{slug}.
+    |
+    | Google only indexes a video found on a page where the video is the main
+    | content. The testimonial on the home and team pages sits beside a quote,
+    | so Search Console reports it as "not the main content" and never indexes
+    | it. Each entry here gets its own watch page, VideoObject schema and a
+    | video sitemap entry.
+    |
+    | 'uploaded' is the day the file first went on the site (its first commit).
+    | 'duration' is ISO 8601, read from the file. 'transcript' is a list of
+    | paragraphs; leave it null until someone has written it down from the
+    | recording, and the page simply leaves that section out.
+    */
+    'videos' => [
+        'amazon-seller-video-testimonial' => [
+            'title'       => 'Amazon Seller Video Testimonial | XpertVA',
+            'h1'          => 'An Amazon seller on working with XpertVA',
+            'description' => 'A US Amazon seller in the home and lighting category talks, in their own words, about having XpertVA run their Seller Central account. A 1 minute 32 second unscripted client video.',
+            'file'        => 'assets/videos/customer.mp4',
+            'poster'      => 'assets/images/customer-poster.jpg',
+            'width'       => 480,
+            'height'      => 528,
+            'duration'    => 'PT1M32S',
+            'length'      => '1 min 32 s',
+            'uploaded'    => '2026-11-03',
+            'speaker'     => 'Managed Amazon seller',
+            'context'     => 'US marketplace, home and lighting category',
+            'transcript'  => null,
+            'services'    => ['services.amazon', 'services.amazon-va'],
+        ],
+    ],
+
 ];

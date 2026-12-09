@@ -38,7 +38,7 @@
 @push('schema')
 <script type="application/ld+json">
 {!! json_encode(array_filter([
-    '@context' => 'https://schema.org',
+    '@@context' => 'https://schema.org',
     '@type' => 'Article',
     'headline' => $case['h1'],
     'description' => $case['summary'],

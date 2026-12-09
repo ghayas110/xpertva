@@ -302,6 +302,9 @@
                 <figcaption data-anim data-anim-delay="0.1">
                     <strong>Managed Amazon seller</strong>
                     US marketplace, home and lighting category
+                    @if (Route::has('videos.show') && isset(config('content.videos', [])['amazon-seller-video-testimonial']))
+                        <a class="quote__watch" href="{{ route('videos.show', 'amazon-seller-video-testimonial') }}">Watch the full video testimonial</a>
+                    @endif
                 </figcaption>
             </div>
             <div class="quote__media reveal-media" data-anim data-anim-delay="0.15">

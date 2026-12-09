@@ -19,7 +19,7 @@
 
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/bricolage.woff2') }}" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/geist.woff2') }}" crossorigin>
-    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=14">
+    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=15">
 
     @if ($gaId = config('services.google_analytics.id'))
         {{-- Google tag, exactly as Google issued it for this property.

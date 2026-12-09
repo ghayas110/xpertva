@@ -117,6 +117,14 @@ Route::get('/work/{case}', function (string $case) {
     return view('work-case', ['slug' => $case, 'study' => $study]);
 })->where('case', '[a-z0-9-]+')->name('work.case');
 
+// Video watch pages (config/content.php, videos). Google indexes a video
+// only from a page where it is the main content.
+Route::get('/videos/{slug}', function (string $slug) {
+    $video = config('content.videos', [])[$slug] ?? abort(404);
+
+    return view('video', compact('slug', 'video'));
+})->where('slug', '[a-z0-9-]+')->name('videos.show');
+
 Route::get('/team', function () {
     return view('team');
 })->name('team');
@@ -393,6 +401,11 @@ Route::get('/sitemap.xml', function () {
     foreach (array_keys(config('content.authors', [])) as $key) {
         $urls[] = ['loc' => route('team.member', $key), 'lastmod' => $later($viewTime('team-member'))];
     }
+    // Watch pages carry a <video:video> block (Google's video sitemap
+    // extension) so the file, thumbnail and length are found without a render.
+    foreach (config('content.videos', []) as $slug => $video) {
+        $urls[] = ['loc' => route('videos.show', $slug), 'lastmod' => $later($viewTime('video')), 'video' => $video];
+    }
 
     $blogs = \App\Models\Blog::listed()->select('slug', 'updated_at')->orderBy('created_at', 'desc')->get();
     $urls[] = ['loc' => url('/blog'), 'lastmod' => optional($blogs->max('updated_at'))->toAtomString()];
@@ -401,12 +414,25 @@ Route::get('/sitemap.xml', function () {
     }
 
     $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-    $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+    $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">' . "\n";
     foreach ($urls as $url) {
         $xml .= "  <url>\n";
         $xml .= "    <loc>" . e($url['loc']) . "</loc>\n";
         if (!empty($url['lastmod'])) {
             $xml .= "    <lastmod>" . $url['lastmod'] . "</lastmod>\n";
+        }
+        if (!empty($url['video'])) {
+            $v = $url['video'];
+            preg_match('/PT(?:(\d+)M)?(?:(\d+)S)?/', $v['duration'], $d);
+            $xml .= "    <video:video>\n";
+            $xml .= "      <video:thumbnail_loc>" . e(asset($v['poster'])) . "</video:thumbnail_loc>\n";
+            $xml .= "      <video:title>" . e($v['h1']) . "</video:title>\n";
+            $xml .= "      <video:description>" . e($v['description']) . "</video:description>\n";
+            $xml .= "      <video:content_loc>" . e(asset($v['file'])) . "</video:content_loc>\n";
+            $xml .= "      <video:duration>" . (((int) ($d[1] ?? 0)) * 60 + (int) ($d[2] ?? 0)) . "</video:duration>\n";
+            $xml .= "      <video:publication_date>" . e($v['uploaded']) . "</video:publication_date>\n";
+            $xml .= "      <video:family_friendly>yes</video:family_friendly>\n";
+            $xml .= "    </video:video>\n";
         }
         $xml .= "  </url>\n";
     }
