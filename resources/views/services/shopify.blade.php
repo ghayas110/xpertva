@@ -24,14 +24,14 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Shopify store setup, theme customisation, catalogue and inventory management, app integration, and conversion rate optimisation for direct to consumer brands.",
-  "url": "{{ url('/services/shopify') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/shopify') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
+    'listingAudit' => false,
     'title' => 'Shopify Store Management Services',
     'kicker' => 'Shopify services',
     'lede'     => 'Your own store is the one channel nobody can suspend. We build it, stock it, and keep the checkout converting.',

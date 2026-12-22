@@ -24,14 +24,14 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "eBay store design, listing creation and templates, Promoted Listings advertising, feedback and returns management, and order processing.",
-  "url": "{{ url('/services/ebay') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/ebay') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
+    'listingAudit' => false,
     'title' => 'eBay Store Management Services',
     'kicker' => 'eBay services',
     'lede'     => 'An eBay store still moves serious volume in the right categories. It just needs someone working it daily.',

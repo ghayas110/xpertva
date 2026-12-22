@@ -24,8 +24,7 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Full service Amazon Seller Central management covering listing optimisation, PPC advertising, SEO and keyword research, A+ content and storefront design, account health and brand protection.",
-  "url": "{{ url('/services/amazon') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/amazon') }}"
 }
 </script>
 <script type="application/ld+json">
@@ -33,8 +32,9 @@
   "@@context": "https://schema.org",
   "@@type": "BreadcrumbList",
   "itemListElement": [
-    { "@@type": "ListItem", "position": 1, "name": "Services", "item": "{{ url('/services') }}" },
-    { "@@type": "ListItem", "position": 2, "name": "Amazon", "item": "{{ url('/services/amazon') }}" }
+    { "@@type": "ListItem", "position": 1, "name": "Home", "item": "{{ url('/') }}" },
+    { "@@type": "ListItem", "position": 2, "name": "Services", "item": "{{ url('/services') }}" },
+    { "@@type": "ListItem", "position": 3, "name": "Amazon", "item": "{{ url('/services/amazon') }}" }
   ]
 }
 </script>
@@ -82,7 +82,7 @@
             </li>
             <li data-anim data-anim-delay="0.08">
                 <p class="stat__value"><span data-count="85277">85,277</span></p>
-                <p class="stat__label">Units shipped on that same account</p>
+                <p class="stat__label">Units ordered on that same account</p>
             </li>
             <li data-anim data-anim-delay="0.16">
                 <p class="stat__value"><span data-count="500" data-suffix="+">500+</span></p>
@@ -174,6 +174,30 @@
                     <h3>{{ $item[0] }}</h3>
                     <p>{{ $item[1] }}</p>
                 </div>
+            @endforeach
+        </div>
+    </div>
+</section>
+
+{{-- Single jobs: pages for the searches that are not ongoing management --}}
+<section class="section--tight" style="padding-block:clamp(3rem,6vw,5rem)">
+    <div class="wrap">
+        <h2 class="h3 mb-2">Starting out, or fixing one thing</h2>
+        <p class="body mb-3">Not every job is ongoing management. These are the ones sellers most often bring us on their own.</p>
+        <div class="related">
+            @foreach ([
+                ['Amazon store setup', 'services.amazon.store-setup'],
+                ['Amazon product listing services', 'services.amazon.product-listing'],
+                ['Amazon ASIN reinstatement', 'services.amazon.asin-reinstatement'],
+                ['Amazon store management', 'services.amazon-ops'],
+                ['Amazon Vendor Central management', 'services.amazon.vendor-central'],
+                ['Amazon virtual assistant services', 'services.amazon-va'],
+            ] as [$label, $routeName])
+                @continue(! \Illuminate\Support\Facades\Route::has($routeName))
+                <a href="{{ route($routeName) }}">
+                    <span>{{ $label }}</span>
+                    @include('site.arrow')
+                </a>
             @endforeach
         </div>
     </div>

@@ -71,21 +71,21 @@
                         'img'    => 'assets/proof/case-year.jpg',
                         'figure' => '$9,226,488.00',
                         'title'  => 'Fourteen months on one managed account',
-                        'body'   => '54,039 orders and 85,277 units between September 2024 and November 2025, with units ordered climbing steadily across the period.',
+                        'body'   => '54,039 order items and 85,277 units between September 2024 and November 2025, with units ordered climbing steadily across the period.',
                         'alt'    => 'Amazon Seller Central sales dashboard showing 9,226,488 dollars in ordered product sales and a rising units ordered trend from September 2024 to November 2025.',
                     ],
                     [
                         'img'    => 'assets/proof/case-q4.jpg',
                         'figure' => '$2,086,577.20',
                         'title'  => 'Peak season, October to December 2024',
-                        'body'   => '7,638 orders and 12,585 units through the busiest quarter of the retail year.',
+                        'body'   => '7,638 order items and 12,585 units through the busiest quarter of the retail year.',
                         'alt'    => 'Amazon Seller Central sales snapshot for October to December 2024 showing 2,086,577 dollars and 20 cents in ordered product sales.',
                     ],
                     [
                         'img'    => 'assets/proof/case-q1.jpg',
                         'figure' => '$976,715.50',
                         'title'  => 'A single quarter, earlier in the same account',
-                        'body'   => '4,308 orders and 7,355 units of ordered product sales across the quarter.',
+                        'body'   => '4,308 order items and 7,355 units of ordered product sales across the quarter.',
                         'alt'    => 'Amazon Seller Central sales snapshot showing 976,715 dollars and 50 cents in ordered product sales from 4,308 order items.',
                     ],
                 ];
@@ -132,10 +132,10 @@
         @php
         $portfolio = [
         // INFOGRAPHICS
-        ['title' => 'Collins smart Ceiling fan', 'cat' => 'Infographics', 'img' => 'images/fan.jpg', 'desc' => 'Infographics & lifestyle images.', 'ar' => 1.0],
+        ['title' => 'Smart ceiling fan', 'cat' => 'Infographics', 'img' => 'images/fan.jpg', 'desc' => 'Infographics & lifestyle images.', 'ar' => 1.0],
         ['title' => 'Rechargeable table lamps', 'cat' => 'Infographics', 'img' => 'images/lightning-lamp.jpg', 'desc' => 'Lighting solutions for modern living.', 'ar' => 1.0],
-        ['title' => 'Legrand - 15a Self Test Outlet', 'cat' => 'Infographics', 'img' => 'images/self-test-outlet.jpg', 'desc' => 'Product feature highlights.', 'ar' => 1.0],
-        ['title' => 'BUBRITE:Traverse LED', 'cat' => 'Infographics', 'img' => 'images/Transverse-led.jpg', 'desc' => 'High quality rendering.', 'ar' => 1.0],
+        ['title' => '15A self-test outlet', 'cat' => 'Infographics', 'img' => 'images/self-test-outlet.jpg', 'desc' => 'Product feature highlights.', 'ar' => 1.0],
+        ['title' => 'LED light fixture', 'cat' => 'Infographics', 'img' => 'images/Transverse-led.jpg', 'desc' => 'High quality rendering.', 'ar' => 1.0],
         ['title' => 'Chandelier Lift System', 'cat' => 'Infographics', 'img' => 'images/chandelier-lift-system.jpg', 'desc' => 'Infographics integration.', 'ar' => 1.0],
 
         // A TO Z CLAIM
@@ -202,14 +202,14 @@
         ['title' => 'FBA Reimbursement', 'cat' => 'Reimbursement', 'img' => 'reimbursement/fba-reimbursement-approved-3.jpg', 'desc' => 'Lost inventory recovered', 'ar' => 0.228],
 
         // SUCCESS STORIES
-        ['title' => 'SDS Account Growth', 'cat' => 'Success Stories', 'img' => 'case-study-sds/sales-march-2024.jpg', 'desc' => 'Yearly growth metrics', 'ar' => 0.506],
-        ['title' => 'SDS Account Growth', 'cat' => 'Success Stories', 'img' => 'case-study-sds/sales-last-quarter-2025.jpg', 'desc' => 'Quarterly progress', 'ar' => 0.5],
-        ['title' => 'SDS Account Growth', 'cat' => 'Success Stories', 'img' => 'case-study-sds/sales-q1-2024.jpg', 'desc' => 'Sales explosion', 'ar' => 0.506],
-        ['title' => 'SDS Account Growth', 'cat' => 'Success Stories', 'img' => 'case-study-sds/sales-q4-2024.jpg', 'desc' => 'Peak season review', 'ar' => 0.509],
-        ['title' => 'SDS Account Growth', 'cat' => 'Success Stories', 'img' => 'case-study-sds/sales-september-2024.jpg', 'desc' => 'Constant momentum', 'ar' => 0.505],
+        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-march-2024.jpg', 'desc' => 'Yearly growth metrics', 'ar' => 0.506],
+        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-last-quarter-2025.jpg', 'desc' => 'Quarterly progress', 'ar' => 0.5],
+        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-q1-2024.jpg', 'desc' => 'Sales explosion', 'ar' => 0.506],
+        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-q4-2024.jpg', 'desc' => 'Peak season review', 'ar' => 0.509],
+        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-september-2024.jpg', 'desc' => 'Constant momentum', 'ar' => 0.505],
 
-        ['title' => 'Tubelox Toyz Growth', 'cat' => 'Success Stories', 'img' => 'case-study-tubelox/sales-q1-2024.png', 'desc' => 'Bestseller rankings', 'ar' => 0.556],
-        ['title' => 'Tubelox Toyz Growth', 'cat' => 'Success Stories', 'img' => 'case-study-tubelox/sales-q4-2024.png', 'desc' => 'Holiday rush sales', 'ar' => 0.555],
+        ['title' => 'Toy Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-toy-brand/sales-q1-2024.png', 'desc' => 'Bestseller rankings', 'ar' => 0.556],
+        ['title' => 'Toy Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-toy-brand/sales-q4-2024.png', 'desc' => 'Holiday rush sales', 'ar' => 0.555],
         ];
         @endphp
 

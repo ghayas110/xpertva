@@ -20,7 +20,11 @@ Key facts:
 - [Amazon SEO and keyword research](https://xpertva.com/services/amazon/seo-keyword-research)
 - [Amazon A+ Content and Storefront design](https://xpertva.com/services/amazon/a-plus-storefront)
 - [Amazon brand protection](https://xpertva.com/services/amazon/brand-protection): hijacker removal, counterfeit reports and MAP enforcement through Brand Registry
-- [Amazon operations](https://xpertva.com/services/amazon-operations): forecasting, replenishment and Brand Registry
+- [Amazon ASIN reinstatement](https://xpertva.com/services/amazon/asin-reinstatement): deactivated and suppressed ASINs diagnosed, fixed and appealed with a Plan of Action where needed
+- [Amazon store setup](https://xpertva.com/services/amazon/store-setup): seller account registration, Brand Registry, first listings, FBA and the Amazon Store for brands launching on Amazon
+- [Amazon product listing services](https://xpertva.com/services/amazon/product-listing): new ASINs, variation families and bulk flat-file catalogue uploads
+- [Amazon Vendor Central management](https://xpertva.com/services/amazon/vendor-central): purchase orders, chargeback disputes, content and advertising for 1P vendors
+- [Amazon store management](https://xpertva.com/services/amazon-operations): daily store operations, inventory and FBA shipments, cases, pricing and reimbursements
 
 ## Other services
 
@@ -59,6 +63,14 @@ Key facts:
 - [How to optimize an Amazon listing](https://xpertva.com/blog/amazon-listing-optimization-in-2026-how-to-rank-higher-and-convert-more-shoppers)
 - [Amazon account health: how to avoid suspension](https://xpertva.com/blog/why-amazon-account-management-can-make-or-break-your-store-and-how-xpertva-handles-it-for-you)
 - [Virtual assistant cost: offshore VA vs in-house hire](https://xpertva.com/blog/virtual-assistant-cost-in-2026-offshore-va-vs-in-house-hire)
+- [How to get a deactivated Amazon ASIN reinstated](https://xpertva.com/blog/how-to-reinstate-a-deactivated-amazon-asin)
+- [Amazon store setup checklist](https://xpertva.com/blog/amazon-store-setup-checklist)
+- [Amazon Vendor Central vs Seller Central](https://xpertva.com/blog/amazon-vendor-central-vs-seller-central)
+- [How to remove hijackers on Amazon](https://xpertva.com/blog/how-to-remove-hijackers-on-amazon)
+- [Amazon store management checklist](https://xpertva.com/blog/amazon-store-management-checklist)
+- [How to list products on Walmart Marketplace](https://xpertva.com/blog/how-to-list-products-on-walmart-marketplace)
+- [eBay store management checklist](https://xpertva.com/blog/ebay-store-management-checklist)
+- [Shopify store management checklist](https://xpertva.com/blog/shopify-store-management-checklist)
 - [All articles](https://xpertva.com/blog)
 
 ## Company

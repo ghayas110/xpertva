@@ -41,13 +41,29 @@ return [
             'label' => 'Amazon brand protection',
             'pitch' => 'Hijacker removal, counterfeit reports and MAP enforcement through Brand Registry, with a monthly record of what was filed.',
         ],
+        'services.amazon.asin-reinstatement' => [
+            'label' => 'Amazon ASIN reinstatement',
+            'pitch' => 'ASIN taken down? We find the reason in Account Health, fix the listing, and file the appeal or Plan of Action until it sells again.',
+        ],
+        'services.amazon.store-setup' => [
+            'label' => 'Amazon store setup',
+            'pitch' => 'Opening on Amazon? We set up the seller account, Brand Registry, first listings, FBA and your Amazon Store in the right order.',
+        ],
+        'services.amazon.product-listing' => [
+            'label' => 'Amazon product listing services',
+            'pitch' => 'New products or a whole catalogue to add? We create the listings, build the variations and clear every upload error.',
+        ],
+        'services.amazon.vendor-central' => [
+            'label' => 'Amazon Vendor Central management',
+            'pitch' => 'Selling to Amazon as a 1P vendor? We confirm POs, dispute chargebacks, fix detail pages and run your vendor advertising.',
+        ],
         'services.amazon.account-management' => [
             'label' => 'Amazon account health management',
             'pitch' => 'We watch account health daily, handle cases and appeals, and fix listing errors before they turn into suspensions.',
         ],
         'services.amazon-ops' => [
-            'label' => 'Amazon operations',
-            'pitch' => 'Forecasting, replenishment, cases and Brand Registry run by an operator who knows your catalogue.',
+            'label' => 'Amazon store management',
+            'pitch' => 'We run your Amazon store every day: stock, FBA shipments, cases, pricing and reimbursements, handled by an operator who knows your catalogue.',
         ],
         'services.amazon-va' => [
             'label' => 'Amazon virtual assistant services',
@@ -75,7 +91,8 @@ return [
     'post_service' => [
         'amazon-ppc-management-in-2026-how-to-lower-acos-and-scale-profitably' => 'services.amazon.ppc-management',
         'amazon-listing-optimization-in-2026-how-to-rank-higher-and-convert-more-shoppers' => 'services.amazon.listing-optimization',
-        'how-to-list-items-on-amazon-a-step-by-step-guide-for-sellers' => 'services.amazon.listing-optimization',
+        // A how-to-list guide is about creating listings, so it supports the product listing page.
+        'how-to-list-items-on-amazon-a-step-by-step-guide-for-sellers' => 'services.amazon.product-listing',
         'why-amazon-account-management-can-make-or-break-your-store-and-how-xpertva-handles-it-for-you' => 'services.amazon.account-management',
         // Amazon VA cluster (from the keyword brief, 2026-11-25). The service
         // page targets "amazon virtual assistant services"; these three take
@@ -93,6 +110,15 @@ return [
         'how-long-does-it-take-to-build-design-a-website-in-usa' => 'services.web-dev',
         'graphic-designing-service-making-a-name-graphically' => 'services.design',
         'social-media-management-for-ecommerce-brands-a-practical-guide-for-2026' => 'services.marketing',
+        // Keyword cluster (15 Dec 2026): one post per landing page.
+        'how-to-reinstate-a-deactivated-amazon-asin' => 'services.amazon.asin-reinstatement',
+        'amazon-store-setup-checklist' => 'services.amazon.store-setup',
+        'amazon-vendor-central-vs-seller-central' => 'services.amazon.vendor-central',
+        'how-to-remove-hijackers-on-amazon' => 'services.amazon.brand-protection',
+        'amazon-store-management-checklist' => 'services.amazon-ops',
+        'how-to-list-products-on-walmart-marketplace' => 'services.walmart',
+        'ebay-store-management-checklist' => 'services.ebay',
+        'shopify-store-management-checklist' => 'services.shopify',
     ],
 
     /*
@@ -129,11 +155,15 @@ return [
     |
     */
     'page_updated' => [
-        'home'                                 => '2026-12-09',
+        'home'                                 => '2026-12-15',
         'team'                                 => '2026-12-09',
-        'services.amazon'                      => '2026-12-09',
+        'work'                                 => '2026-12-15',
+        'contact'                              => '2026-11-26',
+        'services.index'                       => '2026-11-26',
+        'privacy-policy'                       => '2026-11-23',
+        'services.amazon'                      => '2026-12-15',
         'services.amazon-va'                   => '2026-11-25',
-        'services.amazon-ops'                  => '2026-11-25',
+        'services.amazon-ops'                  => '2026-12-15',
         'services.va'                          => '2026-11-25',
         'services.shopify'                     => '2026-11-25',
         'services.walmart'                     => '2026-11-25',
@@ -147,8 +177,12 @@ return [
         'services.amazon.ppc-management'       => '2026-12-09',
         'services.amazon.seo-keyword-research' => '2026-11-26',
         'services.amazon.a-plus-storefront'    => '2026-11-26',
-        'services.amazon.account-management'   => '2026-12-09',
+        'services.amazon.account-management'   => '2026-12-15',
         'services.amazon.brand-protection'     => '2026-11-26',
+        'services.amazon.asin-reinstatement'   => '2026-12-15',
+        'services.amazon.store-setup'          => '2026-12-15',
+        'services.amazon.product-listing'      => '2026-12-15',
+        'services.amazon.vendor-central'       => '2026-12-15',
     ],
 
     /*
@@ -163,6 +197,14 @@ return [
     |
     */
     'seo_titles' => [
+        'how-to-reinstate-a-deactivated-amazon-asin' => 'Amazon ASIN Reinstatement: How to Get It Back',
+        'amazon-store-setup-checklist' => 'Amazon Store Setup Checklist for New Sellers',
+        'amazon-vendor-central-vs-seller-central' => 'Vendor Central vs Seller Central: Which to Use',
+        'how-to-remove-hijackers-on-amazon' => 'How to Remove Hijackers on Amazon',
+        'amazon-store-management-checklist' => 'Amazon Store Management Checklist',
+        'how-to-list-products-on-walmart-marketplace' => 'How to List Products on Walmart Marketplace',
+        'ebay-store-management-checklist' => 'eBay Store Management Checklist',
+        'shopify-store-management-checklist' => 'Shopify Store Management Checklist',
         'what-i-learned-about-ppc-management-the-hard-way' => 'Amazon PPC Mistakes: What I Learned the Hard Way',
         'a-4-step-guide-to-merging-listings-on-amazon-parent-child-variations-duplicate-asins' => 'How to Merge Listings on Amazon in 4 Steps',
         'the-ultimate-guide-to-training-your-amazon-virtual-assistant-for-maximum-efficiency' => 'How to Train an Amazon Virtual Assistant',
@@ -214,6 +256,8 @@ return [
                 'XpertVA runs marketplace operations for brands selling on Amazon, Shopify, Walmart and eBay: listings, advertising, account health and creative, handled by in-house operators.',
             ],
             'knowsAbout' => ['Amazon Seller Central', 'Amazon PPC', 'Amazon listing optimization', 'eCommerce operations'],
+            // Sitemap lastmod for the profile page; change it when the bio changes.
+            'updated'  => '2026-12-09',
         ],
         'ebraheem-azhar' => [
             'name'     => 'Ebraheem Azhar',
@@ -226,6 +270,7 @@ return [
                 'XpertVA puts one named operator on each client account, with a trained backup, across Amazon, Shopify, Walmart and eBay.',
             ],
             'knowsAbout' => ['Amazon virtual assistants', 'Amazon FBA operations', 'Seller Central account health'],
+            'updated'  => '2026-12-09',
         ],
     ],
 
@@ -240,6 +285,8 @@ return [
         'virtual-assistant-cost-in-2026-offshore-va-vs-in-house-hire' => 'ebraheem-azhar',
         'why-amazon-account-management-can-make-or-break-your-store-and-how-xpertva-handles-it-for-you' => 'ebraheem-azhar',
         'what-is-the-amazon-forecast-algorithm-a-sellers-guide-to-predicting-demand' => 'ebraheem-azhar',
+        'how-to-reinstate-a-deactivated-amazon-asin' => 'ebraheem-azhar',
+        'amazon-store-management-checklist' => 'ebraheem-azhar',
         // PPC and listing posts, and everything else, fall to the default
         'amazon-ppc-management-in-2026-how-to-lower-acos-and-scale-profitably' => 'ali-zaidi',
         'what-i-learned-about-ppc-management-the-hard-way' => 'ali-zaidi',
@@ -259,8 +306,10 @@ return [
     |
     | "earliest" and "latest" are the first and last reports we hold, not
     | the start and end of the engagement, because the engagement dates
-    | were not supplied. challenge and actions are null until the client
-    | writes them; the page shows those sections only when they are filled.
+    | were not supplied. challenge and actions are null until someone fills
+    | them in; the page shows those sections only when they are filled. For
+    | the $9.2M account the challenge is read straight off its dashboards and
+    | the actions were written by XpertVA (2026-12-09).
     |
     */
     'case_studies' => [
@@ -280,7 +329,7 @@ return [
             ],
             'before' => [
                 'label'  => 'March 2024',
-                'source' => 'assets/case-study-sds/sales-march-2024.jpg',
+                'source' => 'assets/case-study-amazon-brand/sales-march-2024.jpg',
                 'rows'   => [
                     ['Ordered product sales', '$288,423.84'],
                     ['Order items', '1,762'],
@@ -298,15 +347,24 @@ return [
                 'note'   => 'From Amazon\'s Business Performance Insights summary shown on the same dashboard.',
             ],
             'timeline' => [
-                ['Jan to Mar 2024', '$976,715.50', '4,308 order items, 7,355 units', 'assets/case-study-sds/sales-q1-2024.jpg'],
-                ['Sep 2024', '$658,138.75', '2,186 order items, 3,544 units', 'assets/case-study-sds/sales-september-2024.jpg'],
-                ['Oct to Dec 2024', '$2,086,577.20', '7,638 order items, 12,585 units', 'assets/case-study-sds/sales-q4-2024.jpg'],
-                ['15 Sep 2024 to 15 Nov 2025', '$9,226,488.00', '54,039 order items, 85,277 units', 'assets/case-study-sds/sales-last-quarter-2025.jpg'],
+                ['Jan to Mar 2024', '$976,715.50', '4,308 order items, 7,355 units', 'assets/case-study-amazon-brand/sales-q1-2024.jpg'],
+                ['Sep 2024', '$658,138.75', '2,186 order items, 3,544 units', 'assets/case-study-amazon-brand/sales-september-2024.jpg'],
+                ['Oct to Dec 2024', '$2,086,577.20', '7,638 order items, 12,585 units', 'assets/case-study-amazon-brand/sales-q4-2024.jpg'],
+                ['15 Sep 2024 to 15 Nov 2025', '$9,226,488.00', '54,039 order items, 85,277 units', 'assets/case-study-amazon-brand/sales-last-quarter-2025.jpg'],
             ],
-            'challenge' => null,
-            'actions'   => null,
+            'challenge' => [
+                'This was already a large account when our first report was taken: $976,715.50 across January to March 2024, and $288,423.84 in March alone. Demand was not the problem. Shoppers were reaching its listings; the account was not winning enough of the sales.',
+                'In October 2024 it held the featured offer (the Buy Box) on about 30% of its page views, going by Amazon\'s own year-on-year figures. On listings shared with other sellers, that means most shoppers who landed on the page bought from someone else. Traffic was not going to rescue it either: page views in October 2025 were 9% lower than a year earlier. Growth had to come from turning the visits the account already had into orders.',
+            ],
+            'actions'   => [
+                ['name' => 'Featured offer, ASIN by ASIN', 'desc' => 'We tracked featured offer share for each ASIN and worked out why each one was losing it: price, fulfilment method, stock level or account metrics. Fixes started with the products that carry the most volume.'],
+                ['name' => 'Priced to win the sale', 'desc' => 'Prices on the volume products were set to win the featured offer rather than to hold the highest price per unit. Between October 2024 and October 2025 the average selling price fell from $171 to $88 while units sold rose 145%.'],
+                ['name' => 'Account health kept clean', 'desc' => 'Order defect, late shipment and cancellation rates were checked every day, because a slip in any of them costs featured offer eligibility across the whole catalogue.'],
+                ['name' => 'Stock planned for peak', 'desc' => 'FBA inventory was sent in ahead of October to December 2024, the account\'s biggest quarter at $2,086,577.20, so the best sellers stayed in stock when demand was highest.'],
+                ['name' => 'Listings and ads aimed at conversion', 'desc' => 'Listings were rewritten for the searches that convert, and Sponsored Products bids were managed against the account\'s break-even ACoS, so existing traffic turned into more orders instead of more spend.'],
+            ],
             'published' => '2026-11-26',
-            'updated'   => '2026-11-26',
+            'updated'   => '2026-12-09',
         ],
         'toy-brand-amazon-q4-sales-up-6-6x' => [
             'title'     => 'Amazon Toy Brand Case Study: Q4 Sales Up 6.6x',
@@ -316,7 +374,7 @@ return [
             'channel'   => 'Amazon US',
             'timeframe' => 'January 2024 to October 2025',
             'related'   => ['services.amazon', 'services.amazon.account-management', 'services.amazon.ppc-management'],
-            'cover'     => 'assets/case-study-tubelox/sales-q4-2024.png',
+            'cover'     => 'assets/case-study-toy-brand/sales-q4-2024.png',
             'headline'  => [
                 ['value' => '6.6x', 'label' => 'Ordered product sales, Q4 2024 vs Q1 2024'],
                 ['value' => '$214,036', 'label' => 'Ordered product sales, October to December 2024'],
@@ -324,7 +382,7 @@ return [
             ],
             'before' => [
                 'label'  => 'January to March 2024',
-                'source' => 'assets/case-study-tubelox/sales-q1-2024.png',
+                'source' => 'assets/case-study-toy-brand/sales-q1-2024.png',
                 'rows'   => [
                     ['Ordered product sales', '$32,361.37'],
                     ['Order items', '189'],
@@ -333,7 +391,7 @@ return [
             ],
             'after' => [
                 'label'  => 'October to December 2024',
-                'source' => 'assets/case-study-tubelox/sales-q4-2024.png',
+                'source' => 'assets/case-study-toy-brand/sales-q4-2024.png',
                 'rows'   => [
                     ['Ordered product sales', '$214,036.28'],
                     ['Order items', '642'],
@@ -341,8 +399,8 @@ return [
                 ],
             ],
             'timeline' => [
-                ['Jan to Mar 2024', '$32,361.37', '189 order items, 243 units', 'assets/case-study-tubelox/sales-q1-2024.png'],
-                ['Oct to Dec 2024', '$214,036.28', '642 order items, 666 units', 'assets/case-study-tubelox/sales-q4-2024.png'],
+                ['Jan to Mar 2024', '$32,361.37', '189 order items, 243 units', 'assets/case-study-toy-brand/sales-q1-2024.png'],
+                ['Oct to Dec 2024', '$214,036.28', '642 order items, 666 units', 'assets/case-study-toy-brand/sales-q4-2024.png'],
                 ['Oct 2025', 'Featured offer 97.8%', '+96.6 percentage points year on year, per Amazon\'s insights summary', null],
             ],
             'challenge' => null,
@@ -390,7 +448,11 @@ return [
             'uploaded'    => '2026-11-03',
             'speaker'     => 'Managed Amazon seller',
             'context'     => 'US marketplace, home and lighting category',
-            'transcript'  => null,
+            'transcript'  => [
+                'My name is Marshall. I\'m an Amazon seller. I\'ve been selling on Amazon for close to 11 years, and I\'ve been working with the team at XpertVA for about 18 months. I can honestly say it\'s the best purchase I\'ve ever made for anything Amazon related. It\'s like having an entire expert team in my back pocket.',
+                'Whenever I need help, whether it comes to compliance or technical issues on Amazon, or optimizing and creating the best listings, XpertVA has been able to do it all for us. I know a lot about Amazon, but when I have questions, I go to my team at XpertVA. I love that I don\'t spend four to ten hours on the phone or in chats with Amazon Seller Support each week. The team at XpertVA is able to do that for me and create a real result.',
+                'Overall, it\'s a partnership with XpertVA. The small amount that I pay per month, versus the value that I\'m able to drive in terms of sales, is unparalleled. I\'ve worked with expert gurus, I\'ve worked with several different agencies, and none of them have been able to come close to driving the value and creating the actual feeling of partnership that I get with my team at XpertVA.',
+            ],
             'services'    => ['services.amazon', 'services.amazon-va'],
         ],
     ],

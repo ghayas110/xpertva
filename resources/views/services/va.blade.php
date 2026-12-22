@@ -24,8 +24,7 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Dedicated eCommerce virtual assistants trained on Amazon Seller Central, Shopify, Walmart and eBay for catalogue work, customer support, order management and reporting.",
-  "url": "{{ url('/services/virtual-assistant') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/virtual-assistant') }}"
 }
 </script>
 @endpush
@@ -88,7 +87,7 @@
         ['Amazon services', 'services.amazon'],
         ['Shopify services', 'services.shopify'],
         ['eBay services', 'services.ebay'],
-        ['Amazon operations', 'services.amazon-ops'],
+        ['Amazon store management', 'services.amazon-ops'],
     ],
 ])
 @endsection

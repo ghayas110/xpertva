@@ -24,8 +24,7 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Search engine optimisation, paid search and social, email and lifecycle marketing, and marketplace advertising for eCommerce brands.",
-  "url": "{{ url('/services/marketing-solutions') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/marketing-solutions') }}"
 }
 </script>
 @endpush

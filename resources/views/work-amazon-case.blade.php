@@ -10,7 +10,7 @@
 @php
     $url = route('work.amazon-case', $slug);
     $services = collect($case['services'])
-        ->map(fn ($r) => (config('content.services', [])[$r] ?? null) ? ['route' => $r] + config('content.services')[$r] : null)
+        ->map(fn ($r) => ((config('content.services', [])[$r] ?? null) && \Illuminate\Support\Facades\Route::has($r)) ? ['route' => $r] + config('content.services')[$r] : null)
         ->filter(fn ($s) => $s && Route::has($s['route']))
         ->values();
     $primary = $services->first();

@@ -35,7 +35,7 @@
     { "@@type": "Question", "name": "What is Amazon Account Health?", "acceptedAnswer": { "@@type": "Answer", "text": "Amazon Account Health is a Seller Central dashboard that tracks customer service performance (Order Defect Rate under 1%), policy compliance, and shipping performance. Amazon scores it from 0 to 1,000: 200 and above is Healthy, 100 to 199 is At Risk, and 0 to 99 is Critical, which means the account is at risk of deactivation." } },
     { "@@type": "Question", "name": "How do you appeal an Amazon suspension?", "acceptedAnswer": { "@@type": "Answer", "text": "An Amazon suspension appeal requires a Plan of Action (POA) that identifies the root cause, the immediate corrective actions taken, and the long-term preventive measures. We draft, submit, and escalate the POA through Seller Performance and Account Health Specialists." } },
     { "@@type": "Question", "name": "Can you recover lost FBA inventory reimbursements?", "acceptedAnswer": { "@@type": "Answer", "text": "Yes. We audit FBA inventory reports and file reimbursement claims for lost, damaged, and incorrectly weighed inventory, customer return discrepancies, and FBA fee overcharges, and track each claim until Amazon pays or explains the decision. Our FBA lost inventory case file shows one investigation in full." } },
-    { "@@type": "Question", "name": "What is an A-to-Z Guarantee Claim?", "acceptedAnswer": { "@@type": "Answer", "text": "An A-to-Z Guarantee Claim is a buyer-initiated dispute Amazon files when the customer believes they did not receive the item or it differs significantly from the listing. Unresolved A-to-Z claims hurt the Order Defect Rate and need a fact-based appeal within 30 days." } }
+    { "@@type": "Question", "name": "What is an A-to-Z Guarantee Claim?", "acceptedAnswer": { "@@type": "Answer", "text": "An A-to-Z Guarantee Claim is a buyer-initiated dispute Amazon files when the customer believes they did not receive the item or it differs significantly from the listing. Sellers have 72 hours to answer Amazon\u2019s request for information, and 30 calendar days to appeal a decision. Claims granted to the buyer count toward the Order Defect Rate." } }
   ]
 }
 </script>
@@ -84,7 +84,7 @@
                 ['Case Management', 'Opening, following up, and escalating Seller Central cases with Seller Performance and Account Health Specialists.'],
                 ['Suspension & Reinstatement', 'Plan of Action drafting and appeals for account, listing, and ASIN suspensions, including Section 3 violations.'],
                 ['Listing Issue Resolution', 'Fixing suppressed, stranded, blocked, and search-suppressed listings caused by missing attributes or policy flags.'],
-                ['A-to-Z Guarantee Claims', 'Fact-based responses to A-to-Z claims and chargebacks within Amazon\'s 30-day response window to protect ODR.'],
+                ['A-to-Z Guarantee Claims', 'Fact-based answers to A-to-Z claims and chargebacks inside Amazon\'s 72-hour window, and appeals within the 30 days Amazon allows, to protect ODR.'],
                 ['FBA Reimbursements', 'Inventory audits and reimbursement filings for lost, damaged, mis-weighed, and customer-returned units.'],
             ] as [$title, $desc])
             <div class="caps__item" data-anim>
@@ -93,6 +93,12 @@
             </div>
             @endforeach
         </div>
+        @if (\Illuminate\Support\Facades\Route::has('services.amazon.asin-reinstatement'))
+        <p class="body mt-4">
+            Only need deactivated listings back? Our <a class="tlink" href="{{ route('services.amazon.asin-reinstatement') }}">Amazon ASIN reinstatement service</a>
+            handles single ASINs and groups of them, without an ongoing contract.
+        </p>
+        @endif
         </div>
     </section>
 
@@ -159,7 +165,7 @@
                 ['What is Amazon Account Health?', 'A Seller Central dashboard tracking customer service, policy compliance, and shipping performance. Its Account Health Rating runs from 0 to 1,000: 200 and above is Healthy, 100 to 199 is At Risk, and 0 to 99 is Critical, which puts the account at risk of deactivation.'],
                 ['How do you appeal an Amazon suspension?', 'A Plan of Action (POA) that identifies root cause, immediate corrective actions, and long-term preventive measures. We draft, submit, and escalate it through Seller Performance.'],
                 ['Can you recover lost FBA reimbursements?', 'Yes. We audit FBA inventory and file claims for lost, damaged, mis-weighed inventory, customer return discrepancies, and fee overcharges, then follow each claim until Amazon pays or explains why not.'],
-                ['What is an A-to-Z Guarantee Claim?', 'A buyer-initiated dispute when the customer believes they did not receive the item or it differs from the listing. Unresolved claims hurt ODR and need a fact-based appeal within 30 days.'],
+                ['What is an A-to-Z Guarantee Claim?', 'A buyer-initiated dispute when the customer believes they did not receive the item or it differs from the listing. Sellers have 72 hours to answer Amazon’s request for information, and 30 calendar days to appeal a decision. Claims granted to the buyer count toward the Order Defect Rate.'],
                 ['Do you need my Seller Central password?', 'No. You add us as a secondary user under User Permissions, with access only to the areas the work needs. You never share your primary login and can remove our access at any time.'],
                 ['What happens if my account is suspended?', 'We read the notification, find the root cause from your account data, and write a Plan of Action that explains the cause, what has been fixed and what stops it happening again. You approve it before we submit, and we follow up until Amazon responds.'],
                 ['How quickly do you respond to a problem?', 'Your account manager checks the account every working day, so most issues are picked up the day they appear. Anything that threatens the account is raised with you straight away, not saved for the weekly report.'],

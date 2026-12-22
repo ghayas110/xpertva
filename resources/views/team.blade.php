@@ -132,30 +132,7 @@
 {{-- Testimonial --}}
 <section class="section" style="background:var(--paper-2)">
     <div class="wrap">
-        <figure class="quote">
-            <div>
-                <blockquote data-split-heading>
-                    "XpertVA helped scale my Amazon business beyond expectations.
-                    Their understanding of eCommerce sets them apart."
-                </blockquote>
-                {{-- TODO: replace with the client's name and company once cleared for publication. --}}
-                <figcaption data-anim data-anim-delay="0.1">
-                    <strong>Managed Amazon seller</strong>
-                    US marketplace, home and lighting category
-                    @if (Route::has('videos.show') && isset(config('content.videos', [])['amazon-seller-video-testimonial']))
-                        <a class="quote__watch" href="{{ route('videos.show', 'amazon-seller-video-testimonial') }}">Watch the full video testimonial</a>
-                    @endif
-                </figcaption>
-            </div>
-            <div class="quote__media reveal-media" data-anim data-anim-delay="0.15">
-                <video controls preload="none" playsinline
-                       poster="{{ asset('assets/images/customer-poster.jpg') }}"
-                       title="XpertVA client video testimonial">
-                    <source src="{{ asset('assets/videos/customer.mp4') }}" type="video/mp4">
-                    Your browser does not support video playback.
-                </video>
-            </div>
-        </figure>
+        @include('site.video-quote')
     </div>
 </section>
 

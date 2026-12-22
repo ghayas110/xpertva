@@ -24,14 +24,14 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Native and cross platform mobile app development for iOS and Android, plus progressive web apps, with store submission and release management included.",
-  "url": "{{ url('/services/mobile-app-development') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/mobile-app-development') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
+    'listingAudit' => false,
     'title' => 'Mobile App Development Services',
     'kicker' => 'Mobile app development',
     'lede'     => 'Worth building when repeat purchase is your business. Not worth building because a competitor has one.',

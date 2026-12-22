@@ -25,8 +25,7 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "End-to-end Amazon listing optimization including keyword research, title and bullet copywriting, A+ content, image optimization, and backend search terms to improve organic ranking and conversion rate on Amazon Seller Central.",
-  "url": "{{ url('/services/amazon/listing-optimization') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/amazon/listing-optimization') }}"
 }
 </script>
 <script type="application/ld+json">
@@ -91,9 +90,15 @@
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>
-                    <strong>Amazon listing optimization</strong> is the process of improving a product page (title, bullets, description, A+ content, images and backend search terms) so it ranks higher in Amazon's A10 search algorithm and converts more clicks into sales. A fully optimized listing typically lifts conversion rate by 15-40% and organic sessions by 25-60% within the first 30 days.
+                    <strong>Amazon listing optimization</strong> is the process of improving a product page (title, bullets, description, A+ content, images and backend search terms) so it ranks higher in Amazon's A10 search algorithm and converts more clicks into sales.
                 </p>
             </div>
+            @if (\Illuminate\Support\Facades\Route::has('services.amazon.product-listing'))
+            <p class="body mt-3">
+                Adding products that are not on Amazon yet? Our <a class="tlink" href="{{ route('services.amazon.product-listing') }}">Amazon product listing services</a>
+                create new listings and whole catalogues. This page is for listings that are already live.
+            </p>
+            @endif
         <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
             <button type="button" class="btn btn--primary" data-open="consult">
                 Book a consultation

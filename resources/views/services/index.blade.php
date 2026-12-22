@@ -76,7 +76,7 @@
             @foreach ([
                 ['Amazon virtual assistants', 'A dedicated Amazon VA who already knows Seller Central. Listings, buyer messages, FBA shipments and cases.', 'services.amazon-va'],
                 ['Virtual assistants', 'A trained operator inside your account daily. Catalogue work, buyer messages, orders and reporting.', 'services.va'],
-                ['Amazon operations', 'Inventory, FBA shipments, cases, pricing and reimbursement recovery. The work that protects margin.', 'services.amazon-ops'],
+                ['Amazon store management', 'Inventory, FBA shipments, cases, pricing and reimbursement recovery. The work that protects margin.', 'services.amazon-ops'],
                 ['Marketing solutions', 'Search, paid social, email and marketplace ads planned against blended acquisition cost.', 'services.marketing'],
                 ['Content and branding', 'Photography, infographics, copy and video produced for a whole catalogue in one pass.', 'services.content-branding'],
                 ['Web development', 'Shopify, WooCommerce and custom builds with performance and accessibility in the build.', 'services.web-dev'],

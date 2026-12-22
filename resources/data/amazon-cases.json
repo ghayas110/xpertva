@@ -411,6 +411,7 @@
       ]
     ],
     "services": [
+      "services.amazon.asin-reinstatement",
       "services.amazon.account-management",
       "services.amazon.listing-optimization"
     ],

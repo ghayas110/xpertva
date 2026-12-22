@@ -109,7 +109,7 @@
             </li>
             <li data-anim data-anim-delay="0.08">
                 <p class="stat__value"><span data-count="54039">54,039</span></p>
-                <p class="stat__label">Orders processed on that same account</p>
+                <p class="stat__label">Order items on that same account</p>
             </li>
             <li data-anim data-anim-delay="0.16">
                 <p class="stat__value"><span data-count="500" data-suffix="+">500+</span></p>
@@ -189,21 +189,21 @@
                     'img'    => 'assets/proof/case-q1.jpg',
                     'figure' => '$976,715.50',
                     'title'  => 'A single quarter, one managed account',
-                    'body'   => '4,308 orders and 7,355 units of ordered product sales across the quarter.',
+                    'body'   => '4,308 order items and 7,355 units of ordered product sales across the quarter.',
                     'alt'    => 'Amazon Seller Central sales snapshot showing 976,715 dollars and 50 cents in ordered product sales from 4,308 order items.',
                 ],
                 [
                     'img'    => 'assets/proof/case-q4.jpg',
                     'figure' => '$2,086,577.20',
                     'title'  => 'Peak season, October to December 2024',
-                    'body'   => '7,638 orders and 12,585 units through the busiest quarter of the year.',
+                    'body'   => '7,638 order items and 12,585 units through the busiest quarter of the year.',
                     'alt'    => 'Amazon Seller Central sales snapshot for October to December 2024 showing 2,086,577 dollars and 20 cents in ordered product sales.',
                 ],
                 [
                     'img'    => 'assets/proof/case-year.jpg',
                     'figure' => '$9,226,488.00',
                     'title'  => 'Fourteen months, September 2024 to November 2025',
-                    'body'   => '54,039 orders and 85,277 units, with units ordered climbing through the period.',
+                    'body'   => '54,039 order items and 85,277 units, with units ordered climbing through the period.',
                     'alt'    => 'Amazon Seller Central sales dashboard showing 9,226,488 dollars in ordered product sales and a rising units ordered trend from September 2024 to November 2025.',
                 ],
             ];
@@ -292,30 +292,7 @@
 {{-- 9. Testimonial. --}}
 <section class="section">
     <div class="wrap">
-        <figure class="quote">
-            <div>
-                <blockquote data-split-heading>
-                    "XpertVA helped scale my Amazon business beyond expectations.
-                    Their understanding of eCommerce sets them apart."
-                </blockquote>
-                {{-- TODO: replace with the client's name and company once cleared for publication. --}}
-                <figcaption data-anim data-anim-delay="0.1">
-                    <strong>Managed Amazon seller</strong>
-                    US marketplace, home and lighting category
-                    @if (Route::has('videos.show') && isset(config('content.videos', [])['amazon-seller-video-testimonial']))
-                        <a class="quote__watch" href="{{ route('videos.show', 'amazon-seller-video-testimonial') }}">Watch the full video testimonial</a>
-                    @endif
-                </figcaption>
-            </div>
-            <div class="quote__media reveal-media" data-anim data-anim-delay="0.15">
-                <video controls preload="none" playsinline
-                       poster="{{ asset('assets/images/customer-poster.jpg') }}"
-                       title="XpertVA client video testimonial">
-                    <source src="{{ asset('assets/videos/customer.mp4') }}" type="video/mp4">
-                    Your browser does not support video playback.
-                </video>
-            </div>
-        </figure>
+        @include('site.video-quote')
     </div>
 </section>
 

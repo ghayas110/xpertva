@@ -4,18 +4,32 @@
 @section('meta_description', 'Playbooks and case studies on Amazon listing optimization, PPC strategy, Shopify growth and virtual assistant best practice, from the XpertVA team.')
 
 @push('head')
-<link rel="canonical" href="{{ url('/blog') }}">
-{{-- Filtered and searched views are for visitors, not the index: their
+{{-- Each listing names itself as canonical, keeping only the parameters
+     that change what is listed (category, search, page > 1). Tracking
+     parameters such as utm_* are dropped. Pointing ?page=2 and the filtered
+     views at plain /blog told Google they were copies of page 1, which they
+     are not, and Search Console filed them as "Alternate page with proper
+     canonical tag" (527 URLs on 15 Dec 2026).
+     Filtered and searched views are for visitors, not the index: their
      content is a subset of /blog. noindex,follow keeps the posts they link
      to discoverable while keeping hundreds of filter combinations out of
      Google. Plain /blog and its pages (?page=2) stay indexable. --}}
+@php
+    $canonicalParams = array_filter([
+        'category' => request('category'),
+        'q'        => request('q'),
+        'page'     => (int) request('page', 1) > 1 ? (int) request('page') : null,
+    ], fn ($v) => $v !== null && $v !== '');
+    $blogCanonical = url('/blog') . ($canonicalParams ? '?' . http_build_query($canonicalParams, '', '&', PHP_QUERY_RFC3986) : '');
+@endphp
+<link rel="canonical" href="{{ $blogCanonical }}">
 @if (request()->filled('q') || request()->filled('category'))
 <meta name="robots" content="noindex, follow">
 @endif
 <meta property="og:type" content="website">
 <meta property="og:title" content="Blog & Insights | XpertVA">
 <meta property="og:description" content="Playbooks, case studies, and expert insights for Amazon, eBay, Shopify, and Walmart sellers.">
-<meta property="og:url" content="{{ url('/blog') }}">
+<meta property="og:url" content="{{ $blogCanonical }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="{{ asset('assets/images/blog/seo-strategies.png') }}">
 @endpush

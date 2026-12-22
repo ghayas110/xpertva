@@ -24,14 +24,14 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Custom eCommerce website development on Shopify, WooCommerce, WordPress and headless stacks, with performance, accessibility and conversion work included.",
-  "url": "{{ url('/services/web-development') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/web-development') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
+    'listingAudit' => false,
     'title' => 'eCommerce Web Development Services',
     'kicker' => 'Web development',
     'lede'     => 'A store that loads in one second and works on a five year old phone will out earn a prettier one every time.',

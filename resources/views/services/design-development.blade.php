@@ -24,14 +24,14 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "User interface and experience design, design systems, graphic design and front end development for eCommerce brands.",
-  "url": "{{ url('/services/design-development') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/design-development') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
+    'listingAudit' => false,
     'title' => 'UI, UX and Front-End Design Services',
     'kicker' => 'Design and development',
     'lede'     => 'Design that stops at a Figma file is a cost. We hand over the built thing.',

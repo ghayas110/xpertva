@@ -67,6 +67,10 @@
                     <strong>Amazon PPC management</strong> is the ongoing optimization of Sponsored Products, Sponsored Brands, Sponsored Display, and DSP campaigns to drive profitable sales while controlling ACoS and TACoS. Every bid change is judged against the break-even ACoS worked out from your own margins.
                 </p>
             </div>
+            <p class="body mt-3">
+                XpertVA is based in Englishtown, New Jersey. We manage Amazon PPC for New Jersey brands and for sellers across the US,
+                and NJ clients can meet the team that runs their campaigns.
+            </p>
         <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
             <button type="button" class="btn btn--primary" data-open="consult">
                 Book a consultation

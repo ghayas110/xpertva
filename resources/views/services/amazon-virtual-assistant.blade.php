@@ -38,8 +38,7 @@
   "areaServed": "Worldwide",
   "audience": { "@@type": "BusinessAudience", "audienceType": "Amazon sellers and FBA brands" },
   "description": "Dedicated Amazon virtual assistants trained on Seller Central for listing management, customer service, FBA shipments, inventory, case management and reporting.",
-  "url": "{{ url('/services/amazon-virtual-assistant') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/amazon-virtual-assistant') }}"
 }
 </script>
 <script type="application/ld+json">
@@ -47,8 +46,9 @@
   "@@context": "https://schema.org",
   "@@type": "BreadcrumbList",
   "itemListElement": [
-    { "@@type": "ListItem", "position": 1, "name": "Services", "item": "{{ url('/services') }}" },
-    { "@@type": "ListItem", "position": 2, "name": "Amazon Virtual Assistant Services", "item": "{{ url('/services/amazon-virtual-assistant') }}" }
+    { "@@type": "ListItem", "position": 1, "name": "Home", "item": "{{ url('/') }}" },
+    { "@@type": "ListItem", "position": 2, "name": "Services", "item": "{{ url('/services') }}" },
+    { "@@type": "ListItem", "position": 3, "name": "Amazon Virtual Assistant Services", "item": "{{ url('/services/amazon-virtual-assistant') }}" }
   ]
 }
 </script>
@@ -358,7 +358,7 @@
                 ['Amazon account management', 'services.amazon.account-management'],
                 ['Amazon PPC management', 'services.amazon.ppc-management'],
                 ['Amazon listing optimization', 'services.amazon.listing-optimization'],
-                ['Amazon operations', 'services.amazon-ops'],
+                ['Amazon store management', 'services.amazon-ops'],
             ] as [$label, $routeName])
                 <a href="{{ route($routeName) }}">
                     <span>{{ $label }}</span>

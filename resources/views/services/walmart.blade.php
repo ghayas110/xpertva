@@ -24,14 +24,14 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Walmart Marketplace account setup, item content optimisation, Walmart Fulfilment Services, Connect advertising and Buy Box recovery.",
-  "url": "{{ url('/services/walmart') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/walmart') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
+    'listingAudit' => false,
     'title' => 'Walmart Marketplace Management Services',
     'kicker' => 'Walmart Marketplace',
     'lede'     => 'Less crowded than Amazon and still growing. The sellers who set it up properly early are the ones taking the Buy Box now.',
@@ -73,7 +73,7 @@
     ],
     'capabilities' => [
         ['name' => 'Account and item setup', 'desc' => 'Seller onboarding, taxonomy mapping, bulk item feeds and the spec sheet work that stops items sitting unpublished for weeks.'],
-        ['name' => 'Content optimisation', 'desc' => 'Titles, key features, descriptions and rich media written to Walmart Listing Quality Score, which scores differently from Amazon.'],
+        ['name' => 'Walmart listing services', 'desc' => 'New items listed and existing ones rewritten: titles, key features, descriptions and rich media built to Walmart\'s Listing Quality score, which scores differently from Amazon.'],
         ['name' => 'Buy Box and pricing', 'desc' => 'Repricing strategy, shipping settings and offer quality work aimed at winning and holding the Buy Box.'],
         ['name' => 'Walmart Fulfilment Services', 'desc' => 'WFS enrolment, inbound planning, inventory forecasting and the storage decisions that keep fees down.'],
         ['name' => 'Walmart Connect advertising', 'desc' => 'Sponsored Products and Search Brand Amplifier campaigns built and bid against a target ad spend ratio.'],

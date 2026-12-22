@@ -1,13 +1,13 @@
 @extends('layouts.site')
 
-@section('title', 'Amazon Operations Management | XpertVA')
-@section('meta_description', 'XpertVA Amazon operations management: full-service Amazon account management, case management, brand registry, and marketplace optimization.')
+@section('title', 'Amazon Store Management Services | XpertVA')
+@section('meta_description', 'Amazon store management services: inventory and FBA shipments, Seller Support cases, pricing, reimbursements and weekly reporting, run every working day.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
 <link rel="canonical" href="{{ url('/services/amazon-operations') }}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Amazon Operations | XpertVA">
+<meta property="og:title" content="Amazon Store Management Services | XpertVA">
 <meta property="og:description" content="The daily running of a Seller Central account: inventory, cases, pricing, reimbursements and reporting.">
 <meta property="og:url" content="{{ url('/services/amazon-operations') }}">
 <meta property="og:image" content="{{ asset('assets/photos/fulfilment-floor.jpg') }}">
@@ -19,26 +19,25 @@
 {
   "@@context": "https://schema.org",
   "@@type": "Service",
-  "name": "Amazon Operations Management",
-  "serviceType": "Amazon Operations Management",
+  "name": "Amazon Store Management",
+  "serviceType": "Amazon Store Management",
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Day to day Amazon Seller Central operations including inventory planning, FBA shipments, case management, pricing, reimbursement recovery and reporting.",
-  "url": "{{ url('/services/amazon-operations') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/amazon-operations') }}"
 }
 </script>
 @endpush
 
 @section('content')
 @include('site.service', [
-    'title' => 'Amazon Operations Management',
+    'title' => 'Amazon Store Management Services',
     'kicker' => 'Amazon operations',
     'lede'     => 'The unglamorous daily work that decides whether a good catalogue actually earns.',
     'photo'    => 'assets/photos/fulfilment-floor.jpg',
     'photoAlt' => 'A fulfilment warehouse floor stacked with outbound cartons.',
     'intro'    => 'Listings and advertising get the attention. Stockouts, stranded inventory, unresolved cases and unclaimed reimbursements are what quietly take the margin. This is the service that covers all of it.',
-    'definition' => 'Amazon operations management is the behind the scenes work that keeps an Amazon account profitable: inventory planning, FBA shipments, Seller Support cases, reimbursement claims, pricing and Buy Box monitoring, and profit reporting. XpertVA runs those tasks every working day so stock stays in, cases get closed and fees get recovered.',
+    'definition' => 'Amazon store management, also called Amazon operations management, is the daily work that keeps an Amazon store profitable: inventory planning, FBA shipments, Seller Support cases, reimbursement claims, pricing and Buy Box monitoring, and profit reporting. XpertVA runs those tasks every working day so stock stays in, cases get closed and fees get recovered.',
     'process' => [
         ['name' => 'Operations audit', 'desc' => 'We review inventory health, open cases, stranded stock, fee charges and reimbursement history, and list where money is leaking.'],
         ['name' => 'Recover what is owed', 'desc' => 'Eligible lost, damaged and overcharged items are claimed inside Amazon\'s claim windows.'],
@@ -81,7 +80,7 @@
     ],
     'proof' => [
         ['value' => '$9.2M', 'label' => 'Ordered product sales on one managed account over 14 months'],
-        ['value' => '54,039', 'label' => 'Orders processed on that same account'],
+        ['value' => '54,039', 'label' => 'Order items on that same account'],
     ],
     'related' => [
         ['Account management', 'services.amazon.account-management'],

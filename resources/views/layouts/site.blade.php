@@ -19,7 +19,7 @@
 
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/bricolage.woff2') }}" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/geist.woff2') }}" crossorigin>
-    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=16">
+    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=17">
 
     @if ($gaId = config('services.google_analytics.id'))
         {{-- Google tag, exactly as Google issued it for this property.
@@ -67,7 +67,7 @@
             "url": "https://xpertva.com/assets/images/logo-xpertva.png"
           },
           "foundingDate": "2011",
-          "description": "Professional virtual assistant services for eCommerce sellers on Amazon, eBay, Shopify, and Walmart. Founded 2011.",
+          "description": "XpertVA is an eCommerce account management company, founded in 2011 in Englishtown, New Jersey, that runs Amazon, Shopify, Walmart and eBay seller accounts for brands.",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Englishtown",

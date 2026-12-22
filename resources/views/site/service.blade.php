@@ -52,7 +52,9 @@
                         Book a consultation
                         @include('site.arrow')
                     </button>
+                    @if ($listingAudit ?? true)
                     <button type="button" class="btn btn--ghost" data-open="audit">Free listing audit</button>
+                    @endif
                 </div>
             </div>
         </div>
@@ -104,6 +106,7 @@
         <h2 class="h3 mb-3">Often paired with</h2>
         <div class="related">
             @foreach ($related as [$label, $routeName])
+                @continue(! \Illuminate\Support\Facades\Route::has($routeName))
                 <a href="{{ route($routeName) }}">
                     <span>{{ $label }}</span>
                     @include('site.arrow')
@@ -120,4 +123,5 @@
 @include('site.cta', [
     'heading' => 'Want this run properly?',
     'body'    => 'Book thirty minutes. We will look at your account together and tell you what we would change first, whether or not you hire us.',
+    'listingAudit' => $listingAudit ?? true,
 ])

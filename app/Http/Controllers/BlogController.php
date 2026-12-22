@@ -45,6 +45,12 @@ class BlogController extends Controller
         // reachable only via the sitemap. A larger page keeps the whole
         // archive one click from the index.
         $blogs = $query->paginate(24)->withQueryString();
+
+        // A page past the end (/blog?page=99) is a real 404, not an empty
+        // listing that now names itself as canonical (a soft 404 to Google).
+        if ($blogs->currentPage() > 1 && $blogs->isEmpty()) {
+            abort(404);
+        }
         $categories = Blog::select('category')
             ->distinct()
             ->orderBy('category')

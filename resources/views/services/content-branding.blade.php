@@ -24,8 +24,7 @@
   "provider": { "@@id": "https://xpertva.com/#organization" },
   "areaServed": "Worldwide",
   "description": "Product photography, infographics, copywriting, video, and brand identity work produced for eCommerce catalogues and marketplace listings.",
-  "url": "{{ url('/services/content-branding') }}",
-  "offers": { "@@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock" }
+  "url": "{{ url('/services/content-branding') }}"
 }
 </script>
 @endpush

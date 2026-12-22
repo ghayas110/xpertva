@@ -47,6 +47,10 @@ Route::prefix('services')->name('services.')->group(function () {
         Route::get('/a-plus-storefront', fn () => view('services.amazon.a-plus-storefront'))->name('a-plus-storefront');
         Route::get('/account-management', fn () => view('services.amazon.account-management'))->name('account-management');
         Route::get('/brand-protection', fn () => view('services.amazon.brand-protection'))->name('brand-protection');
+        Route::get('/asin-reinstatement', fn () => view('services.amazon.asin-reinstatement'))->name('asin-reinstatement');
+        Route::get('/store-setup', fn () => view('services.amazon.store-setup'))->name('store-setup');
+        Route::get('/product-listing', fn () => view('services.amazon.product-listing'))->name('product-listing');
+        Route::get('/vendor-central', fn () => view('services.amazon.vendor-central'))->name('vendor-central');
     });
 
     Route::get('/shopify', function () {
@@ -375,6 +379,10 @@ Route::get('/sitemap.xml', function () {
         '/services/amazon/a-plus-storefront'     => 'services.amazon.a-plus-storefront',
         '/services/amazon/account-management'    => 'services.amazon.account-management',
         '/services/amazon/brand-protection'      => 'services.amazon.brand-protection',
+        '/services/amazon/asin-reinstatement'    => 'services.amazon.asin-reinstatement',
+        '/services/amazon/store-setup'           => 'services.amazon.store-setup',
+        '/services/amazon/product-listing'       => 'services.amazon.product-listing',
+        '/services/amazon/vendor-central'        => 'services.amazon.vendor-central',
         '/services/shopify'                      => 'services.shopify',
         '/services/walmart'                      => 'services.walmart',
         '/services/ebay'                         => 'services.ebay',
@@ -403,8 +411,8 @@ Route::get('/sitemap.xml', function () {
     foreach ($cases as $slug => $case) {
         $urls[] = ['loc' => route('work.amazon-case', $slug), 'lastmod' => $atom($case['updated'] ?? null)];
     }
-    foreach (array_keys(config('content.authors', [])) as $key) {
-        $urls[] = ['loc' => route('team.member', $key)];
+    foreach (config('content.authors', []) as $key => $author) {
+        $urls[] = ['loc' => route('team.member', $key), 'lastmod' => $atom($author['updated'] ?? null)];
     }
     // Watch pages carry a <video:video> block (Google's video sitemap
     // extension) so the file, thumbnail and length are found without a render.

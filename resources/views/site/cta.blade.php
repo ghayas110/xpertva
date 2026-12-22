@@ -10,9 +10,12 @@
                         Book a consultation
                         @include('site.arrow')
                     </button>
+                    {{-- The audit form asks for an ASIN, so non-Amazon pages pass listingAudit false. --}}
+                    @if ($listingAudit ?? true)
                     <button type="button" class="btn btn--ghost btn--lg" data-open="audit">
                         Free listing audit
                     </button>
+                    @endif
                 </div>
             </div>
         </div>
