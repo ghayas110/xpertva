@@ -25,6 +25,19 @@ class BlogController extends Controller
             ]), 301);
         }
 
+        // A category with a hub page is served there instead of as a filter
+        // view: one indexable URL collects the signal, rather than a
+        // noindex,follow ?category= listing that Google is told to ignore.
+        // With a search term the filter view still wins -- that combination
+        // is a subset of the hub, not the same page.
+        if ($request->filled('category') && ! $request->filled('q')) {
+            foreach ((array) config('content.blog_categories', []) as $slug => $meta) {
+                if (($meta['name'] ?? null) === $request->category) {
+                    return redirect()->route('blog.category', $slug, 301);
+                }
+            }
+        }
+
         $query = Blog::query()->listed()->latest();
 
         if ($request->filled('category')) {
@@ -59,6 +72,40 @@ class BlogController extends Controller
             ->values();
 
         return view('blog.index', compact('blogs', 'categories'));
+    }
+
+    /*
+     | Hub page for one blog category (/blog/category/{slug}).
+     |
+     | Only categories in config('content.blog_categories') have one; the rest
+     | stay as ?category= filters. Keys there hold no dots, but the array is
+     | read whole and indexed so a name with one could never silently miss.
+     */
+    public function category($slug)
+    {
+        $meta = (array) config('content.blog_categories', []);
+        $meta = $meta[$slug] ?? null;
+
+        if (! $meta) {
+            abort(404);
+        }
+
+        $posts = Blog::listed()
+            ->where('category', $meta['name'])
+            ->latest()
+            ->paginate(24);
+
+        if ($posts->currentPage() > 1 && $posts->isEmpty()) {
+            abort(404);
+        }
+
+        // An empty hub would be a soft 404: it names itself canonical and
+        // offers nothing. If every post moved out of the category, it is gone.
+        if ($posts->total() === 0) {
+            abort(404);
+        }
+
+        return view('blog.category', compact('posts', 'meta', 'slug'));
     }
 
     public function show($slug)

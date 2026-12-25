@@ -72,7 +72,14 @@
                     @foreach ($categories as $category)
                         {{-- Category links never carry the search term: category x search term
                              was the source of the URL explosion in Search Console. --}}
-                        <a class="chip" href="{{ route('blog.index', ['category' => $category]) }}"
+                        @php
+                            // A category with a hub page links straight to it: the
+                            // ?category= URL only 301s there anyway, and an internal
+                            // link should never point at a redirect.
+                            $hub = collect((array) config('content.blog_categories', []))
+                                ->search(fn ($m) => ($m['name'] ?? null) === $category);
+                        @endphp
+                        <a class="chip" href="{{ $hub ? route('blog.category', $hub) : route('blog.index', ['category' => $category]) }}"
                            aria-pressed="{{ request('category') === $category ? 'true' : 'false' }}">{{ $category }}</a>
                     @endforeach
                 </div>

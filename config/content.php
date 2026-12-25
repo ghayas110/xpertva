@@ -491,4 +491,28 @@ return [
         ],
     ],
 
+    /*
+    | Blog category hub pages (/blog/category/{slug}).
+    |
+    | Only categories listed here get a hub page that Google may index: each
+    | needs enough posts to be worth landing on and intro copy that is not
+    | just a list of the titles below it. Every other category keeps working
+    | as a ?category= filter on /blog, which stays noindex,follow.
+    |
+    | 'name' must match the category value stored on the posts exactly.
+    */
+    'blog_categories' => [
+        'amazon' => [
+            'name'        => 'Amazon',
+            'h1'          => 'Amazon Seller Guides',
+            'title'       => 'Amazon Seller Guides: Listings, PPC and FBA | XpertVA',
+            'description' => 'Guides on Amazon listing optimization, PPC and ACoS, product research, FBA launches, variation families and account health, written by the XpertVA team.',
+            'intro'       => [
+                'Everything we have published for Amazon sellers, in one place: how listings rank and convert, what moves ACoS, how to pick products worth launching, and what account health actually asks of you week to week.',
+                'These are working notes from running seller accounts, not theory. Where a process is long enough to get wrong, the guide walks the whole thing, step by step.',
+            ],
+            'service'     => 'services.amazon',
+        ],
+    ],
+
 ];

@@ -422,6 +422,14 @@ Route::get('/sitemap.xml', function () {
 
     $blogs = \App\Models\Blog::listed()->select('slug', 'updated_at')->orderBy('created_at', 'desc')->get();
     $urls[] = ['loc' => url('/blog'), 'lastmod' => optional($blogs->max('updated_at'))->toAtomString()];
+    // Category hubs are indexable pages, so they belong here; the ?category=
+    // filter views are noindex and deliberately stay out.
+    foreach ((array) config('content.blog_categories', []) as $catSlug => $catMeta) {
+        $latest = \App\Models\Blog::listed()->where('category', $catMeta['name'] ?? '')->max('updated_at');
+        if ($latest) {
+            $urls[] = ['loc' => url('/blog/category/' . $catSlug), 'lastmod' => \Illuminate\Support\Carbon::parse($latest)->toAtomString()];
+        }
+    }
     foreach ($blogs as $blog) {
         $urls[] = ['loc' => url('/blog/' . $blog->slug), 'lastmod' => $blog->updated_at->toAtomString()];
     }
@@ -465,6 +473,9 @@ Route::get('/privacy-policy', function () {
 // Blog Frontend
 Route::prefix('blog')->name('blog.')->group(function () {
     Route::get('/', [\App\Http\Controllers\BlogController::class, 'index'])->name('index');
+    // Must stay above /{slug}: that route is a catch-all and would read
+    // "category" as a post slug and 404.
+    Route::get('/category/{slug}', [\App\Http\Controllers\BlogController::class, 'category'])->name('category');
     Route::get('/{slug}', [\App\Http\Controllers\BlogController::class, 'show'])->name('show');
 });
 
