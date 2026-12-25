@@ -5,13 +5,13 @@
      would keep ranking the stronger homepage for a query it answers worse.
      The hero links to that page with the phrase as its anchor instead. --}}
 @section('title', 'Amazon, Shopify & Walmart Marketplace Management | XpertVA')
-@section('meta_description', 'XpertVA runs Amazon, Shopify, Walmart and eBay accounts for eCommerce brands: listings, PPC, account health and creative, by in-house operators since 2011.')
+@section('meta_description', 'XpertVA runs Amazon, Shopify, Walmart and eBay accounts for US brands: listings, PPC, account health and creative, by in-house operators since 2011.')
 
 @push('head')
 <link rel="canonical" href="{{ url('/') }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Amazon, Shopify & Walmart Marketplace Management | XpertVA">
-<meta property="og:description" content="Marketplace management for eCommerce brands: listing optimization, PPC, A+ content, account health and brand protection on Amazon, Shopify, Walmart and eBay.">
+<meta property="og:description" content="Marketplace management for US eCommerce brands: listing optimization, PPC, A+ content, account health and brand protection on Amazon, Shopify, Walmart and eBay.">
 <meta property="og:url" content="{{ url('/') }}">
 <meta property="og:image" content="{{ asset('assets/proof/hero-dashboard.jpg') }}">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,8 +29,8 @@
                     <span class="reveal-line"><span>your <em>marketplace</em>.</span></span>
                 </h1>
                 <p class="lede" data-hero-in>
-                    Listings, advertising, account health and creative for brands selling on
-                    Amazon, Shopify, Walmart and eBay.
+                    Listings, advertising, account health and creative for US brands selling on
+                    Amazon.com, Shopify, Walmart and eBay.
                 </p>
                 <div class="hero__ctas" data-hero-in>
                     <button type="button" class="btn btn--primary btn--lg" data-open="consult">
@@ -61,7 +61,7 @@
                          alt="Amazon Seller Central sales dashboard for a managed XpertVA client account showing 9,226,488 dollars in ordered product sales and a rising units-ordered trend line from September 2024 to November 2025." />
                 </div>
                 <figcaption class="hero__caption">
-                    One managed account, 14 months. Brand name removed at the client's request.
+                    One managed US account, 14 months. Brand name removed at the client's request.
                 </figcaption>
             </figure>
         </div>
@@ -105,7 +105,7 @@
         <ul class="stats">
             <li data-anim>
                 <p class="stat__value"><span data-count="9.2" data-decimals="1" data-prefix="$" data-suffix="M">$9.2M</span></p>
-                <p class="stat__label">Ordered product sales on one managed account over 14 months</p>
+                <p class="stat__label">Ordered product sales on one managed US account over 14 months</p>
             </li>
             <li data-anim data-anim-delay="0.08">
                 <p class="stat__value"><span data-count="54039">54,039</span></p>
@@ -140,7 +140,7 @@
                             ['key' => 'listing', 'name' => 'Listing optimization', 'meta' => 'Titles, bullets, backend keywords and A+ modules written to rank and convert.', 'route' => 'services.amazon.listing-optimization'],
                             ['key' => 'ppc',     'name' => 'Advertising and PPC',  'meta' => 'Sponsored Products, Brands, Display and DSP, structured for a target ACoS.',       'route' => 'services.amazon.ppc-management'],
                             ['key' => 'seo',     'name' => 'SEO and keyword research', 'meta' => 'Helium 10, Cerebro and Brand Analytics, mapped to the terms that actually sell.', 'route' => 'services.amazon.seo-keyword-research'],
-                            ['key' => 'aplus',   'name' => 'A+ content and storefront', 'meta' => 'Premium A+, Brand Story and shoppable storefronts built around the catalogue.', 'route' => 'services.amazon.a-plus-storefront'],
+                            ['key' => 'aplus',   'name' => 'A+ content and storefront', 'meta' => 'Premium A+, Brand Story and shoppable storefronts built around the catalog.', 'route' => 'services.amazon.a-plus-storefront'],
                             ['key' => 'health',  'name' => 'Account health',       'meta' => 'Cases, suspensions, stranded inventory and FBA reimbursement recovery.',        'route' => 'services.amazon.account-management'],
                             ['key' => 'brand',   'name' => 'Brand protection',     'meta' => 'Hijacker removal, MAP enforcement, counterfeit takedowns and Brand Registry.',   'route' => 'services.amazon.brand-protection'],
                         ];
@@ -165,7 +165,7 @@
                 <x-img sizes="(min-width: 900px) 40vw, 100vw" data-cindex-img="seo" loading="lazy" src="{{ asset('assets/keyword-research/amazon-keyword-research-competitor-matrix.jpg') }}" alt="Amazon keyword research showing search volume and rank tracking" />
                 <x-img sizes="(min-width: 900px) 40vw, 100vw" data-cindex-img="aplus" loading="lazy" src="{{ asset('assets/a-plus-content/amazon-a-plus-content-ceiling-fan.jpg') }}" alt="Amazon A+ Content module comparing product variants" />
                 <x-img sizes="(min-width: 900px) 40vw, 100vw" data-cindex-img="health" loading="lazy" src="{{ asset('assets/account-health/amazon-account-health-dashboard.jpg') }}" alt="Amazon Seller Central account health dashboard" />
-                <x-img sizes="(min-width: 900px) 40vw, 100vw" data-cindex-img="brand" loading="lazy" src="{{ asset('assets/map-enforcement/map-enforcement-violation-tracker.png') }}" alt="MAP enforcement report listing unauthorised sellers" />
+                <x-img sizes="(min-width: 900px) 40vw, 100vw" data-cindex-img="brand" loading="lazy" src="{{ asset('assets/map-enforcement/map-enforcement-violation-tracker.png') }}" alt="MAP enforcement report listing unauthorized sellers" />
             </div>
         </div>
     </div>
@@ -188,7 +188,7 @@
                 [
                     'img'    => 'assets/proof/case-q1.jpg',
                     'figure' => '$976,715.50',
-                    'title'  => 'A single quarter, one managed account',
+                    'title'  => 'A single quarter, one managed US account',
                     'body'   => '4,308 order items and 7,355 units of ordered product sales across the quarter.',
                     'alt'    => 'Amazon Seller Central sales snapshot showing 976,715 dollars and 50 cents in ordered product sales from 4,308 order items.',
                 ],
@@ -231,7 +231,7 @@
         <ul class="channels" data-anim>
             @foreach ([
                 ['Shopify',  'Theme builds, app stacks, subscription flows and checkout work on your own store.',        'services.shopify'],
-                ['Walmart',  'Item setup, Walmart Fulfilment Services, Connect ads and Buy Box recovery.',              'services.walmart'],
+                ['Walmart',  'Item setup, Walmart Fulfillment Services, Connect ads and Buy Box recovery.',              'services.walmart'],
                 ['eBay',     'Store design, listing templates, Promoted Listings and returns handling.',                'services.ebay'],
                 ['Web and marketing', 'Sites, mobile apps, SEO and paid social when the storefront is only part of it.', 'services.index'],
             ] as [$name, $note, $r])
@@ -250,9 +250,9 @@
 {{-- 7. Photographic band. The parallax drift gives the scroll a beat between two dense sections. --}}
 <section class="imgband" data-parallax>
     <x-img class="imgband__img" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}"
-         alt="Long aisles of racked inventory inside a fulfilment warehouse." loading="lazy" decoding="async" />
+         alt="Long aisles of racked inventory inside a fulfillment warehouse." loading="lazy" decoding="async" />
     <div class="imgband__inner">
-        <h2 data-split-heading>Your catalogue is an operation,<br>not a side task.</h2>
+        <h2 data-split-heading>Your catalog is an operation,<br>not a side task.</h2>
         <p data-anim data-anim-delay="0.1">
             Pricing, stock, cases, ad bids and compliance move every day. We staff that work
             so it stops landing on a founder at eleven at night.
@@ -296,7 +296,10 @@
     </div>
 </section>
 
-{{-- 10. Closing CTA. --}}
+{{-- 10. Who US sellers are dealing with. --}}
+@includeIf('site.us-sellers')
+
+{{-- 11. Closing CTA. --}}
 @include('site.cta')
 
 @endsection

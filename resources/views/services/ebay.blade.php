@@ -22,7 +22,7 @@
   "name": "eBay Store Management",
   "serviceType": "eBay Store Management",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "eBay store design, listing creation and templates, Promoted Listings advertising, feedback and returns management, and order processing.",
   "url": "{{ url('/services/ebay') }}"
 }
@@ -36,12 +36,12 @@
     'kicker' => 'eBay services',
     'lede'     => 'An eBay store still moves serious volume in the right categories. It just needs someone working it daily.',
     'photo'    => 'assets/photos/fulfilment-floor.jpg',
-    'photoAlt' => 'A fulfilment warehouse floor stacked with outbound cartons.',
+    'photoAlt' => 'A fulfillment warehouse floor stacked with outbound cartons.',
     'intro'    => 'eBay rewards listing volume, competitive shipping and a clean feedback record. All three come down to daily operational work, which is exactly what we staff.',
     'definition' => 'eBay store management is the daily running of an eBay seller account: creating and revising listings, setting Promoted Listings rates, processing orders and returns, protecting feedback and seller standards, and keeping stock in step with your other channels. XpertVA staffs that work so your eBay store earns without taking your time.',
     'process' => [
         ['name' => 'Account review', 'desc' => 'We check listings, item specifics, shipping policies, Promoted Listings and your seller standards dashboard, then write down what to fix first.'],
-        ['name' => 'Clean up the catalogue', 'desc' => 'Missing item specifics, weak titles and poor variation structure are corrected so listings can surface in Best Match.'],
+        ['name' => 'Clean up the catalog', 'desc' => 'Missing item specifics, weak titles and poor variation structure are corrected so listings can surface in Best Match.'],
         ['name' => 'Daily operations', 'desc' => 'Orders, tracking, returns, cases and buyer messages are handled inside eBay service metrics every working day.'],
         ['name' => 'Grow and report', 'desc' => 'Promoted Listings rates and new listings are tuned against sales, and you get a written weekly summary.'],
     ],
@@ -57,7 +57,7 @@
         'Sellers in categories where eBay still moves real volume, such as parts, collectables and refurbished goods',
         'Brands already on Amazon who want a second marketplace without a second team',
         'Stores whose feedback or defect rate is putting Top Rated Seller status at risk',
-        'Sellers with large catalogues who need listings created in bulk, properly',
+        'Sellers with large catalogs who need listings created in bulk, properly',
     ],
     'notFitFor' => [
         'You list a handful of second-hand items occasionally',
@@ -69,7 +69,7 @@
         ['Can you list items in bulk?', 'Yes. We use bulk listing tools and templates, with category specifics filled properly so items are not hidden by incomplete data.'],
         ['How do you protect our feedback score?', 'By answering buyers quickly, dispatching on time, resolving problems before they become cases, and following up on negative feedback where eBay allows a revision.'],
         ['Do you manage eBay alongside Amazon and Shopify?', 'Yes. Most of our clients sell on several channels, and we keep stock and pricing in step so you do not oversell.'],
-        ['How much does eBay store management cost?', 'We quote after a free consultation, in writing, based on the channels, catalogue size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
+        ['How much does eBay store management cost?', 'We quote after a free consultation, in writing, based on the channels, catalog size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
     ],
     'capabilities' => [
         ['name' => 'Listing creation at volume', 'desc' => 'Bulk listing, variation listings and category specifics filled properly so items surface in Best Match.'],

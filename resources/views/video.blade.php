@@ -83,7 +83,7 @@
                     <div><dt>Speaker</dt><dd>{{ $video['speaker'] }}</dd></div>
                     <div><dt>Account</dt><dd>{{ $video['context'] }}</dd></div>
                     <div><dt>Length</dt><dd>{{ $video['length'] }}</dd></div>
-                    <div><dt>Published</dt><dd><time datetime="{{ $video['uploaded'] }}">{{ \Illuminate\Support\Carbon::parse($video['uploaded'])->format('j F Y') }}</time></dd></div>
+                    <div><dt>Published</dt><dd><time datetime="{{ $video['uploaded'] }}">{{ \Illuminate\Support\Carbon::parse($video['uploaded'])->format('F j, Y') }}</time></dd></div>
                 </dl>
             </div>
         </div>

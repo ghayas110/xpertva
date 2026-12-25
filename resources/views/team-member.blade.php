@@ -3,7 +3,7 @@
 {{-- Author bio page. Everything comes from config/content.php (authors), so
      adding a LinkedIn URL or a longer bio there updates this page, every
      byline and the Person schema at once. --}}
-@section('title', $author['name'] . ', ' . $author['role'] . ' | XpertVA')
+@section('title', $author['title'] ?? $author['name'] . ', ' . $author['role'] . ' | XpertVA')
 @section('meta_description', $author['meta'] ?? \Illuminate\Support\Str::limit($author['name'] . ' is ' . $author['role'] . ' at XpertVA. ' . implode(' ', $author['bio']), 155, '…', true))
 
 @push('head')
@@ -47,13 +47,29 @@
         </a>
         <div class="duo" style="align-items:start">
             <div>
-                <p class="eyebrow mb-2">{{ $author['role'] }}</p>
+                <p class="eyebrow" style="margin-bottom:.75rem">{{ $author['role'] }}</p>
                 <h1 class="display display--sm mb-3">{{ $author['name'] }}</h1>
                 @foreach ($author['bio'] as $para)
-                    <p class="lede {{ $loop->last ? '' : 'mb-2' }}">{{ $para }}</p>
+                    <p class="lede"@if (! $loop->last) style="margin-bottom:1rem"@endif>{{ $para }}</p>
                 @endforeach
-                @if ($author['linkedin'])
-                    <p class="mt-3"><a class="tlink" href="{{ $author['linkedin'] }}" target="_blank" rel="noopener noreferrer me">{{ $author['name'] }} on LinkedIn</a></p>
+                <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
+                    <button type="button" class="btn btn--primary" data-open="consult">
+                        Book a consultation
+                        @include('site.arrow')
+                    </button>
+                    @if ($author['linkedin'])
+                        <a class="btn btn--ghost" href="{{ $author['linkedin'] }}" target="_blank" rel="noopener noreferrer me">{{ $author['name'] }} on LinkedIn</a>
+                    @endif
+                </div>
+                @if (! empty($author['facts']))
+                    <div class="crail mt-4" style="gap:0">
+                        @foreach ($author['facts'] as [$label, $value])
+                            <div class="crail__item">
+                                <span class="small">{{ $label }}</span>
+                                <span>{{ $value }}</span>
+                            </div>
+                        @endforeach
+                    </div>
                 @endif
             </div>
             <div class="photo photo--square" style="max-width:24rem">
@@ -62,6 +78,53 @@
         </div>
     </div>
 </section>
+
+@if (! empty($author['experience']))
+<section class="section">
+    <div class="wrap">
+        <div class="proc">
+            <div class="proc__head">
+                <h2 class="h2" data-split-heading>Career</h2>
+            </div>
+            <div>
+                @foreach ($author['experience'] as [$jobRole, $company, $years, $line])
+                    <div class="proc__row" data-anim>
+                        <h3 class="h3">{{ $jobRole }}, {{ $company }}</h3>
+                        <div>
+                            <p class="small">{{ $years }}</p>
+                            @if ($line)<p class="body">{{ $line }}</p>@endif
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
+    </div>
+</section>
+@endif
+
+@if (! empty($author['commitments']))
+<section class="section" style="background:var(--paper-2)">
+    <div class="wrap">
+        <h2 class="h2 mb-4" data-split-heading>How the company {{ \Illuminate\Support\Str::before($author['name'], ' ') }} leads works</h2>
+        <div class="caps">
+            @foreach ($author['commitments'] as [$heading, $line])
+                <div class="caps__item" data-anim>
+                    <h3>{{ $heading }}</h3>
+                    <p>{{ $line }}</p>
+                </div>
+            @endforeach
+        </div>
+        @if (! empty($author['links']))
+            <div class="related mt-4">
+                @foreach ($author['links'] as [$label, $routeName])
+                    @continue(! Route::has($routeName))
+                    <a href="{{ route($routeName) }}"><span>{{ $label }}</span>@include('site.arrow')</a>
+                @endforeach
+            </div>
+        @endif
+    </div>
+</section>
+@endif
 
 @if (! empty($author['knowsAbout']))
 <section class="section--tight" style="padding-block:clamp(2rem,4vw,3rem)">

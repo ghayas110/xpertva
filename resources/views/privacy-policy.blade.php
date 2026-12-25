@@ -25,7 +25,7 @@
                     What we collect, why we collect it, how we use it, and the choices you have.
                     This applies to visitors, clients, and anyone using our services or website.
                 </p>
-                <p class="small mt-2">Last updated 1 January 2025. Applies globally.</p>
+                <p class="small mt-2">Last updated January 1, 2025. Applies globally.</p>
             </div>
         </div>
     </div>
@@ -57,8 +57,8 @@
         <h2 class="h2 mb-3" data-split-heading>How we use data</h2>
         <ul class="ticks mb-4">
             <li>To provide and maintain our services, including onboarding, support and delivery.</li>
-            <li>To personalise content and recommendations based on your activity and preferences.</li>
-            <li>To reply to enquiries you send us through the forms on this site.</li>
+            <li>To personalize content and recommendations based on your activity and preferences.</li>
+            <li>To reply to inquiries you send us through the forms on this site.</li>
             <li>To keep the site and our systems secure, and to diagnose faults.</li>
         </ul>
 

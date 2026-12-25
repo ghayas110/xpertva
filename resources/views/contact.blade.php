@@ -130,4 +130,35 @@
     </div>
 </section>
 
+{{-- The one New Jersey section on the site. No separate city or state pages. --}}
+<section class="section" style="background:var(--paper-2)">
+    <div class="wrap">
+        <div class="duo" style="align-items:start">
+            <div>
+                <h2 class="h2 mb-3" data-split-heading>Amazon help for New Jersey brands</h2>
+                <p class="body mb-3">
+                    XpertVA is based in Englishtown, in Monmouth County. We manage Amazon accounts and Amazon PPC
+                    for New Jersey sellers and for brands across the United States.
+                </p>
+                <p class="body">
+                    The work happens inside your own Seller Central and Amazon Ads accounts, so it runs
+                    the same way whether you ship from Edison or from San Diego.
+                </p>
+            </div>
+            <div class="related">
+                @foreach ([
+                    ['Amazon PPC management', 'services.amazon.ppc-management'],
+                    ['Amazon account management', 'services.amazon'],
+                    ['Amazon virtual assistant services', 'services.amazon-va'],
+                ] as [$label, $routeName])
+                    <a href="{{ route($routeName) }}">
+                        <span>{{ $label }}</span>
+                        @include('site.arrow')
+                    </a>
+                @endforeach
+            </div>
+        </div>
+    </div>
+</section>
+
 @endsection

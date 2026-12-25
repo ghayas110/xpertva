@@ -1,14 +1,14 @@
 @extends('layouts.site')
 
 @section('title', 'Amazon Account Health Management Services | XpertVA')
-@section('meta_description', 'Amazon account health management: daily Account Health Rating checks, cases, suspension appeals, listing reinstatement and FBA reimbursement claims.')
+@section('meta_description', 'Full Amazon seller and vendor account management: daily Account Health checks, cases, suspension appeals, listing reinstatement and FBA reimbursement claims.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
 <link rel="canonical" href="{{ url('/services/amazon/account-management') }}">
 <meta property="og:title" content="Amazon Account Health Management Services | XpertVA">
 <meta property="og:description" content="End-to-end Amazon Seller Central management, account health, cases, suspensions, FBA, and reimbursements.">
-<meta name="keywords" content="amazon account management, seller central management, amazon account health, amazon case management, amazon suspension appeal, amazon fba management, amazon reimbursement, amazon a-to-z claims">
+<meta name="keywords" content="amazon account management, amazon seller and vendor account management, full account management services, seller central management, vendor central management, amazon account health, amazon case management, amazon suspension appeal, amazon fba management, amazon reimbursement, amazon a-to-z claims">
 <meta property="og:image" content="{{ asset('assets/proof/hero-dashboard.jpg') }}">
 <meta property="og:url" content="{{ url('/services/amazon/account-management') }}">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,19 +26,6 @@
   "url": "{{ url('/services/amazon/account-management') }}"
 }
 </script>
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@type": "FAQPage",
-  "mainEntity": [
-    { "@@type": "Question", "name": "What does an Amazon account manager do?", "acceptedAnswer": { "@@type": "Answer", "text": "An Amazon account manager handles day-to-day Seller Central operations: monitoring Account Health metrics (ODR, late shipment rate, policy violations), opening and following up on cases, fixing suppressed and stranded listings, managing FBA shipments and reimbursements, and responding to A-to-Z Guarantee claims." } },
-    { "@@type": "Question", "name": "What is Amazon Account Health?", "acceptedAnswer": { "@@type": "Answer", "text": "Amazon Account Health is a Seller Central dashboard that tracks customer service performance (Order Defect Rate under 1%), policy compliance, and shipping performance. Amazon scores it from 0 to 1,000: 200 and above is Healthy, 100 to 199 is At Risk, and 0 to 99 is Critical, which means the account is at risk of deactivation." } },
-    { "@@type": "Question", "name": "How do you appeal an Amazon suspension?", "acceptedAnswer": { "@@type": "Answer", "text": "An Amazon suspension appeal requires a Plan of Action (POA) that identifies the root cause, the immediate corrective actions taken, and the long-term preventive measures. We draft, submit, and escalate the POA through Seller Performance and Account Health Specialists." } },
-    { "@@type": "Question", "name": "Can you recover lost FBA inventory reimbursements?", "acceptedAnswer": { "@@type": "Answer", "text": "Yes. We audit FBA inventory reports and file reimbursement claims for lost, damaged, and incorrectly weighed inventory, customer return discrepancies, and FBA fee overcharges, and track each claim until Amazon pays or explains the decision. Our FBA lost inventory case file shows one investigation in full." } },
-    { "@@type": "Question", "name": "What is an A-to-Z Guarantee Claim?", "acceptedAnswer": { "@@type": "Answer", "text": "An A-to-Z Guarantee Claim is a buyer-initiated dispute Amazon files when the customer believes they did not receive the item or it differs significantly from the listing. Sellers have 72 hours to answer Amazon\u2019s request for information, and 30 calendar days to appeal a decision. Claims granted to the buyer count toward the Order Defect Rate." } }
-  ]
-}
-</script>
 @endpush
 
 @section('content')
@@ -48,7 +35,7 @@
 ])
 
 <section class="phead phead--photo">
-    <x-img class="phead__bg" src="{{ asset('assets/photos/fulfilment-floor.jpg') }}" alt="A fulfilment warehouse floor stacked with outbound cartons." fetchpriority="high" decoding="async" />
+    <x-img class="phead__bg" src="{{ asset('assets/photos/fulfilment-floor.jpg') }}" alt="A fulfillment warehouse floor stacked with outbound cartons." fetchpriority="high" decoding="async" />
     <div class="wrap">
             <a class="crumb" href="{{ route('services.amazon') }}">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
@@ -62,7 +49,7 @@
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>
-                    An <strong>Amazon account manager</strong> handles day-to-day Seller Central operations: monitoring Account Health metrics (ODR &lt; 1%, late shipment rate, policy violations), opening and escalating cases, fixing suppressed listings, managing FBA shipments, and recovering reimbursements. A healthy account keeps its Account Health Rating at 200 or above and its Order Defect Rate below 1%.
+                    <strong>Amazon account health</strong> is Amazon's measure of whether a seller account follows its rules. It covers policy violations (the Account Health Rating), customer service (the Order Defect Rate) and shipping. An account is healthy with a rating of 200 or above and an Order Defect Rate below 1%; falling short can lead to deactivation. Managing it means checking those figures daily, fixing violations and appealing the wrong ones.
                 </p>
             </div>
         <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
@@ -77,7 +64,7 @@
 
     <section class="section">
         <div class="wrap">
-        <h2 class="h2 mb-3" data-split-heading>What's Included in Amazon Account Management</h2>
+        <h2 class="h2 mb-3" data-split-heading>What's Included in Amazon Account Health Management</h2>
         <div class="caps">
             @foreach([
                 ['Account Health Monitoring', 'Daily dashboard checks on ODR, late shipment rate, policy violations, and Account Health Rating with same-day issue escalation.'],
@@ -127,6 +114,39 @@
         </div>
     </section>
 
+    <section class="section">
+        <div class="wrap" style="max-width:60rem">
+        <h2 class="h2 mb-3" data-split-heading>Seller Central and Vendor Central</h2>
+        <p class="body" style="max-width:65ch">
+            Brands reach Amazon through one of two accounts, and some run both. The work is not the same, so it
+            is worth being clear about which one you need managed.
+        </p>
+        <div class="tbl-wrap mt-3">
+            <table class="tbl">
+                <thead>
+                    <tr><th>&nbsp;</th><th>Seller Central (3P)</th><th>Vendor Central (1P)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Who sells</td><td>You sell to the shopper</td><td>You sell to Amazon, Amazon sells on</td></tr>
+                    <tr><td>Price control</td><td>You set the price</td><td>Amazon sets the retail price</td></tr>
+                    <tr><td>Day-to-day work</td><td>Account health, cases, listings, FBA, reimbursements</td><td>Purchase orders, chargebacks, shortages, catalog and content</td></tr>
+                    <tr><td>Getting in</td><td>Open to anyone who qualifies</td><td>Invitation from Amazon only</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="body mt-3" style="max-width:65ch">
+            This page covers the Seller Central side. If you are a 1P vendor, or you run a hybrid of both,
+            @if (Route::has('services.amazon.vendor-central'))
+                our <a href="{{ route('services.amazon.vendor-central') }}">Amazon Vendor Central management</a> page
+            @else
+                our Amazon Vendor Central management service
+            @endif
+            covers purchase orders, chargebacks and shortage claims. One operator can hold both accounts so the
+            catalog does not drift apart between them.
+        </p>
+        </div>
+    </section>
+
     @include('site.service-detail', [
     'process' => [
         ['name' => 'Account audit', 'desc' => 'We review Account Health, open cases, suppressed and stranded listings, inventory and reimbursement gaps, and give you the findings in writing.'],
@@ -159,8 +179,8 @@
     <section class="section">
         <div class="wrap" style="max-width:60rem">
         <h2 class="h2 mb-4" data-split-heading>Frequently Asked Questions</h2>
-        <div class="faq">
-            @foreach([
+        @php
+            $faqs = [
                 ['What does an Amazon account manager do?', 'Monitors Account Health (ODR, late shipment rate, policy violations), opens and follows up on cases, fixes suppressed listings, manages FBA shipments and reimbursements, and responds to A-to-Z claims.'],
                 ['What is Amazon Account Health?', 'A Seller Central dashboard tracking customer service, policy compliance, and shipping performance. Its Account Health Rating runs from 0 to 1,000: 200 and above is Healthy, 100 to 199 is At Risk, and 0 to 99 is Critical, which puts the account at risk of deactivation.'],
                 ['How do you appeal an Amazon suspension?', 'A Plan of Action (POA) that identifies root cause, immediate corrective actions, and long-term preventive measures. We draft, submit, and escalate it through Seller Performance.'],
@@ -169,7 +189,11 @@
                 ['Do you need my Seller Central password?', 'No. You add us as a secondary user under User Permissions, with access only to the areas the work needs. You never share your primary login and can remove our access at any time.'],
                 ['What happens if my account is suspended?', 'We read the notification, find the root cause from your account data, and write a Plan of Action that explains the cause, what has been fixed and what stops it happening again. You approve it before we submit, and we follow up until Amazon responds.'],
                 ['How quickly do you respond to a problem?', 'Your account manager checks the account every working day, so most issues are picked up the day they appear. Anything that threatens the account is raised with you straight away, not saved for the weekly report.'],
-            ] as [$q, $a])
+            ];
+        @endphp
+        @includeIf('site.faq-schema', ['faqs' => $faqs])
+        <div class="faq">
+            @foreach ($faqs as [$q, $a])
             <details>
                 <summary>{{ $q }}</summary>
                 <p>{{ $a }}</p>
@@ -178,6 +202,8 @@
         </div>
         </div>
     </section>
+
+    @includeIf('site.us-sellers')
 
     @include('site.reading')
 

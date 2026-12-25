@@ -11,7 +11,7 @@
     $updatedOn = config('content.page_updated', [])[$updatedRoute] ?? null;
 @endphp
 @if ($updatedOn)
-    <p class="updated">Updated <time datetime="{{ $updatedOn }}">{{ \Illuminate\Support\Carbon::parse($updatedOn)->format('j F Y') }}</time></p>
+    <p class="updated">Updated <time datetime="{{ $updatedOn }}">{{ \Illuminate\Support\Carbon::parse($updatedOn)->format('F j, Y') }}</time></p>
     @push('schema')
     <script type="application/ld+json">
     {!! json_encode([

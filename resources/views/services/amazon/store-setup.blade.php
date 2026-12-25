@@ -1,7 +1,7 @@
 @extends('layouts.site')
 
 @section('title', 'Amazon Store Setup Services | XpertVA')
-@section('meta_description', 'Amazon store setup services: seller account registration, Brand Registry, first listings, FBA shipping settings and your Amazon Store, set up right the first time.')
+@section('meta_description', 'Amazon store setup services: seller account registration, Brand Registry, first listings, FBA settings and your Amazon Store, done in order.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
@@ -22,7 +22,7 @@
   "name": "Amazon Store Setup",
   "serviceType": "Amazon Seller Account and Store Setup",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "Amazon seller account registration support, Brand Registry enrolment, first product listings, shipping and FBA settings, and Amazon Store design for brands launching on Amazon.",
   "url": "{{ url('/services/amazon/store-setup') }}"
 }
@@ -38,11 +38,11 @@
     'photo'    => 'assets/photos/packaging-kraft.jpg',
     'photoAlt' => 'Kraft-paper product packaging stacked ready for a first shipment.',
     'intro'    => 'A new Amazon account asks for dozens of decisions before the first sale: the selling plan, tax and bank details, identity verification, Brand Registry, product IDs, categories that need approval, shipping templates and whether to use FBA. Getting them wrong costs weeks later in verification loops, duplicate listings and suppressed offers. Our Amazon store setup service handles that work in the right order.',
-    'definition' => 'Amazon store setup is the work of getting a brand ready to sell on Amazon: registering the seller account, enrolling in Brand Registry, creating the first product listings, setting shipping or Fulfilment by Amazon, and building the brand\'s Amazon Store. XpertVA prepares and submits each step with you, so the account opens cleanly and the first listings can sell.',
+    'definition' => 'Amazon store setup is the work of getting a brand ready to sell on Amazon: registering the seller account, enrolling in Brand Registry, creating the first product listings, setting shipping or Fulfillment by Amazon, and building the brand\'s Amazon Store. XpertVA prepares and submits each step with you, so avoidable errors do not hold up the account or the first listings.',
     'process' => [
-        ['name' => 'Plan the account', 'desc' => 'We agree the marketplaces, the selling plan, fulfilment method and the catalogue you will launch with, and list the documents registration will ask for.'],
-        ['name' => 'Register and verify', 'desc' => 'You hold the account and its login. We prepare the business, tax and bank details with you and guide you through Amazon\'s identity verification so it passes first time.'],
-        ['name' => 'Brand and catalogue', 'desc' => 'Brand Registry enrolment with your trademark, category approvals where needed, and the first listings built from keyword research.'],
+        ['name' => 'Plan the account', 'desc' => 'We agree the marketplaces, the selling plan, fulfillment method and the catalog you will launch with, and list the documents registration will ask for.'],
+        ['name' => 'Register and verify', 'desc' => 'You hold the account and its login. We prepare the business, tax and bank details with you and get you prepared for verification, with every document Amazon asks for ready beforehand. The decision is Amazon\'s.'],
+        ['name' => 'Brand and catalog', 'desc' => 'Brand Registry enrolment with your trademark, category approvals where needed, and the first listings built from keyword research.'],
         ['name' => 'Ready to sell', 'desc' => 'Shipping templates or FBA settings, the first inbound shipment, your Amazon Store and a launch checklist handed over in writing.'],
     ],
     'deliverables' => [
@@ -72,11 +72,11 @@
         ['How much do Amazon store setup services cost?', 'We quote after a free consultation, in writing, based on the marketplaces, the number of products and whether you need Brand Registry and an Amazon Store. You see the scope and the figure before we start.'],
     ],
     'capabilities' => [
-        ['name' => 'Seller account registration', 'desc' => 'Business, tax and payout details prepared with you, and identity verification booked and passed.'],
+        ['name' => 'Seller account registration', 'desc' => 'Business, tax and payout details prepared with you, and your identity documents checked and prepared for verification.'],
         ['name' => 'Brand Registry', 'desc' => 'Enrolment with your trademark, brand roles set, and the brand tools switched on once approved.'],
         ['name' => 'First product listings', 'desc' => 'Titles, bullets, images and backend terms built from keyword research, with variations structured correctly from day one.'],
         ['name' => 'Category approvals', 'desc' => 'Ungating requests for restricted categories and brands, with the invoices and documents Amazon asks for.'],
-        ['name' => 'FBA and shipping', 'desc' => 'Fulfilment by Amazon or merchant-fulfilled shipping templates, labelling rules and the first inbound shipment.'],
+        ['name' => 'FBA and shipping', 'desc' => 'Fulfillment by Amazon or merchant-fulfilled shipping templates, labeling rules and the first inbound shipment.'],
         ['name' => 'Amazon Store and A+', 'desc' => 'A branded multi-page Amazon Store and A+ Content once Brand Registry is approved.'],
     ],
     'proof' => [

@@ -1,7 +1,7 @@
 @extends('layouts.site')
 
 @section('title', 'Amazon ASIN Reinstatement Service | XpertVA')
-@section('meta_description', 'Amazon ASIN reinstatement service: we find why each listing was deactivated, fix the cause, and file the appeal or Plan of Action to get your ASINs selling again.')
+@section('meta_description', 'Amazon ASIN reinstatement service: we find why each listing was deactivated, fix the cause and file the appeal to get your ASINs selling again.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
@@ -22,7 +22,7 @@
   "name": "Amazon ASIN Reinstatement",
   "serviceType": "Amazon ASIN Reinstatement",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "Diagnosis and appeal of deactivated, suppressed and blocked Amazon ASINs: finding the policy reason, fixing the listing or documents, filing the appeal or Plan of Action, and confirming the offer is buyable again.",
   "url": "{{ url('/services/amazon/asin-reinstatement') }}"
 }
@@ -73,7 +73,7 @@
     ],
     'capabilities' => [
         ['name' => 'Listing policy violations', 'desc' => 'Restricted words, prohibited claims, wrong category and detail page rule breaks corrected so the listing passes review.'],
-        ['name' => 'IP and authenticity complaints', 'desc' => 'Complaint details read, supplier invoices and authorisation checked, and the rights owner contacted for a retraction where that is the route.'],
+        ['name' => 'IP and authenticity complaints', 'desc' => 'Complaint details read, supplier invoices and authorization checked, and the rights owner contacted for a retraction where that is the route.'],
         ['name' => 'Safety and compliance documents', 'desc' => 'Test reports, safety data sheets, certificates and labels gathered and matched to what the category requires.'],
         ['name' => 'Pricing and suppressed offers', 'desc' => 'Fair Pricing alerts and suppressed Featured Offers fixed by correcting the price, list price or shipping template.'],
         ['name' => 'Plans of Action', 'desc' => 'Root cause, corrective steps and preventive steps written plainly, specific to your account, with no copied templates.'],
@@ -83,6 +83,13 @@
         ['value' => '24 hrs', 'label' => 'Time Amazon gave for several ASINs to go live again in one of our cases'],
         ['value' => '15 yrs', 'label' => 'Working inside Seller Central for brands'],
     ],
+    'evidence' => [
+        'heading' => 'What a reinstatement looks like',
+        'text'    => 'This is Amazon Selling Partner Support\'s reply on one of our cases. It confirms the ASINs were reviewed and reinstated, says the change takes up to 24 hours, and warns that price and quantity may need updating before the offers go live. That last step is easy to miss, so we check it every time.',
+        'image'   => 'assets/amazon-cases/asin-reinstatement-approved.jpg',
+        'alt'     => 'Amazon Selling Partner Support reply confirming that the requested ASINs have been reviewed and reinstated, active within 24 hours.',
+        'ratio'   => '1920/540',
+    ] + (\Illuminate\Support\Facades\Route::has('work.amazon-case') ? ['link' => ['Read the full case', route('work.amazon-case', 'amazon-asin-reinstatement')]] : []),
     'related' => [
         ['Amazon account health management', 'services.amazon.account-management'],
         ['Amazon brand protection', 'services.amazon.brand-protection'],

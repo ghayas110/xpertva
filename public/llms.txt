@@ -5,6 +5,7 @@
 Key facts:
 
 - Founded: 2011, Englishtown, New Jersey, USA
+- Main market: United States (Amazon.com)
 - Marketplaces: Amazon (main focus), Shopify, Walmart, eBay
 - Model: dedicated operators and virtual assistants working inside the client's own accounts, with access through limited user permissions, never a shared primary login
 - Proof: Seller Central reports and resolved Amazon support cases, published with brand names removed
@@ -22,7 +23,7 @@ Key facts:
 - [Amazon brand protection](https://xpertva.com/services/amazon/brand-protection): hijacker removal, counterfeit reports and MAP enforcement through Brand Registry
 - [Amazon ASIN reinstatement](https://xpertva.com/services/amazon/asin-reinstatement): deactivated and suppressed ASINs diagnosed, fixed and appealed with a Plan of Action where needed
 - [Amazon store setup](https://xpertva.com/services/amazon/store-setup): seller account registration, Brand Registry, first listings, FBA and the Amazon Store for brands launching on Amazon
-- [Amazon product listing services](https://xpertva.com/services/amazon/product-listing): new ASINs, variation families and bulk flat-file catalogue uploads
+- [Amazon product listing services](https://xpertva.com/services/amazon/product-listing): new ASINs, variation families and bulk flat-file catalog uploads
 - [Amazon Vendor Central management](https://xpertva.com/services/amazon/vendor-central): purchase orders, chargeback disputes, content and advertising for 1P vendors
 - [Amazon store management](https://xpertva.com/services/amazon-operations): daily store operations, inventory and FBA shipments, cases, pricing and reimbursements
 
@@ -52,7 +53,7 @@ Key facts:
 ## Case studies (figures from the clients' Seller Central reports)
 
 - [An Amazon brand: $9.2 million in sales over 14 months](https://xpertva.com/work/amazon-brand-9-2-million-in-14-months)
-- [A toy brand: Q4 sales up 6.6x year on year](https://xpertva.com/work/toy-brand-amazon-q4-sales-up-6-6x)
+- [A toy brand: Q4 2024 sales at 6.6 times Q1 2024](https://xpertva.com/work/toy-brand-amazon-q4-sales-up-6-6x)
 - [Video: an Amazon seller on working with XpertVA](https://xpertva.com/videos/amazon-seller-video-testimonial): 1 min 32 s client testimonial
 
 ## Guides
@@ -61,6 +62,7 @@ Key facts:
 - [How to hire an Amazon virtual assistant](https://xpertva.com/blog/how-to-choose-the-right-amazon-virtual-assistant-service-in-2026)
 - [How to lower ACoS on Amazon](https://xpertva.com/blog/amazon-ppc-management-in-2026-how-to-lower-acos-and-scale-profitably)
 - [How to optimize an Amazon listing](https://xpertva.com/blog/amazon-listing-optimization-in-2026-how-to-rank-higher-and-convert-more-shoppers)
+- [Amazon's 75-character title limit](https://xpertva.com/blog/amazon-75-character-title-limit)
 - [Amazon account health: how to avoid suspension](https://xpertva.com/blog/why-amazon-account-management-can-make-or-break-your-store-and-how-xpertva-handles-it-for-you)
 - [Virtual assistant cost: offshore VA vs in-house hire](https://xpertva.com/blog/virtual-assistant-cost-in-2026-offshore-va-vs-in-house-hire)
 - [How to get a deactivated Amazon ASIN reinstated](https://xpertva.com/blog/how-to-reinstate-a-deactivated-amazon-asin)

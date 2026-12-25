@@ -19,7 +19,7 @@
 
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/bricolage.woff2') }}" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="{{ asset('assets/fonts/geist.woff2') }}" crossorigin>
-    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=17">
+    <link rel="stylesheet" href="{{ asset('assets/css/site.css') }}?v=18">
 
     @if ($gaId = config('services.google_analytics.id'))
         {{-- Google tag, exactly as Google issued it for this property.
@@ -80,9 +80,10 @@
           "sameAs": [
             "https://www.facebook.com/xpertva",
             "https://www.instagram.com/xpertva/",
-            "https://www.linkedin.com/company/xpertva"
+            "https://www.linkedin.com/company/xpertva",
+            "https://www.youtube.com/@xpertva"
           ],
-          "areaServed": "Worldwide",
+          "areaServed": { "@type": "Country", "name": "United States" },
           "priceRange": "$$",
           "openingHours": "Mo-Fr 09:00-18:00"
         },

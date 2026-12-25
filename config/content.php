@@ -10,7 +10,7 @@
 | the listing post against its service page, and so on. Google had two URLs
 | answering one query and could not tell which to rank.
 |
-| The fix is a clear division of labour. Posts answer the how-to question
+| The fix is a clear division of labor. Posts answer the how-to question
 | and hand the reader on to the service; the service page sells and points
 | back to the post for the background. This file is the single map both
 | sides read, so the link always goes in both directions.
@@ -51,7 +51,7 @@ return [
         ],
         'services.amazon.product-listing' => [
             'label' => 'Amazon product listing services',
-            'pitch' => 'New products or a whole catalogue to add? We create the listings, build the variations and clear every upload error.',
+            'pitch' => 'New products or a whole catalog to add? We create the listings, build the variations and clear every upload error.',
         ],
         'services.amazon.vendor-central' => [
             'label' => 'Amazon Vendor Central management',
@@ -63,7 +63,7 @@ return [
         ],
         'services.amazon-ops' => [
             'label' => 'Amazon store management',
-            'pitch' => 'We run your Amazon store every day: stock, FBA shipments, cases, pricing and reimbursements, handled by an operator who knows your catalogue.',
+            'pitch' => 'We run your Amazon store every day: stock, FBA shipments, cases, pricing and reimbursements, handled by an operator who knows your catalog.',
         ],
         'services.amazon-va' => [
             'label' => 'Amazon virtual assistant services',
@@ -91,8 +91,10 @@ return [
     'post_service' => [
         'amazon-ppc-management-in-2026-how-to-lower-acos-and-scale-profitably' => 'services.amazon.ppc-management',
         'amazon-listing-optimization-in-2026-how-to-rank-higher-and-convert-more-shoppers' => 'services.amazon.listing-optimization',
+        'amazon-75-character-title-limit' => 'services.amazon.listing-optimization',
         // A how-to-list guide is about creating listings, so it supports the product listing page.
         'how-to-list-items-on-amazon-a-step-by-step-guide-for-sellers' => 'services.amazon.product-listing',
+        'how-to-create-an-amazon-variation-family' => 'services.amazon.product-listing',
         'why-amazon-account-management-can-make-or-break-your-store-and-how-xpertva-handles-it-for-you' => 'services.amazon.account-management',
         // Amazon VA cluster (from the keyword brief, 2026-11-25). The service
         // page targets "amazon virtual assistant services"; these three take
@@ -110,6 +112,8 @@ return [
         'how-long-does-it-take-to-build-design-a-website-in-usa' => 'services.web-dev',
         'graphic-designing-service-making-a-name-graphically' => 'services.design',
         'social-media-management-for-ecommerce-brands-a-practical-guide-for-2026' => 'services.marketing',
+        // Google and Facebook ads, not Amazon, so it supports the marketing page.
+        'what-i-learned-about-ppc-management-the-hard-way' => 'services.marketing',
         // Keyword cluster (15 Dec 2026): one post per landing page.
         'how-to-reinstate-a-deactivated-amazon-asin' => 'services.amazon.asin-reinstatement',
         'amazon-store-setup-checklist' => 'services.amazon.store-setup',
@@ -155,14 +159,14 @@ return [
     |
     */
     'page_updated' => [
-        'home'                                 => '2026-12-15',
+        'home'                                 => '2026-12-22',
         'team'                                 => '2026-12-09',
-        'work'                                 => '2026-12-15',
-        'contact'                              => '2026-11-26',
-        'services.index'                       => '2026-11-26',
+        'work'                                 => '2026-12-22',
+        'contact'                              => '2026-12-22',
+        'services.index'                       => '2026-12-22',
         'privacy-policy'                       => '2026-11-23',
-        'services.amazon'                      => '2026-12-15',
-        'services.amazon-va'                   => '2026-11-25',
+        'services.amazon'                      => '2026-12-22',
+        'services.amazon-va'                   => '2026-12-22',
         'services.amazon-ops'                  => '2026-12-15',
         'services.va'                          => '2026-11-25',
         'services.shopify'                     => '2026-11-25',
@@ -173,15 +177,15 @@ return [
         'services.content-branding'            => '2026-11-25',
         'services.mobile-app'                  => '2026-11-25',
         'services.design'                      => '2026-11-25',
-        'services.amazon.listing-optimization' => '2026-11-26',
-        'services.amazon.ppc-management'       => '2026-12-09',
-        'services.amazon.seo-keyword-research' => '2026-11-26',
-        'services.amazon.a-plus-storefront'    => '2026-11-26',
-        'services.amazon.account-management'   => '2026-12-15',
-        'services.amazon.brand-protection'     => '2026-11-26',
-        'services.amazon.asin-reinstatement'   => '2026-12-15',
-        'services.amazon.store-setup'          => '2026-12-15',
-        'services.amazon.product-listing'      => '2026-12-15',
+        'services.amazon.listing-optimization' => '2026-12-22',
+        'services.amazon.ppc-management'       => '2026-12-22',
+        'services.amazon.seo-keyword-research' => '2026-12-22',
+        'services.amazon.a-plus-storefront'    => '2026-12-22',
+        'services.amazon.account-management'   => '2026-12-22',
+        'services.amazon.brand-protection'     => '2026-12-22',
+        'services.amazon.asin-reinstatement'   => '2026-12-22',
+        'services.amazon.store-setup'          => '2026-12-22',
+        'services.amazon.product-listing'      => '2026-12-22',
         'services.amazon.vendor-central'       => '2026-12-15',
     ],
 
@@ -197,6 +201,8 @@ return [
     |
     */
     'seo_titles' => [
+        'how-to-create-an-amazon-variation-family' => 'Amazon Variation Family: Parent and Child Setup',
+        'amazon-75-character-title-limit' => 'Amazon 75-Character Title Limit: What to Change',
         'how-to-reinstate-a-deactivated-amazon-asin' => 'Amazon ASIN Reinstatement: How to Get It Back',
         'amazon-store-setup-checklist' => 'Amazon Store Setup Checklist for New Sellers',
         'amazon-vendor-central-vs-seller-central' => 'Vendor Central vs Seller Central: Which to Use',
@@ -205,7 +211,7 @@ return [
         'how-to-list-products-on-walmart-marketplace' => 'How to List Products on Walmart Marketplace',
         'ebay-store-management-checklist' => 'eBay Store Management Checklist',
         'shopify-store-management-checklist' => 'Shopify Store Management Checklist',
-        'what-i-learned-about-ppc-management-the-hard-way' => 'Amazon PPC Mistakes: What I Learned the Hard Way',
+        'what-i-learned-about-ppc-management-the-hard-way' => 'PPC Management Services: Tasks, Cost, When to Hire',
         'a-4-step-guide-to-merging-listings-on-amazon-parent-child-variations-duplicate-asins' => 'How to Merge Listings on Amazon in 4 Steps',
         'the-ultimate-guide-to-training-your-amazon-virtual-assistant-for-maximum-efficiency' => 'How to Train an Amazon Virtual Assistant',
         'virtual-assistant-cost-in-2026-offshore-va-vs-in-house-hire' => 'Virtual Assistant Cost 2026: Offshore vs In-House',
@@ -234,7 +240,7 @@ return [
     |
     | Only the two people on /team with real portraits. Bios say nothing
     | beyond their role, because nothing else about them has been supplied:
-    | add experience, background and a LinkedIn URL here and the bio page,
+    | add experience, facts and a LinkedIn URL here and the bio page,
     | the byline and the Person schema all pick it up. A null linkedin is
     | simply left out of sameAs.
     |
@@ -248,16 +254,39 @@ return [
             'name'     => 'Ali Zaidi',
             'role'     => 'Chief Executive Officer and founder',
             'photo'    => 'assets/images/alizaidi.jpeg',
-            'linkedin' => null,
+            'linkedin' => 'https://www.linkedin.com/in/ali-zaidi-108135176/',
+            'title'    => 'Ali Zaidi, CEO and Founder of XpertVA',
             // Meta description for the profile page; under 155 characters.
             'meta'     => 'Ali Zaidi founded XpertVA in 2011 in Englishtown, New Jersey, and leads its Amazon, Shopify, Walmart and eBay account management as CEO.',
             'bio'      => [
                 'Ali Zaidi founded XpertVA in 2011 in Englishtown, New Jersey, and leads the company as Chief Executive Officer.',
                 'XpertVA runs marketplace operations for brands selling on Amazon, Shopify, Walmart and eBay: listings, advertising, account health and creative, handled by in-house operators.',
             ],
+            // Facts beside the bio: [label, value]. Only what is confirmed.
+            'facts'    => [
+                ['Role', 'Chief Executive Officer and founder, XpertVA'],
+                ['Company founded', '2011, Englishtown, New Jersey'],
+                ['Marketplaces', 'Amazon, Shopify, Walmart and eBay'],
+            ],
+            // Career history: [role, company, years, one line]. The section is
+            // hidden while this is empty. Take it from Ali or his own profile.
+            'experience' => [],
+            // What clients get from the company he leads (same as /team).
+            'commitments' => [
+                ['Findings before contracts', 'You get the account audit in writing before you commit to anything. If you do not need us yet, we say so.'],
+                ['A named operator', 'One person on your account, with a trained backup who knows it. You have both names.'],
+                ['Nothing resold', 'Listings, advertising, account health and creative are all handled in house.'],
+                ['Reports you can read', 'A weekly note in plain language: what changed, what it cost and what happens next.'],
+            ],
+            'links'    => [
+                ['Amazon account management', 'services.amazon'],
+                ['Amazon PPC management', 'services.amazon.ppc-management'],
+                ['Amazon virtual assistant services', 'services.amazon-va'],
+                ['Case studies and results', 'work'],
+            ],
             'knowsAbout' => ['Amazon Seller Central', 'Amazon PPC', 'Amazon listing optimization', 'eCommerce operations'],
             // Sitemap lastmod for the profile page; change it when the bio changes.
-            'updated'  => '2026-12-09',
+            'updated'  => '2026-12-22',
         ],
         'ebraheem-azhar' => [
             'name'     => 'Ebraheem Azhar',
@@ -287,9 +316,14 @@ return [
         'what-is-the-amazon-forecast-algorithm-a-sellers-guide-to-predicting-demand' => 'ebraheem-azhar',
         'how-to-reinstate-a-deactivated-amazon-asin' => 'ebraheem-azhar',
         'amazon-store-management-checklist' => 'ebraheem-azhar',
+        // Nobody named has reviewed it yet; give it to a person once they have.
+        'amazon-75-character-title-limit' => 'team',
         // PPC and listing posts, and everything else, fall to the default
         'amazon-ppc-management-in-2026-how-to-lower-acos-and-scale-profitably' => 'ali-zaidi',
-        'what-i-learned-about-ppc-management-the-hard-way' => 'ali-zaidi',
+        // Someone else's first-person story, so not credited to Ali. 'team' is
+        // not a person: the page shows "By the XpertVA team" and the schema
+        // names the company.
+        'what-i-learned-about-ppc-management-the-hard-way' => 'team',
         'amazon-listing-optimization-in-2026-how-to-rank-higher-and-convert-more-shoppers' => 'ali-zaidi',
         'how-to-list-items-on-amazon-a-step-by-step-guide-for-sellers' => 'ali-zaidi',
         'a-4-step-guide-to-merging-listings-on-amazon-parent-child-variations-duplicate-asins' => 'ali-zaidi',
@@ -323,7 +357,7 @@ return [
             'related'   => ['services.amazon', 'services.amazon.ppc-management', 'services.amazon.listing-optimization'],
             'cover'     => 'assets/proof/case-year.jpg',
             'headline'  => [
-                ['value' => '$9,226,488', 'label' => 'Ordered product sales, 15 Sep 2024 to 15 Nov 2025'],
+                ['value' => '$9,226,488', 'label' => 'Ordered product sales, Sep 15, 2024 to Nov 15, 2025'],
                 ['value' => '54,039', 'label' => 'Order items in the same period'],
                 ['value' => '+145%', 'label' => 'Units sold, October 2025 vs October 2024'],
             ],
@@ -350,16 +384,16 @@ return [
                 ['Jan to Mar 2024', '$976,715.50', '4,308 order items, 7,355 units', 'assets/case-study-amazon-brand/sales-q1-2024.jpg'],
                 ['Sep 2024', '$658,138.75', '2,186 order items, 3,544 units', 'assets/case-study-amazon-brand/sales-september-2024.jpg'],
                 ['Oct to Dec 2024', '$2,086,577.20', '7,638 order items, 12,585 units', 'assets/case-study-amazon-brand/sales-q4-2024.jpg'],
-                ['15 Sep 2024 to 15 Nov 2025', '$9,226,488.00', '54,039 order items, 85,277 units', 'assets/case-study-amazon-brand/sales-last-quarter-2025.jpg'],
+                ['Sep 15, 2024 to Nov 15, 2025', '$9,226,488.00', '54,039 order items, 85,277 units', 'assets/case-study-amazon-brand/sales-last-quarter-2025.jpg'],
             ],
             'challenge' => [
                 'This was already a large account when our first report was taken: $976,715.50 across January to March 2024, and $288,423.84 in March alone. Demand was not the problem. Shoppers were reaching its listings; the account was not winning enough of the sales.',
                 'In October 2024 it held the featured offer (the Buy Box) on about 30% of its page views, going by Amazon\'s own year-on-year figures. On listings shared with other sellers, that means most shoppers who landed on the page bought from someone else. Traffic was not going to rescue it either: page views in October 2025 were 9% lower than a year earlier. Growth had to come from turning the visits the account already had into orders.',
             ],
             'actions'   => [
-                ['name' => 'Featured offer, ASIN by ASIN', 'desc' => 'We tracked featured offer share for each ASIN and worked out why each one was losing it: price, fulfilment method, stock level or account metrics. Fixes started with the products that carry the most volume.'],
+                ['name' => 'Featured offer, ASIN by ASIN', 'desc' => 'We tracked featured offer share for each ASIN and worked out why each one was losing it: price, fulfillment method, stock level or account metrics. Fixes started with the products that carry the most volume.'],
                 ['name' => 'Priced to win the sale', 'desc' => 'Prices on the volume products were set to win the featured offer rather than to hold the highest price per unit. Between October 2024 and October 2025 the average selling price fell from $171 to $88 while units sold rose 145%.'],
-                ['name' => 'Account health kept clean', 'desc' => 'Order defect, late shipment and cancellation rates were checked every day, because a slip in any of them costs featured offer eligibility across the whole catalogue.'],
+                ['name' => 'Account health kept clean', 'desc' => 'Order defect, late shipment and cancellation rates were checked every day, because a slip in any of them costs featured offer eligibility across the whole catalog.'],
                 ['name' => 'Stock planned for peak', 'desc' => 'FBA inventory was sent in ahead of October to December 2024, the account\'s biggest quarter at $2,086,577.20, so the best sellers stayed in stock when demand was highest.'],
                 ['name' => 'Listings and ads aimed at conversion', 'desc' => 'Listings were rewritten for the searches that convert, and Sponsored Products bids were managed against the account\'s break-even ACoS, so existing traffic turned into more orders instead of more spend.'],
             ],
@@ -367,8 +401,8 @@ return [
             'updated'   => '2026-12-09',
         ],
         'toy-brand-amazon-q4-sales-up-6-6x' => [
-            'title'     => 'Amazon Toy Brand Case Study: Q4 Sales Up 6.6x',
-            'h1'        => 'A toy brand\'s Amazon sales, up 6.6 times in one year\'s peak',
+            'title'     => 'Amazon Toy Brand Case Study: Q4 Sales 6.6x Q1',
+            'h1'        => 'A toy brand\'s Amazon sales: Q4 2024 at 6.6 times Q1',
             'summary'   => 'An Amazon toy brand went from $32,361 in Q1 2024 to $214,036 in Q4 2024. A year later its featured offer share stood at 97.8%, up 96.6 points.',
             'account'   => 'US Amazon toy brand',
             'channel'   => 'Amazon US',
@@ -406,7 +440,7 @@ return [
             'challenge' => null,
             'actions'   => null,
             'published' => '2026-11-26',
-            'updated'   => '2026-11-26',
+            'updated'   => '2026-12-22',
         ],
     ],
 

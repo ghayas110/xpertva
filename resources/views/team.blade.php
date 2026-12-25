@@ -20,7 +20,7 @@
     <x-img class="phead__bg" src="{{ asset('assets/photos/team-workshop.jpg') }}" alt="A working session mapping account priorities across a wall of notes." fetchpriority="high" decoding="async" />
     <div class="wrap">
         <div class="phead__grid">
-            <h1 class="display">Fifteen years of<br>other people's<br>catalogues.</h1>
+            <h1 class="display">Fifteen years of<br>other people's<br>catalogs.</h1>
             <div>
                 <p class="lede">
                     XpertVA started in 2011 in Englishtown, New Jersey, doing the marketplace work
@@ -68,7 +68,7 @@
                 <h2 class="h2 mb-3" data-split-heading>We are an operations<br>company, not an agency.</h2>
                 <p class="body mb-3">
                     Agencies deliver projects and leave. Marketplace selling is not a project. It is a
-                    catalogue that has to be worked every day by somebody who knows where the money leaks.
+                    catalog that has to be worked every day by somebody who knows where the money leaks.
                 </p>
                 <p class="body">
                     So we hire operators rather than account managers, keep every discipline in house,

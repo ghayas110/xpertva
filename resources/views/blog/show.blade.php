@@ -49,9 +49,10 @@
   "articleSection": {!! json_encode($blog->category) !!},
   "datePublished": "{{ $blog->created_at->toIso8601String() }}",
   "dateModified": "{{ $blog->updated_at->toIso8601String() }}",
-  "author": {!! json_encode($author ? \App\Support\Authors::schema($author) : ['@type' => 'Organization', 'name' => 'XpertVA', 'url' => 'https://xpertva.com'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!},
+  "author": {!! json_encode($author ? \App\Support\Authors::schema($author) : ['@type' => 'Organization', '@id' => 'https://xpertva.com/#organization', 'name' => 'XpertVA', 'url' => 'https://xpertva.com'], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!},
   "publisher": {
     "@@type": "Organization",
+    "@@id": "https://xpertva.com/#organization",
     "name": "XpertVA",
     "logo": { "@@type": "ImageObject", "url": "https://xpertva.com/assets/images/logo-xpertva.png" }
   },
@@ -99,6 +100,8 @@
                     <x-img src="{{ asset($author['photo']) }}" alt="" width="40" height="40" sizes="40px" loading="lazy" decoding="async" />
                     <span>By <strong>{{ $author['name'] }}</strong>, {{ $author['role'] }}</span>
                 </a>
+            @elseif (Route::has('team'))
+                <a class="byline mb-2" href="{{ route('team') }}"><span>By the <strong>XpertVA team</strong></span></a>
             @endif
 
             <p class="post__meta">
@@ -116,7 +119,7 @@
     @if ($blog->image)
         <div class="wrap" style="max-width:68rem">
             <div class="photo photo--wide reveal-media">
-                <x-img src="{{ $cover }}" alt="{{ $blog->title }}" fetchpriority="high" decoding="async" />
+                <x-img src="{{ $cover }}" alt="{{ $blog->title }}" fetchpriority="high" decoding="async" sizes="(min-width: 1088px) 1040px, 100vw" />
             </div>
         </div>
     @endif

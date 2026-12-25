@@ -21,7 +21,7 @@
     ],
     "problem": [
       "The brand needed the item name on one of its ASINs changed to a clearer title that listed the pack contents, the flavours and what the product is for.",
-      "Title edits made in Seller Central do not always reach the detail page. When more than one seller contributes data to an ASIN, or Amazon's catalogue holds its own value, the brand owner's edit can be accepted and still not show. A Brand Registry Support case is the direct route."
+      "Title edits made in Seller Central do not always reach the detail page. When more than one seller contributes data to an ASIN, or Amazon's catalog holds its own value, the brand owner's edit can be accepted and still not show. A Brand Registry Support case is the direct route."
     ],
     "filed": [
       "A request to Brand Registry Support to update the item name on the ASIN",
@@ -36,7 +36,7 @@
       ],
       [
         "Check Amazon's title rules",
-        "Keep the title within Amazon's length limit, drop promotional words such as best seller or free shipping, and avoid the special characters Amazon blocks. A title that breaks the rules can be rejected without a clear error."
+        "Keep the title within Amazon's 75-character limit, drop promotional words such as best seller or free shipping, and avoid the special characters Amazon blocks. A title that breaks the rules can be rejected without a clear error."
       ],
       [
         "Open a Brand Registry case",
@@ -50,7 +50,7 @@
     "faqs": [
       [
         "Why will my Amazon title not update?",
-        "Usually because another contributor's data or Amazon's own catalogue data is taking priority over yours, or because the new title breaks a style rule. A brand owner in Brand Registry can ask Brand Registry Support to apply the change directly."
+        "Usually because another contributor's data or Amazon's own catalog data is taking priority over yours, or because the new title breaks a style rule. A brand owner in Brand Registry can ask Brand Registry Support to apply the change directly."
       ],
       [
         "How long does an Amazon title change take?",
@@ -63,7 +63,8 @@
     ],
     "services": [
       "services.amazon.listing-optimization",
-      "services.amazon.account-management"
+      "services.amazon.account-management",
+      "services.amazon.product-listing"
     ],
     "published": "2026-11-26",
     "updated": "2026-11-26"
@@ -92,7 +93,7 @@
       ]
     ],
     "problem": [
-      "Units of one FNSKU had gone missing inside Amazon's fulfilment network. They were neither sellable nor reimbursed.",
+      "Units of one FNSKU had gone missing inside Amazon's fulfillment network. They were neither sellable nor reimbursed.",
       "Amazon reimburses many lost units automatically, but not all of them, and the automatic process can lag well behind the loss. Units that slip through are money the seller never sees unless someone checks the ledger and asks."
     ],
     "filed": [
@@ -125,7 +126,7 @@
     "faqs": [
       [
         "Does Amazon reimburse lost FBA inventory automatically?",
-        "Often, yes. Amazon's reply in this case says it reimburses inventory lost in its fulfilment centres without a request. Automatic reimbursement does not catch everything, which is why the ledger is worth checking."
+        "Often, yes. Amazon's reply in this case says it reimburses inventory lost in its fulfillment centers without a request. Automatic reimbursement does not catch everything, which is why the ledger is worth checking."
       ],
       [
         "How do I check whether Amazon has reimbursed me?",
@@ -192,7 +193,7 @@
     "faqs": [
       [
         "Why are the wrong images showing on my Amazon listing?",
-        "Another seller may have contributed images to the same ASIN, Amazon's catalogue may be holding older images, or the new upload failed a quality check. Brand owners in Brand Registry have the strongest claim to control the images."
+        "Another seller may have contributed images to the same ASIN, Amazon's catalog may be holding older images, or the new upload failed a quality check. Brand owners in Brand Registry have the strongest claim to control the images."
       ],
       [
         "What are Amazon's main image requirements?",
@@ -205,7 +206,8 @@
     ],
     "services": [
       "services.amazon.listing-optimization",
-      "services.amazon.account-management"
+      "services.amazon.account-management",
+      "services.amazon.product-listing"
     ],
     "published": "2026-11-26",
     "updated": "2026-11-26"
@@ -216,7 +218,7 @@
     "category": "Storefront",
     "summary": "A brand's byline was not showing \"Visit the Store\" with a link to its Amazon Store. Amazon Advertiser Support made the change and said the link would connect within 72 hours.",
     "team": "Amazon Advertiser Support",
-    "resolution": "Change made on 16 August 2025, link live within 72 hours",
+    "resolution": "Change made on August 16, 2025, link live within 72 hours",
     "image": "assets/amazon-cases/brand-byline-link-fix.jpg",
     "alt": "Seller Central case titled Other account issues, where Amazon Advertiser Support confirms it fixed the byline so it links to the brand's Store within 72 hours.",
     "stats": [
@@ -231,13 +233,13 @@
     ],
     "problem": [
       "The byline under the product title is supposed to read \"Visit the [Brand] Store\" and link to the brand's Amazon Store. On this brand's listings it was not showing that text, so shoppers had no link from the product to the rest of the range.",
-      "The byline link is free traffic to the Store, and the Store is where shoppers find the rest of the catalogue. Losing it hurts cross-selling and any Sponsored Brands campaigns that send traffic to the Store."
+      "The byline link is free traffic to the Store, and the Store is where shoppers find the rest of the catalog. Losing it hurts cross-selling and any Sponsored Brands campaigns that send traffic to the Store."
     ],
     "filed": [
       "A case with Advertiser Support explaining that the byline text was not showing as \"Visit the [Brand] Store\"",
       "The brand name and Store the byline should point to"
     ],
-    "reply": "Advertiser Support confirmed it had made the necessary changes on Amazon's side on 16 August 2025, and that the byline link would take 72 hours to connect to the Store.",
+    "reply": "Advertiser Support confirmed it had made the necessary changes on Amazon's side on August 16, 2025, and that the byline link would take 72 hours to connect to the Store.",
     "quote": "It will take 72 hours for the byline link to connect to your Store.",
     "steps": [
       [
@@ -422,11 +424,11 @@
     "title": "Removing Negative Seller Feedback on Amazon",
     "h1": "Getting negative seller feedback removed on Amazon",
     "category": "Account health",
-    "summary": "A buyer left seller feedback that broke Amazon's rules. We requested removal, and on 17 November 2025 Amazon confirmed the feedback had been taken down.",
+    "summary": "A buyer left seller feedback that broke Amazon's rules. We requested removal, and on November 17, 2025 Amazon confirmed the feedback had been taken down.",
     "team": "Amazon Selling Partner Support",
-    "resolution": "Feedback removed on 17 November 2025",
+    "resolution": "Feedback removed on November 17, 2025",
     "image": "assets/amazon-cases/negative-feedback-removal-approved.jpg",
-    "alt": "Seller Central case titled Feedback Removal Request, where Amazon confirms the feedback violated its policy and was removed on 17 November 2025.",
+    "alt": "Seller Central case titled Feedback Removal Request, where Amazon confirms the feedback violated its policy and was removed on November 17, 2025.",
     "stats": [
       [
         "Removed",
@@ -450,7 +452,7 @@
     "steps": [
       [
         "Check it against Amazon's rules",
-        "Amazon removes feedback that contains obscene language, personal information, or a product review rather than seller feedback. Feedback about a fulfilment problem on an order Amazon fulfilled is struck through instead."
+        "Amazon removes feedback that contains obscene language, personal information, or a product review rather than seller feedback. Feedback about a fulfillment problem on an order Amazon fulfilled is struck through instead."
       ],
       [
         "Request removal from Feedback Manager",
@@ -557,11 +559,11 @@
     "title": "Amazon Dangerous Goods Capacity Increase Approved",
     "h1": "Raising an Amazon dangerous goods storage limit for aerosols",
     "category": "FBA capacity",
-    "summary": "A seller could not send more stock of an aerosol ASIN because of its dangerous goods storage limit. Amazon approved the increase on 24 September 2025.",
+    "summary": "A seller could not send more stock of an aerosol ASIN because of its dangerous goods storage limit. Amazon approved the increase on September 24, 2025.",
     "team": "Amazon Selling Partner Support",
-    "resolution": "US dangerous goods capacity increase approved on 24 September 2025",
+    "resolution": "US dangerous goods capacity increase approved on September 24, 2025",
     "image": "assets/amazon-cases/dangerous-goods-capacity-increase.jpg",
-    "alt": "Seller Central case where Amazon approves a US dangerous goods aerosol storage capacity increase on 24 September 2025.",
+    "alt": "Seller Central case where Amazon approves a US dangerous goods aerosol storage capacity increase on September 24, 2025.",
     "stats": [
       [
         "Approved",
@@ -603,7 +605,7 @@
     "faqs": [
       [
         "Why does Amazon limit dangerous goods storage?",
-        "Aerosols, flammables and other hazmat products need special storage in Amazon's fulfilment centres, and that space is limited. Amazon caps how much each seller can store."
+        "Aerosols, flammables and other hazmat products need special storage in Amazon's fulfillment centers, and that space is limited. Amazon caps how much each seller can store."
       ],
       [
         "Can I ask Amazon to raise my hazmat storage limit?",

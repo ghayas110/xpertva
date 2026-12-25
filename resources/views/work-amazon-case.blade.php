@@ -71,7 +71,7 @@
                 <div><dt>Service</dt><dd><a class="tlink" href="{{ route($primary['route']) }}">{{ $primary['label'] }}</a></dd></div>
             @endif
             @if (! empty($case['updated']))
-                <div><dt>Updated</dt><dd><time datetime="{{ $case['updated'] }}">{{ \Illuminate\Support\Carbon::parse($case['updated'])->format('j F Y') }}</time></dd></div>
+                <div><dt>Updated</dt><dd><time datetime="{{ $case['updated'] }}">{{ \Illuminate\Support\Carbon::parse($case['updated'])->format('F j, Y') }}</time></dd></div>
             @endif
         </dl>
     </div>

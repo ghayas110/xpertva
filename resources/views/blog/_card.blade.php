@@ -5,7 +5,8 @@
 <article class="post {{ ($lead ?? false) ? 'post--lead' : '' }}" data-anim>
     @if ($post->image)
         <div class="post__media">
-            <x-img src="{{ $cover }}" alt="{{ $post->title }}" loading="lazy" decoding="async" />
+            <x-img src="{{ $cover }}" alt="{{ $post->title }}" loading="lazy" decoding="async"
+                   sizes="{{ ($lead ?? false) ? '(min-width: 900px) 55vw, 100vw' : '(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw' }}" />
         </div>
     @endif
     <div>

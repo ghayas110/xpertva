@@ -26,18 +26,6 @@
   "url": "{{ url('/services/amazon/a-plus-storefront') }}"
 }
 </script>
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@type": "FAQPage",
-  "mainEntity": [
-    { "@@type": "Question", "name": "What is Amazon A+ Content?", "acceptedAnswer": { "@@type": "Answer", "text": "Amazon A+ Content (formerly Enhanced Brand Content or EBC) is a free design feature for Brand Registered sellers that replaces the standard product description with image and text modules, comparison charts, brand story, lifestyle imagery, proven to lift conversion by 5-10%." } },
-    { "@@type": "Question", "name": "What is the difference between A+ Content and Premium A+ Content?", "acceptedAnswer": { "@@type": "Answer", "text": "Standard A+ Content offers seven modules and is free for Brand Registered sellers. Premium A+ Content adds video, interactive comparison charts, hover hotspots, Q&A modules, and a wider layout. It is invitation-based and reserved for top brands." } },
-    { "@@type": "Question", "name": "What is an Amazon Storefront?", "acceptedAnswer": { "@@type": "Answer", "text": "An Amazon Storefront (Brand Store) is a free multi-page website inside Amazon, exclusive to Brand Registered sellers, with custom URL, navigation, video tiles, and shoppable galleries. Storefronts have their own Sponsored Brands ad placement and analytics dashboard." } },
-    { "@@type": "Question", "name": "Do I need Amazon Brand Registry for A+ Content?", "acceptedAnswer": { "@@type": "Answer", "text": "Yes. Both A+ Content and Amazon Storefronts require Amazon Brand Registry, which requires a registered trademark in the country of sale. We help sellers complete Brand Registry as part of A+ Content onboarding." } }
-  ]
-}
-</script>
 @endpush
 
 @section('content')
@@ -55,13 +43,13 @@
         </a>
             <h1 class="display display--sm mb-3">Amazon A+ Content & Storefront Design</h1>
             <p class="lede mb-3">
-                Lift conversion by 5-10% with on-brand Amazon A+ Content, Premium A+, Brand Story modules, and shoppable Storefront pages, designed for Brand Registered sellers.
+                On-brand Amazon A+ Content, Premium A+, Brand Story modules, and shoppable Storefront pages, designed for Brand Registered sellers.
             </p>
             @include('site.updated')
             <div class="callout">
                 <p class="callout__label">Quick answer</p>
                 <p>
-                    <strong>Amazon A+ Content</strong> (formerly EBC) is a free Brand Registry feature that replaces the plain product description with image and text modules. Amazon reports A+ Content lifts conversion by 5-10%. Premium A+ adds video, hotspots, and interactive comparison charts for top-tier brands.
+                    <strong>Amazon A+ Content</strong> (formerly EBC) is a free Brand Registry feature that replaces the plain product description with image and text modules. <a class="tlink" href="https://sell.amazon.com/tools/a-content" target="_blank" rel="noopener">Amazon says</a> basic A+ Content can increase sales by up to 8%, and well-made Premium A+ by up to 20%. Premium A+ adds video, hotspots, and interactive comparison charts for top-tier brands.
                 </p>
             </div>
         <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
@@ -92,12 +80,19 @@
             </div>
             @endforeach
         </div>
+        @if (\Illuminate\Support\Facades\Route::has('services.amazon.vendor-central') && \Illuminate\Support\Facades\Route::has('services.amazon.store-setup'))
+        <p class="body mt-4">
+            Not selling on Amazon yet? Our <a class="tlink" href="{{ route('services.amazon.store-setup') }}">Amazon store setup service</a>
+            covers the account, Brand Registry and first listings that A+ Content needs. If you sell to Amazon Retail as a 1P vendor, see
+            <a class="tlink" href="{{ route('services.amazon.vendor-central') }}">Amazon Vendor Central management</a>.
+        </p>
+        @endif
         </div>
     </section>
 
     @include('site.service-detail', [
     'process' => [
-        ['name' => 'Brand and catalogue review', 'desc' => 'We read your listings, reviews and return reasons to find the questions shoppers ask before they buy, and confirm your Brand Registry status.'],
+        ['name' => 'Brand and catalog review', 'desc' => 'We read your listings, reviews and return reasons to find the questions shoppers ask before they buy, and confirm your Brand Registry status.'],
         ['name' => 'Module plan', 'desc' => 'We decide which A+ modules each ASIN gets, what each image has to prove, and how the Brand Story and Storefront tie the range together.'],
         ['name' => 'Copy and design', 'desc' => 'Copy is written for a phone screen first, then designed to Amazon\'s module sizes. You approve every module before anything is submitted.'],
         ['name' => 'Submit and fix', 'desc' => 'We submit through A+ Content Manager, answer any rejection notes, and resubmit until each module is approved and live.'],
@@ -127,9 +122,9 @@
     <section class="section">
         <div class="wrap" style="max-width:60rem">
         <h2 class="h2 mb-4" data-split-heading>Frequently Asked Questions</h2>
-        <div class="faq">
-            @foreach([
-                ['What is Amazon A+ Content?', 'Amazon A+ Content (formerly EBC) is a free Brand Registry design feature that replaces the standard product description with image and text modules, comparison charts, brand story, lifestyle imagery, proven to lift conversion 5-10%.'],
+        @php
+            $faqs = [
+                ['What is Amazon A+ Content?', 'Amazon A+ Content (formerly EBC) is a free Brand Registry design feature that replaces the standard product description with image and text modules, comparison charts, brand story, and lifestyle imagery. Amazon says basic A+ Content can increase sales by up to 8%.'],
                 ['What is the difference between A+ and Premium A+ Content?', 'A+ Content offers seven modules and is free. Premium A+ Content adds video, interactive comparison charts, hover hotspots, and a wider layout. It is invitation-based and reserved for top brands.'],
                 ['What is an Amazon Storefront?', 'An Amazon Storefront is a free multi-page brand site inside Amazon, exclusive to Brand Registered sellers, with custom URL, navigation, shoppable galleries, video tiles, and its own analytics.'],
                 ['Do I need Amazon Brand Registry?', 'Yes. Both A+ Content and Storefronts require Brand Registry, which requires a registered trademark in the country of sale. We assist with Brand Registry as part of onboarding.'],
@@ -137,7 +132,11 @@
                 ['Can you A/B test A+ Content?', 'Yes, if your brand is eligible for Manage Your Experiments in Seller Central. We test one change at a time, such as a different first module, and keep the version with the higher conversion rate once the result is clear.'],
                 ['Who owns the designs?', 'You do. We hand over the source files for every module and Storefront page, so you can update them later with us or anyone else.'],
                 ['Do you need product samples?', 'Not always. We can design from your existing photography and renders. If the images you have cannot show what the module needs to prove, we tell you what to shoot before starting.'],
-            ] as [$q, $a])
+            ];
+        @endphp
+        @includeIf('site.faq-schema', ['faqs' => $faqs])
+        <div class="faq">
+            @foreach ($faqs as [$q, $a])
             <details>
                 <summary>{{ $q }}</summary>
                 <p>{{ $a }}</p>
@@ -146,6 +145,8 @@
         </div>
         </div>
     </section>
+
+    @includeIf('site.us-sellers')
 
     @include('site.reading')
 

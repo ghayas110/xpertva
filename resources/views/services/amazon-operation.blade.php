@@ -22,7 +22,7 @@
   "name": "Amazon Store Management",
   "serviceType": "Amazon Store Management",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "Day to day Amazon Seller Central operations including inventory planning, FBA shipments, case management, pricing, reimbursement recovery and reporting.",
   "url": "{{ url('/services/amazon-operations') }}"
 }
@@ -33,9 +33,9 @@
 @include('site.service', [
     'title' => 'Amazon Store Management Services',
     'kicker' => 'Amazon operations',
-    'lede'     => 'The unglamorous daily work that decides whether a good catalogue actually earns.',
+    'lede'     => 'The unglamorous daily work that decides whether a good catalog actually earns.',
     'photo'    => 'assets/photos/fulfilment-floor.jpg',
-    'photoAlt' => 'A fulfilment warehouse floor stacked with outbound cartons.',
+    'photoAlt' => 'A fulfillment warehouse floor stacked with outbound cartons.',
     'intro'    => 'Listings and advertising get the attention. Stockouts, stranded inventory, unresolved cases and unclaimed reimbursements are what quietly take the margin. This is the service that covers all of it.',
     'definition' => 'Amazon store management, also called Amazon operations management, is the daily work that keeps an Amazon store profitable: inventory planning, FBA shipments, Seller Support cases, reimbursement claims, pricing and Buy Box monitoring, and profit reporting. XpertVA runs those tasks every working day so stock stays in, cases get closed and fees get recovered.',
     'process' => [
@@ -68,7 +68,7 @@
         ['How do you recover FBA reimbursements?', 'We audit inventory adjustments, returns and fee charges, find items Amazon lost, damaged or overcharged, and file claims with the evidence each one needs.'],
         ['Can you help with stranded or ageing inventory?', 'Yes. We fix the listing problems that strand stock and plan removals or promotions for ageing units before long term storage fees apply.'],
         ['Is this different from Amazon account management?', 'Account management covers listings, advertising and account health. Operations focuses on stock, shipments, cases and money owed. Many clients use both, run by the same operator.'],
-        ['How much does Amazon operations management cost?', 'We quote after a free consultation, in writing, based on the channels, catalogue size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
+        ['How much does Amazon operations management cost?', 'We quote after a free consultation, in writing, based on the channels, catalog size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
     ],
     'capabilities' => [
         ['name' => 'Inventory planning', 'desc' => 'Replenishment forecasting, restock limits, ageing stock and removal orders so you neither run out nor pay long term storage.'],

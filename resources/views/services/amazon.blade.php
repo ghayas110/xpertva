@@ -1,7 +1,7 @@
 @extends('layouts.site')
 
 @section('title', 'Amazon Account Management Services | XpertVA')
-@section('meta_description', 'XpertVA Amazon Seller Central management, listing optimization, PPC advertising, inventory management, BSR improvement, and full account management.')
+@section('meta_description', 'Amazon account management for US brands: listings, PPC, keyword research, A+ content, account health and brand protection, run by one named operator.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
@@ -22,8 +22,8 @@
   "name": "Amazon Seller Central Management",
   "serviceType": "Amazon Marketplace Management",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
-  "description": "Full service Amazon Seller Central management covering listing optimisation, PPC advertising, SEO and keyword research, A+ content and storefront design, account health and brand protection.",
+  "areaServed": { "@@type": "Country", "name": "United States" },
+  "description": "Full service Amazon Seller Central management covering listing optimization, PPC advertising, SEO and keyword research, A+ content and storefront design, account health and brand protection.",
   "url": "{{ url('/services/amazon') }}"
 }
 </script>
@@ -43,7 +43,7 @@
 @section('content')
 
 <section class="phead phead--photo">
-    <x-img class="phead__bg" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}" alt="Long aisles of racked inventory inside a fulfilment warehouse." fetchpriority="high" decoding="async" />
+    <x-img class="phead__bg" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}" alt="Long aisles of racked inventory inside a fulfillment warehouse." fetchpriority="high" decoding="async" />
     <div class="wrap">
         <a class="crumb" href="{{ route('services.index') }}">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
@@ -56,8 +56,8 @@
             <h1 class="display display--sm">Amazon Account Management Services</h1>
             <div>
                 <p class="lede">
-                    Six disciplines inside one Seller Central account, worked by operators who have run
-                    accounts of their own. No reselling to a third agency.
+                    Six disciplines inside one Seller Central account, for US brands selling on Amazon.com,
+                    worked by operators who have run accounts of their own. No reselling to a third agency.
                 </p>
                 @include('site.updated')
                 <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
@@ -78,7 +78,7 @@
         <ul class="stats">
             <li data-anim>
                 <p class="stat__value"><span data-count="9.2" data-decimals="1" data-prefix="$" data-suffix="M">$9.2M</span></p>
-                <p class="stat__label">Ordered product sales on one managed account over 14 months</p>
+                <p class="stat__label">Ordered product sales on one managed US account over 14 months</p>
             </li>
             <li data-anim data-anim-delay="0.08">
                 <p class="stat__value"><span data-count="85277">85,277</span></p>
@@ -111,7 +111,7 @@
 
         <div class="cindex">
             <div>
-                <h2 class="h2 mb-3" data-split-heading>Six disciplines</h2>
+                <h2 class="h2 mb-3" data-split-heading>Six disciplines for brands selling on Amazon.com</h2>
                 <p class="body mb-4">
                     Each one is a service in its own right. Most accounts need four or five of them
                     running at once, which is the reason they sit under one team.
@@ -122,7 +122,7 @@
                             ['listing', 'Listing optimization', 'Titles, bullets, backend keywords and A+ modules written to rank and convert.', 'services.amazon.listing-optimization'],
                             ['ppc',     'PPC management',       'Sponsored Products, Brands, Display and DSP, structured for a target ACoS.', 'services.amazon.ppc-management'],
                             ['seo',     'SEO and keyword research', 'Helium 10, Cerebro and Brand Analytics mapped to the terms that actually sell.', 'services.amazon.seo-keyword-research'],
-                            ['aplus',   'A+ content and storefront', 'Premium A+, Brand Story and shoppable storefronts built around the catalogue.', 'services.amazon.a-plus-storefront'],
+                            ['aplus',   'A+ content and storefront', 'Premium A+, Brand Story and shoppable storefronts built around the catalog.', 'services.amazon.a-plus-storefront'],
                             ['health',  'Account health',   'Cases, suspensions, stranded inventory and FBA reimbursement recovery.', 'services.amazon.account-management'],
                             ['brand',   'Brand protection',     'Hijacker removal, MAP enforcement, counterfeit takedowns and Brand Registry.', 'services.amazon.brand-protection'],
                         ];
@@ -168,7 +168,7 @@
                 ['Coupons and promotions', 'Deal and coupon calendars planned around inventory rather than around Amazon emails.'],
                 ['Infringement reporting', 'IP complaints filed through Brand Registry with the documentation they require.'],
                 ['Business reports', 'A monthly profit view after fees, ads, returns and storage.'],
-                ['MAP enforcement', 'Unauthorised sellers identified, warned and removed on a repeating schedule.'],
+                ['MAP enforcement', 'Unauthorized sellers identified, warned and removed on a repeating schedule.'],
             ] as $item)
                 <div class="caps__item" data-anim>
                     <h3>{{ $item[0] }}</h3>
@@ -229,12 +229,12 @@
         <h2 class="h2 mb-4" data-split-heading>Questions we get asked</h2>
         <div class="faq">
             @foreach ([
-                ['What does an Amazon account manager do?', 'They run the account day to day: optimising listings, managing advertising, watching account health, handling Seller Support cases, planning inventory and protecting the brand from hijackers. The goal is a catalogue that ranks, converts and stays healthy.'],
+                ['What does an Amazon account manager do?', 'They run the account day to day: optimizing listings, managing advertising, watching account health, handling Seller Support cases, planning inventory and protecting the brand from hijackers. The goal is a catalog that ranks, converts and stays healthy.'],
                 ['Is it safe to give you access to Seller Central?', 'Yes. We are added as a secondary user with only the permissions the work needs. You never share your primary login and can remove our access at any time from User Permissions.'],
                 ['Do you work with both FBA and FBM sellers?', 'Yes. We manage FBA shipments, inventory and reimbursements, and merchant fulfilled order handling and shipping settings.'],
-                ['Which marketplaces do you cover?', 'We work across Amazon marketplaces including the US, UK, EU and Canada, and can run the same catalogue in several of them.'],
-                ['Can we hire you for one discipline only?', 'Yes. Each discipline, such as PPC or listing optimisation, is available on its own. Most accounts end up needing several, which is why they sit under one team.'],
-                ['How much does Amazon account management cost?', 'We quote after a free consultation, in writing, based on catalogue size, marketplaces and which disciplines the account needs. You see the scope and the monthly figure before you commit to anything.'],
+                ['Which marketplaces do you cover?', 'We work across Amazon marketplaces including the US, UK, EU and Canada, and can run the same catalog in several of them.'],
+                ['Can we hire you for one discipline only?', 'Yes. Each discipline, such as PPC or listing optimization, is available on its own. Most accounts end up needing several, which is why they sit under one team.'],
+                ['How much does Amazon account management cost?', 'We quote after a free consultation, in writing, based on catalog size, marketplaces and which disciplines the account needs. You see the scope and the monthly figure before you commit to anything.'],
             ] as [$q, $a])
                 <details>
                     <summary>{{ $q }}</summary>
@@ -244,6 +244,8 @@
         </div>
     </div>
 </section>
+
+@includeIf('site.us-sellers')
 
 @include('site.reading')
 

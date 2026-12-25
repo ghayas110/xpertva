@@ -22,7 +22,7 @@
   "name": "Design and Front End Development",
   "serviceType": "UI and UX Design",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "User interface and experience design, design systems, graphic design and front end development for eCommerce brands.",
   "url": "{{ url('/services/design-development') }}"
 }
@@ -69,7 +69,7 @@
         ['Why have the same team design and build?', 'Because the handover between a design agency and a separate developer is where detail usually gets lost. One team means what you approve is what goes live.'],
         ['Do you test designs with real users?', 'Yes, where it is worth it. We use session recordings, funnel data and moderated tests on the flows that carry the most revenue.'],
         ['Can you work with our existing developers?', 'Yes. We can deliver a design system and documented components for your team to build from, or build alongside them.'],
-        ['How much does a design project cost?', 'We quote after a free consultation, in writing, based on the channels, catalogue size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
+        ['How much does a design project cost?', 'We quote after a free consultation, in writing, based on the channels, catalog size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
     ],
     'capabilities' => [
         ['name' => 'Interface design', 'desc' => 'Product, category, cart and checkout screens designed around the decisions a shopper actually has to make.'],

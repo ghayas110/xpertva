@@ -12,6 +12,7 @@
     $faqs         : array of [question, answer] (optional)
     $fitFor       : array of strings, who the service suits (optional)
     $notFitFor    : array of strings, who it does not suit (optional)
+    $evidence     : one real screenshot, see site/evidence.blade.php (optional)
 
   The last four exist because the SEO audit found these pages at 194-251
   words: enough to name the service, not enough to answer anyone deciding
@@ -98,6 +99,10 @@
     </div>
 </section>
 
+@isset($evidence)
+    @includeIf('site.evidence', ['evidence' => $evidence])
+@endisset
+
 @include('site.service-detail')
 
 @isset($related)
@@ -116,6 +121,8 @@
     </div>
 </section>
 @endisset
+
+@includeIf('site.us-sellers')
 
 @include('site.reading')
 

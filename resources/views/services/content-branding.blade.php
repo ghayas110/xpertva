@@ -8,7 +8,7 @@
 <link rel="canonical" href="{{ url('/services/content-branding') }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Content and Branding | XpertVA">
-<meta property="og:description" content="Product photography, copywriting, marketplace creative and brand identity for eCommerce catalogues.">
+<meta property="og:description" content="Product photography, copywriting, marketplace creative and brand identity for eCommerce catalogs.">
 <meta property="og:url" content="{{ url('/services/content-branding') }}">
 <meta property="og:image" content="{{ asset('assets/photos/packaging-kraft.jpg') }}">
 <meta name="twitter:card" content="summary_large_image">
@@ -22,8 +22,8 @@
   "name": "eCommerce Content and Branding",
   "serviceType": "Content and Brand Design",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
-  "description": "Product photography, infographics, copywriting, video, and brand identity work produced for eCommerce catalogues and marketplace listings.",
+  "areaServed": { "@@type": "Country", "name": "United States" },
+  "description": "Product photography, infographics, copywriting, video, and brand identity work produced for eCommerce catalogs and marketplace listings.",
   "url": "{{ url('/services/content-branding') }}"
 }
 </script>
@@ -35,14 +35,14 @@
     'kicker' => 'Content and branding',
     'lede'     => 'On a marketplace, your images are the shop, the salesperson and the packaging. They are worth doing properly.',
     'photo'    => 'assets/photos/packaging-kraft.jpg',
-    'photoAlt' => 'Kraft product packaging laid out ready for catalogue photography.',
-    'intro'    => 'Nine images decide most marketplace purchases. We produce the photography, infographics, copy and video for a whole catalogue, to each channel specification, in one pass.',
-    'definition' => 'eCommerce content and branding services create the images, video, copy and brand identity that sell your products online. That covers listing images and infographics, A+ and storefront assets, product video, titles and bullets, and the logo, palette and packaging rules that keep a whole catalogue looking like one brand.',
+    'photoAlt' => 'Kraft product packaging laid out ready for catalog photography.',
+    'intro'    => 'Nine images decide most marketplace purchases. We produce the photography, infographics, copy and video for a whole catalog, to each channel specification, in one pass.',
+    'definition' => 'eCommerce content and branding services create the images, video, copy and brand identity that sell your products online. That covers listing images and infographics, A+ and storefront assets, product video, titles and bullets, and the logo, palette and packaging rules that keep a whole catalog looking like one brand.',
     'process' => [
         ['name' => 'Brief', 'desc' => 'We collect your products, brand assets, competitors and the questions buyers ask in reviews.'],
         ['name' => 'Concepts', 'desc' => 'You see layouts and copy direction for a first product before we produce the range.'],
         ['name' => 'Production', 'desc' => 'Images, video and copy are produced to each channel\'s specification and your brand rules.'],
-        ['name' => 'Rollout', 'desc' => 'Approved assets are uploaded or handed over, and the standard is applied to the rest of the catalogue.'],
+        ['name' => 'Rollout', 'desc' => 'Approved assets are uploaded or handed over, and the standard is applied to the rest of the catalog.'],
     ],
     'deliverables' => [
         'A written creative brief',
@@ -66,9 +66,9 @@
     'faqs' => [
         ['What makes a good Amazon listing image?', 'A clean main image that meets Amazon\'s rules, then secondary images that answer buyer questions: size, use, materials, what is in the box and how the product compares.'],
         ['Do you write listing copy too?', 'Yes. Titles, bullets and descriptions are written for each channel with keyword coverage built in.'],
-        ['Can you redo a whole catalogue to one standard?', 'Yes. We set the standard on a first product, then roll it out across the range so every listing looks like the same brand.'],
+        ['Can you redo a whole catalog to one standard?', 'Yes. We set the standard on a first product, then roll it out across the range so every listing looks like the same brand.'],
         ['Do you design logos and packaging?', 'Yes. Brand identity covers logo, palette, type and packaging direction, with usage rules so it holds up on marketplaces.'],
-        ['How much does product content cost?', 'We quote after a free consultation, in writing, based on the channels, catalogue size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
+        ['How much does product content cost?', 'We quote after a free consultation, in writing, based on the channels, catalog size and hours the work actually needs. You see the scope and the monthly figure before you commit to anything.'],
     ],
     'capabilities' => [
         ['name' => 'Product photography', 'desc' => 'Pure white hero shots to marketplace specification, plus lifestyle and scale imagery shot to match.'],
@@ -76,7 +76,7 @@
         ['name' => 'Copywriting', 'desc' => 'Titles, bullets and descriptions written for the channel, with keyword coverage built in rather than bolted on.'],
         ['name' => 'Video', 'desc' => 'Short product and lifestyle video for listings, storefronts, paid social and your own store.'],
         ['name' => 'Brand identity', 'desc' => 'Logo, palette, type and packaging direction, with usage rules so it survives contact with a marketplace.'],
-        ['name' => 'Catalogue rollout', 'desc' => 'Whole ranges produced to one standard, so listing one hundred and listing five look like the same brand.'],
+        ['name' => 'Catalog rollout', 'desc' => 'Whole ranges produced to one standard, so listing one hundred and listing five look like the same brand.'],
     ],
     'proof' => [
         ['value' => '500+', 'label' => 'Brands supported since we opened in 2011'],

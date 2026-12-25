@@ -183,7 +183,9 @@ ul,ol{margin:0;padding:0;list-style:none}
   display:flex;flex-direction:column;
   opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s;
 }
-.overlay.is-open{opacity:1;visibility:visible}
+/* visibility flips at once on open: a hidden panel cannot take focus, and
+   the script focuses its first control straight away. */
+.overlay.is-open{opacity:1;visibility:visible;transition:opacity .45s var(--ease),visibility 0s}
 .overlay__bar{display:flex;align-items:center;justify-content:space-between;padding:1.35rem var(--pad);border-bottom:1px solid var(--on-dark-line)}
 .overlay__bar .brand span{color:var(--on-dark)}
 .overlay__bar .brand img{filter:brightness(0) invert(1)}
@@ -560,7 +562,7 @@ a.card:hover{transform:translateY(-4px);border-color:var(--line);box-shadow:var(
 .phead--photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,64,.55),rgba(11,37,64,.92))}
 .phead--photo .wrap{position:relative;z-index:1}
 .phead--photo .lede,.phead--photo .body{color:var(--on-dark-dim)}
-.phead--photo .crumb{color:var(--on-dark-dim)}
+.phead--photo .crumb,.phead--photo .eyebrow{color:var(--on-dark-dim)}
 .phead--photo .btn--ghost{border-color:rgba(244,241,234,.4);color:var(--on-dark)}
 .phead--photo .btn--ghost:hover,.phead--photo .btn--ghost:focus-visible{background:var(--on-dark);color:var(--surface-dark);border-color:var(--on-dark)}
 
@@ -643,6 +645,7 @@ html.lenis,html.lenis body{height:auto}
 .callout strong{color:var(--ink)}
 .phead--photo .callout{background:rgba(244,241,234,.07);border-color:var(--on-dark-line);border-left-color:var(--accent)}
 .phead--photo .callout p{color:var(--on-dark-dim)}
+.phead--photo .callout .callout__label{color:#6FD5CB}
 .phead--photo .callout strong{color:var(--on-dark)}
 
 /* ---------- FAQ accordion ---------- */

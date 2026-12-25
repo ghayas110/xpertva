@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Blog;
+use App\Support\ImageVariants;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\Storage;
@@ -47,6 +48,8 @@ class BlogController extends Controller
         if ($request->hasFile('image')) {
             $imageName = time() . '.' . $request->image->extension();
             $request->image->move(public_path('assets/images/blogs'), $imageName);
+            // Smaller WebP copies for the public pages. Never blocks the save.
+            rescue(fn () => ImageVariants::make(public_path('assets/images/blogs/' . $imageName)));
             $data['image'] = 'blogs/' . $imageName;
         }
 
@@ -87,10 +90,13 @@ class BlogController extends Controller
             // Delete old image if exists
             if ($blog->image && file_exists(public_path('assets/images/' . $blog->image))) {
                 unlink(public_path('assets/images/' . $blog->image));
+                ImageVariants::delete(public_path('assets/images/' . $blog->image));
             }
 
             $imageName = time() . '.' . $request->image->extension();
             $request->image->move(public_path('assets/images/blogs'), $imageName);
+            // Smaller WebP copies for the public pages. Never blocks the save.
+            rescue(fn () => ImageVariants::make(public_path('assets/images/blogs/' . $imageName)));
             $data['image'] = 'blogs/' . $imageName;
         }
 
@@ -108,6 +114,7 @@ class BlogController extends Controller
         
         if ($blog->image && file_exists(public_path('assets/images/' . $blog->image))) {
             unlink(public_path('assets/images/' . $blog->image));
+            ImageVariants::delete(public_path('assets/images/' . $blog->image));
         }
 
         $blog->delete();

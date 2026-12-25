@@ -14,7 +14,7 @@
 --}}
 
 @section('title', 'Amazon Virtual Assistant Services | Hire the Best Amazon VA')
-@section('meta_description', 'Amazon virtual assistant services from XpertVA. Hire a dedicated Amazon VA trained on Seller Central for listings, buyer messages, FBA and cases.')
+@section('meta_description', 'Amazon virtual assistant services for US sellers. Hire a dedicated Amazon VA trained on Seller Central for listings, buyer messages, FBA and cases.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
@@ -35,7 +35,7 @@
   "name": "Amazon Virtual Assistant Services",
   "serviceType": "Amazon Virtual Assistant",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "audience": { "@@type": "BusinessAudience", "audienceType": "Amazon sellers and FBA brands" },
   "description": "Dedicated Amazon virtual assistants trained on Seller Central for listing management, customer service, FBA shipments, inventory, case management and reporting.",
   "url": "{{ url('/services/amazon-virtual-assistant') }}"
@@ -68,8 +68,8 @@
             <h1 class="display display--sm">Amazon Virtual Assistant Services</h1>
             <div>
                 <p class="lede">
-                    A dedicated Amazon virtual assistant who already knows Seller Central, working your
-                    account every business day so you can get back to running the business.
+                    A dedicated Amazon virtual assistant for US sellers: someone who already knows Seller Central
+                    and works your account every business day, so you can get back to running the business.
                 </p>
                 @include('site.updated')
                 <div class="mt-3" style="display:flex;flex-wrap:wrap;gap:.6rem">
@@ -125,9 +125,9 @@
 {{-- What an Amazon VA covers --}}
 <section class="section" style="background:var(--paper-2)">
     <div class="wrap">
-        <h2 class="h2 mb-3" data-split-heading>How an Amazon virtual assistant at XpertVA helps you</h2>
+        <h2 class="h2 mb-3" data-split-heading>How our Amazon virtual assistants help US sellers</h2>
         <p class="body mb-4" style="max-width:62ch">
-            An Amazon virtual assistant keeps the account healthy, the catalogue accurate and buyers answered,
+            An Amazon virtual assistant keeps the account healthy, the catalog accurate and buyers answered,
             which is what lets your listings rank and attract more customers. These are the areas our Amazon
             VAs cover. Most sellers start with three or four and add more as trust builds.
         </p>
@@ -257,6 +257,13 @@
     </div>
 </section>
 
+{{-- A client in their own words --}}
+<section class="section">
+    <div class="wrap">
+        @include('site.video-quote')
+    </div>
+</section>
+
 {{-- How hiring works --}}
 <section class="section">
     <div class="wrap">
@@ -266,7 +273,7 @@
                 ['Free consultation', 'Thirty minutes to go through your account, your marketplaces and the tasks eating your week.'],
                 ['Written scope', 'We write down the tasks, hours, tools, response times and reporting, so both sides know what done looks like.'],
                 ['Matched Amazon VA', 'We assign a dedicated Amazon virtual assistant with experience in your category, plus a backup.'],
-                ['Onboarding', 'Secondary user access is set up, your VA learns your catalogue and processes, and the task list goes live.'],
+                ['Onboarding', 'Secondary user access is set up, your VA learns your catalog and processes, and the task list goes live.'],
                 ['Weekly reporting', 'Every week you get a written summary. Scope changes as the business grows.'],
                 ['Easy to change', 'If your Amazon VA is not the right fit, we replace them. The backup already knows the account.'],
             ] as [$step, $desc])
@@ -293,7 +300,7 @@
             </div>
             <ul class="ticks">
                 <li>The number of hours per week your account needs</li>
-                <li>How many marketplaces and how large the catalogue is</li>
+                <li>How many marketplaces and how large the catalog is</li>
                 <li>Whether you need FBA, FBM or both handled</li>
                 <li>Whether specialist services, such as PPC management, are added</li>
             </ul>
@@ -368,6 +375,8 @@
         </div>
     </div>
 </section>
+
+@includeIf('site.us-sellers')
 
 @include('site.reading')
 

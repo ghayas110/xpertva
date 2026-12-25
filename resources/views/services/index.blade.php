@@ -20,7 +20,7 @@
     <x-img class="phead__bg" src="{{ asset('assets/photos/open-office.jpg') }}" alt="An open plan studio floor with account teams at work." fetchpriority="high" decoding="async" />
     <div class="wrap">
         <div class="phead__grid">
-            <h1 class="display">Everything a<br>catalogue needs.</h1>
+            <h1 class="display">Everything a<br>catalog needs.</h1>
             <div>
                 <p class="lede">
                     Four marketplaces, the advertising on top of them, the creative that fills them
@@ -44,10 +44,10 @@
         <div class="grid grid--2">
             @php
                 $channels = [
-                    ['Amazon', 'Seller Central end to end. Listings, advertising, account health, brand protection and the daily operations underneath.', 'services.amazon', 'assets/photos/warehouse-aisles.jpg', 'Racked inventory aisles inside a fulfilment warehouse.'],
-                    ['Shopify', 'Store builds, theme work, catalogue and the checkout tuning that decides whether traffic pays.', 'services.shopify', 'assets/photos/retail-store.jpg', 'A merchandised retail interior with considered product display.'],
+                    ['Amazon', 'Seller Central end to end. Listings, advertising, account health, brand protection and the daily operations underneath.', 'services.amazon', 'assets/photos/warehouse-aisles.jpg', 'Racked inventory aisles inside a fulfillment warehouse.'],
+                    ['Shopify', 'Store builds, theme work, catalog and the checkout tuning that decides whether traffic pays.', 'services.shopify', 'assets/photos/retail-store.jpg', 'A merchandised retail interior with considered product display.'],
                     ['Walmart', 'Item setup to Walmart specification, WFS, Connect advertising and Buy Box recovery.', 'services.walmart', 'assets/photos/pos-counter.jpg', 'A shop counter with a tablet point of sale system in use.'],
-                    ['eBay', 'Listing volume, store design, Promoted Listings and the daily order and feedback work.', 'services.ebay', 'assets/photos/fulfilment-floor.jpg', 'A fulfilment warehouse floor stacked with outbound cartons.'],
+                    ['eBay', 'Listing volume, store design, Promoted Listings and the daily order and feedback work.', 'services.ebay', 'assets/photos/fulfilment-floor.jpg', 'A fulfillment warehouse floor stacked with outbound cartons.'],
                 ];
             @endphp
             @foreach ($channels as [$name, $desc, $r, $img, $alt])
@@ -68,6 +68,34 @@
     </div>
 </section>
 
+{{-- Every Amazon service by name, so each page is one click from here --}}
+<section class="section" style="padding-top:0">
+    <div class="wrap">
+        <h2 class="h2 mb-3" data-split-heading>Amazon, service by service</h2>
+        <p class="body mb-3">Need one thing fixed or built rather than the whole account run? Start here.</p>
+        <div class="related">
+            @foreach ([
+                ['Amazon store setup', 'services.amazon.store-setup'],
+                ['Amazon product listing', 'services.amazon.product-listing'],
+                ['Amazon listing optimization', 'services.amazon.listing-optimization'],
+                ['Amazon SEO and keyword research', 'services.amazon.seo-keyword-research'],
+                ['Amazon PPC management', 'services.amazon.ppc-management'],
+                ['Amazon A+ Content and Storefront design', 'services.amazon.a-plus-storefront'],
+                ['Amazon account health management', 'services.amazon.account-management'],
+                ['Amazon ASIN reinstatement', 'services.amazon.asin-reinstatement'],
+                ['Amazon brand protection', 'services.amazon.brand-protection'],
+                ['Amazon Vendor Central management', 'services.amazon.vendor-central'],
+            ] as [$label, $routeName])
+                @continue(! \Illuminate\Support\Facades\Route::has($routeName))
+                <a href="{{ route($routeName) }}">
+                    <span>{{ $label }}</span>
+                    @include('site.arrow')
+                </a>
+            @endforeach
+        </div>
+    </div>
+</section>
+
 {{-- Disciplines --}}
 <section class="section" style="background:var(--paper-2)">
     <div class="wrap">
@@ -75,10 +103,10 @@
         <ul class="channels" data-anim>
             @foreach ([
                 ['Amazon virtual assistants', 'A dedicated Amazon VA who already knows Seller Central. Listings, buyer messages, FBA shipments and cases.', 'services.amazon-va'],
-                ['Virtual assistants', 'A trained operator inside your account daily. Catalogue work, buyer messages, orders and reporting.', 'services.va'],
+                ['Virtual assistants', 'A trained operator inside your account daily. Catalog work, buyer messages, orders and reporting.', 'services.va'],
                 ['Amazon store management', 'Inventory, FBA shipments, cases, pricing and reimbursement recovery. The work that protects margin.', 'services.amazon-ops'],
                 ['Marketing solutions', 'Search, paid social, email and marketplace ads planned against blended acquisition cost.', 'services.marketing'],
-                ['Content and branding', 'Photography, infographics, copy and video produced for a whole catalogue in one pass.', 'services.content-branding'],
+                ['Content and branding', 'Photography, infographics, copy and video produced for a whole catalog in one pass.', 'services.content-branding'],
                 ['Web development', 'Shopify, WooCommerce and custom builds with performance and accessibility in the build.', 'services.web-dev'],
                 ['Design and development', 'Interface design and the front end build, done by the same people.', 'services.design'],
                 ['Mobile app development', 'iOS, Android and progressive web apps, shipped to the stores and maintained after.', 'services.mobile-app'],
@@ -106,7 +134,7 @@
             <div>
                 <h2 class="h2 mb-3" data-split-heading>One team, or none of it works</h2>
                 <p class="body mb-3">
-                    Split a catalogue across a listing agency, an ads agency and a freelance designer and
+                    Split a catalog across a listing agency, an ads agency and a freelance designer and
                     you spend your week being the integration layer between them.
                 </p>
                 <ul class="ticks">

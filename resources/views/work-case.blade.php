@@ -60,7 +60,7 @@
             <div><dt>Channel</dt><dd>{{ $study['channel'] }}</dd></div>
             <div><dt>Source</dt><dd>Seller Central sales dashboard</dd></div>
             @if (! empty($study['updated']))
-                <div><dt>Updated</dt><dd><time datetime="{{ $study['updated'] }}">{{ \Illuminate\Support\Carbon::parse($study['updated'])->format('j F Y') }}</time></dd></div>
+                <div><dt>Updated</dt><dd><time datetime="{{ $study['updated'] }}">{{ \Illuminate\Support\Carbon::parse($study['updated'])->format('F j, Y') }}</time></dd></div>
             @endif
         </dl>
     </div>

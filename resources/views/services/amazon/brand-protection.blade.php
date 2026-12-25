@@ -26,19 +26,6 @@
   "url": "{{ url('/services/amazon/brand-protection') }}"
 }
 </script>
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@type": "FAQPage",
-  "mainEntity": [
-    { "@@type": "Question", "name": "What is an Amazon listing hijacker?", "acceptedAnswer": { "@@type": "Answer", "text": "An Amazon hijacker is an unauthorized seller who lists their product on your branded ASIN to win the Buy Box, often selling counterfeit, expired, or used inventory. Hijackers are removed through test buys, IP complaints, cease-and-desist notices, and Brand Registry reports." } },
-    { "@@type": "Question", "name": "How do you remove an Amazon hijacker?", "acceptedAnswer": { "@@type": "Answer", "text": "We perform a test buy to document the violation, file an IP infringement or counterfeit report through Brand Registry, send a cease-and-desist letter, and escalate to Amazon's Counterfeit Crimes Unit if needed. Most hijackers are removed within 24-72 hours." } },
-    { "@@type": "Question", "name": "What is MAP enforcement on Amazon?", "acceptedAnswer": { "@@type": "Answer", "text": "MAP (Minimum Advertised Price) enforcement is the process of monitoring resellers and stopping those who advertise below your floor price. We track price violations daily, send MAP warning letters, and remove repeat-offender resellers through unauthorized-seller policies." } },
-    { "@@type": "Question", "name": "What is Amazon Brand Registry?", "acceptedAnswer": { "@@type": "Answer", "text": "Amazon Brand Registry is a free program for trademarked brands that unlocks A+ Content, Storefronts, brand analytics, automated brand protection, and access to the Report a Violation tool used to remove hijackers, counterfeits, and policy violators." } },
-    { "@@type": "Question", "name": "What are Project Zero and Transparency?", "acceptedAnswer": { "@@type": "Answer", "text": "Project Zero gives qualified brands self-service counterfeit removal authority. Transparency is a unit-level serialization program where every product carries a unique scannable code that Amazon verifies in the FBA fulfillment center, blocking counterfeits before they ship." } }
-  ]
-}
-</script>
 @endpush
 
 @section('content')
@@ -48,7 +35,7 @@
 ])
 
 <section class="phead phead--photo">
-    <x-img class="phead__bg" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}" alt="Long aisles of racked inventory inside a fulfilment warehouse." fetchpriority="high" decoding="async" />
+    <x-img class="phead__bg" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}" alt="Long aisles of racked inventory inside a fulfillment warehouse." fetchpriority="high" decoding="async" />
     <div class="wrap">
             <a class="crumb" href="{{ route('services.amazon') }}">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
@@ -93,6 +80,13 @@
             </div>
             @endforeach
         </div>
+        @if (\Illuminate\Support\Facades\Route::has('services.amazon.vendor-central') && \Illuminate\Support\Facades\Route::has('services.amazon.asin-reinstatement'))
+        <p class="body mt-4">
+            Has a complaint taken down one of your own listings? That is
+            <a class="tlink" href="{{ route('services.amazon.asin-reinstatement') }}">Amazon ASIN reinstatement</a>. Brands that sell to Amazon Retail
+            as a 1P vendor can have the whole account run through <a class="tlink" href="{{ route('services.amazon.vendor-central') }}">Vendor Central management</a>.
+        </p>
+        @endif
         </div>
     </section>
 
@@ -140,8 +134,8 @@
     <section class="section">
         <div class="wrap" style="max-width:60rem">
         <h2 class="h2 mb-4" data-split-heading>Frequently Asked Questions</h2>
-        <div class="faq">
-            @foreach([
+        @php
+            $faqs = [
                 ['What is an Amazon listing hijacker?', 'An unauthorized seller who lists their product on your branded ASIN to win the Buy Box, often selling counterfeit, expired, or used inventory.'],
                 ['How do you remove an Amazon hijacker?', 'Test buy, file an IP/counterfeit report through Brand Registry, send a cease-and-desist letter, and escalate to Amazon\'s Counterfeit Crimes Unit. Most hijackers are removed within 24-72 hours.'],
                 ['What is MAP enforcement on Amazon?', 'Minimum Advertised Price enforcement: monitoring resellers, sending MAP warning letters, and removing repeat-offender resellers through unauthorized-seller policies.'],
@@ -152,7 +146,11 @@
                 ['How long does it take to remove a hijacker?', 'It depends on the evidence. A clear trademark or counterfeit case with a test buy is often resolved within days of filing. Sellers who come back, or cases Amazon rejects the first time, take longer and may need escalation.'],
                 ['Do you monitor my listings after the sellers are removed?', 'Yes. We keep watching every branded ASIN for new sellers and price changes, because removed sellers often return under a new name. You get a monthly report of what we found and what we filed.'],
                 ['How do you find out who a hijacker is?', 'Amazon\'s seller profile page shows each seller\'s business name and address, which is usually enough to send a cease-and-desist letter. A test buy adds the packaging, labels and return address, which often links several seller accounts to the same operator.'],
-            ] as [$q, $a])
+            ];
+        @endphp
+        @includeIf('site.faq-schema', ['faqs' => $faqs])
+        <div class="faq">
+            @foreach ($faqs as [$q, $a])
             <details>
                 <summary>{{ $q }}</summary>
                 <p>{{ $a }}</p>
@@ -161,6 +159,8 @@
         </div>
         </div>
     </section>
+
+    @includeIf('site.us-sellers')
 
     @include('site.reading')
 

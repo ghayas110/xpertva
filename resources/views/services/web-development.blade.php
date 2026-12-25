@@ -22,7 +22,7 @@
   "name": "eCommerce Web Development",
   "serviceType": "Web Development",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "Custom eCommerce website development on Shopify, WooCommerce, WordPress and headless stacks, with performance, accessibility and conversion work included.",
   "url": "{{ url('/services/web-development') }}"
 }
@@ -65,7 +65,7 @@
         'You already have an in-house team and only need a single bug fixed',
     ],
     'faqs' => [
-        ['Which platform should we build on?', 'Shopify suits most stores that want low maintenance. WooCommerce fits teams already on WordPress. A custom or headless build makes sense when the catalogue or integrations outgrow a hosted platform. We recommend one in the scope and explain why.'],
+        ['Which platform should we build on?', 'Shopify suits most stores that want low maintenance. WooCommerce fits teams already on WordPress. A custom or headless build makes sense when the catalog or integrations outgrow a hosted platform. We recommend one in the scope and explain why.'],
         ['Will our search rankings survive a redesign?', 'They should, if old URLs are redirected and content is carried over. We map every existing URL before launch and check for errors afterwards.'],
         ['Do you make sites fast on mobile?', 'Yes. We work to Core Web Vitals using real device data, with image, script and font loading handled in the build rather than added later by a plugin.'],
         ['Can you connect our site to our ERP or logistics provider?', 'Yes. We build integrations with ERP, third party logistics, subscription, tax and CRM systems.'],
@@ -74,9 +74,9 @@
     'capabilities' => [
         ['name' => 'Shopify and Shopify Plus', 'desc' => 'Custom themes and sections, checkout extensions, and B2B or wholesale setups on Plus.'],
         ['name' => 'WooCommerce and WordPress', 'desc' => 'Builds and rescues, including the hosting and caching decisions that keep a WooCommerce store fast.'],
-        ['name' => 'Headless and custom', 'desc' => 'Next.js, Laravel and headless commerce when the catalogue or the integrations outgrow a hosted platform.'],
+        ['name' => 'Headless and custom', 'desc' => 'Next.js, Laravel and headless commerce when the catalog or the integrations outgrow a hosted platform.'],
         ['name' => 'Performance', 'desc' => 'Core Web Vitals work on real device data. Image pipelines, script budgets and font loading rather than a plugin.'],
-        ['name' => 'Accessibility', 'desc' => 'Keyboard paths, contrast, focus states and screen reader labelling checked against WCAG 2.2 AA.'],
+        ['name' => 'Accessibility', 'desc' => 'Keyboard paths, contrast, focus states and screen reader labeling checked against WCAG 2.2 AA.'],
         ['name' => 'Integrations', 'desc' => 'ERP, third party logistics, subscription, tax and CRM connections built to survive their next API change.'],
     ],
     'proof' => [

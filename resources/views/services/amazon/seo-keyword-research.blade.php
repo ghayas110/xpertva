@@ -22,21 +22,9 @@
   "name": "Amazon SEO & Keyword Research",
   "serviceType": "Amazon Search Engine Optimization",
   "provider": { "@@id": "https://xpertva.com/#organization" },
-  "areaServed": "Worldwide",
+  "areaServed": { "@@type": "Country", "name": "United States" },
   "description": "Data-driven Amazon keyword research and SEO services. We map high-volume buyer-intent keywords to your listings, backend search terms, and PPC campaigns to rank higher in Amazon's A10 search algorithm.",
   "url": "{{ url('/services/amazon/seo-keyword-research') }}"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@type": "FAQPage",
-  "mainEntity": [
-    { "@@type": "Question", "name": "What is Amazon SEO?", "acceptedAnswer": { "@@type": "Answer", "text": "Amazon SEO is the practice of optimizing product listings, title, bullets, description, A+ content, images, backend keywords, reviews, and pricing, to rank higher in Amazon's A10 search algorithm and increase organic sales." } },
-    { "@@type": "Question", "name": "How does the Amazon A10 algorithm work?", "acceptedAnswer": { "@@type": "Answer", "text": "The Amazon A10 algorithm ranks products based on relevance (keyword match), conversion rate, sales velocity, organic sales weight, seller authority, click-through rate, and review quality. Internal traffic and direct shopper conversion are weighted more heavily than in the older A9 algorithm." } },
-    { "@@type": "Question", "name": "Which Amazon keyword research tools are best?", "acceptedAnswer": { "@@type": "Answer", "text": "The top Amazon keyword research tools are Helium 10 Cerebro and Magnet, Jungle Scout Keyword Scout, Amazon Brand Analytics Search Query Performance, and DataDive. Brand Analytics is the most authoritative because the data comes directly from Amazon." } },
-    { "@@type": "Question", "name": "How many keywords should an Amazon listing target?", "acceptedAnswer": { "@@type": "Answer", "text": "A well-optimized Amazon listing typically indexes for 200-500 relevant keywords through the title, bullets, description, A+ content, and 250-byte backend search terms field. Focus on 5-10 primary buyer-intent keywords for the title and bullets." } }
-  ]
 }
 </script>
 @endpush
@@ -80,7 +68,7 @@
         <h2 class="h2 mb-3" data-split-heading>Amazon SEO Ranking Factors We Optimize</h2>
         <div class="caps">
             @foreach([
-                ['Keyword Relevance', 'Primary keywords placed in the first 80 characters of the title and the opening of every bullet point.'],
+                ['Keyword Relevance', 'Primary keywords placed early in the title, inside Amazon\'s 75-character limit, and carried into Item Highlights and the bullet points.'],
                 ['Conversion Rate (CVR)', 'Listings rewritten and imaged to lift unit-session percentage, the strongest A10 ranking signal.'],
                 ['Sales Velocity', 'PPC, deals, and external traffic strategies that compound organic sales velocity over 7- and 30-day windows.'],
                 ['Organic Sales Weight', 'Keyword rank pushed by attributing more sales to organic, not paid, through stronger listings and review velocity.'],
@@ -141,8 +129,8 @@
     <section class="section">
         <div class="wrap" style="max-width:60rem">
         <h2 class="h2 mb-4" data-split-heading>Frequently Asked Questions</h2>
-        <div class="faq">
-            @foreach([
+        @php
+            $faqs = [
                 ['What is Amazon SEO?', 'Amazon SEO is the practice of optimizing product listings, title, bullets, description, A+ content, images, backend keywords, reviews, and pricing, to rank higher in Amazon\'s A10 algorithm and increase organic sales.'],
                 ['How does the Amazon A10 algorithm work?', 'A10 ranks products by relevance, conversion rate, sales velocity, organic sales weight, seller authority, CTR, and review quality. Internal traffic and shopper conversion are weighted more heavily than in the older A9 algorithm.'],
                 ['Which Amazon keyword research tools are best?', 'Helium 10 Cerebro/Magnet, Jungle Scout Keyword Scout, Amazon Brand Analytics Search Query Performance, and DataDive. Brand Analytics is the most authoritative since it comes directly from Amazon.'],
@@ -150,7 +138,11 @@
                 ['How long does Amazon SEO take to work?', 'Indexing for new terms usually shows within days of publishing. Rank movement on competitive terms takes longer, often several weeks, because it depends on sales velocity and conversion as well as relevance.'],
                 ['Is Amazon SEO the same as Google SEO?', 'No. Amazon ranks products mainly on relevance and on how well they sell for a search term, so conversion and sales velocity matter far more than links. Google ranks pages on relevance, quality and links from other sites.'],
                 ['Do you use backend search terms?', 'Yes. The backend field holds terms that do not fit naturally in the copy, such as synonyms, common misspellings and Spanish terms on Amazon US, kept within Amazon\'s byte limit and with no repeats from the title.'],
-            ] as [$q, $a])
+            ];
+        @endphp
+        @includeIf('site.faq-schema', ['faqs' => $faqs])
+        <div class="faq">
+            @foreach ($faqs as [$q, $a])
             <details>
                 <summary>{{ $q }}</summary>
                 <p>{{ $a }}</p>
@@ -159,6 +151,8 @@
         </div>
         </div>
     </section>
+
+    @includeIf('site.us-sellers')
 
     @include('site.reading')
 

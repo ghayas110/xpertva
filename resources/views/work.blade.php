@@ -1,14 +1,14 @@
 @extends('layouts.site')
 
 @section('title', 'eCommerce Case Studies and Results | XpertVA')
-@section('meta_description', 'XpertVA case studies: $9.2M in Amazon sales, 6x revenue growth, and proven eCommerce success stories across Amazon, Shopify, and Walmart.')
+@section('meta_description', 'XpertVA case studies from Amazon seller accounts: $9.2M in sales over 14 months, reinstated ASINs, a restored Buy Box and FBA reimbursements.')
 @section('head_tone', 'site-head--on-dark')
 
 @push('head')
 <link rel="canonical" href="{{ url('/work') }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Work | XpertVA">
-<meta property="og:description" content="Real Seller Central reports and catalogue work from managed XpertVA client accounts.">
+<meta property="og:description" content="Real Seller Central reports and catalog work from managed XpertVA client accounts.">
 <meta property="og:url" content="{{ url('/work') }}">
 <meta property="og:image" content="{{ asset('assets/proof/case-year.jpg') }}">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
 @section('content')
 
 <section class="phead phead--photo">
-    <x-img class="phead__bg" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}" alt="Long aisles of racked inventory inside a fulfilment warehouse." fetchpriority="high" decoding="async" />
+    <x-img class="phead__bg" src="{{ asset('assets/photos/warehouse-aisles.jpg') }}" alt="Long aisles of racked inventory inside a fulfillment warehouse." fetchpriority="high" decoding="async" />
     <div class="wrap">
         <div class="phead__grid">
             <p class="eyebrow">Work</p>
@@ -27,6 +27,12 @@
                     Screenshots from live client accounts, not mockups. Brand names are removed
                     because most of these accounts are still trading.
                 </p>
+                <div class="mt-3">
+                    <button type="button" class="btn btn--primary" data-open="consult">
+                        Book a consultation
+                        @include('site.arrow')
+                    </button>
+                </div>
             </div>
         </div>
     </div>
@@ -70,7 +76,7 @@
                     [
                         'img'    => 'assets/proof/case-year.jpg',
                         'figure' => '$9,226,488.00',
-                        'title'  => 'Fourteen months on one managed account',
+                        'title'  => 'Fourteen months on one managed US account',
                         'body'   => '54,039 order items and 85,277 units between September 2024 and November 2025, with units ordered climbing steadily across the period.',
                         'alt'    => 'Amazon Seller Central sales dashboard showing 9,226,488 dollars in ordered product sales and a rising units ordered trend from September 2024 to November 2025.',
                     ],
@@ -106,7 +112,7 @@
     </div>
 </section>
 
-{{-- Filterable catalogue of day to day work --}}
+{{-- Filterable catalog of day to day work --}}
 <section class="section" style="background:var(--paper-2)">
     <div class="wrap">
         <h2 class="h2 mb-3" data-split-heading>The daily record</h2>
@@ -139,11 +145,11 @@
         ['title' => 'Chandelier Lift System', 'cat' => 'Infographics', 'img' => 'images/chandelier-lift-system.jpg', 'desc' => 'Infographics integration.', 'ar' => 1.0],
 
         // A TO Z CLAIM
-        ['title' => 'A to Z Claim Success', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-1.jpg', 'desc' => 'Claim dispute resolution', 'ar' => 0.256],
-        ['title' => 'A to Z Claim Success', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-2.jpg', 'desc' => 'Claim dispute resolution', 'ar' => 0.26],
-        ['title' => 'A to Z Claim Success', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-3.jpg', 'desc' => 'Claim dispute resolution', 'ar' => 0.16],
-        ['title' => 'A to Z Claim Success', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-4.jpg', 'desc' => 'Claim dispute resolution', 'ar' => 0.35],
-        ['title' => 'A to Z Claim Success', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-5.jpg', 'desc' => 'Claim dispute resolution', 'ar' => 0.175],
+        ['title' => 'A-to-Z decision reversed: $82.07 order', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-1.jpg', 'desc' => 'Amazon reversed its decision, removed the ODR impact and agreed to reimburse the refund', 'ar' => 0.256],
+        ['title' => 'A-to-Z decision reversed: $83.20 order', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-2.jpg', 'desc' => 'Amazon reversed its decision, removed the ODR impact and agreed to reimburse the refund', 'ar' => 0.26],
+        ['title' => 'A-to-Z claim withdrawn', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-3.jpg', 'desc' => 'Claim closed with no Order Defect Rate impact', 'ar' => 0.16],
+        ['title' => 'Two A-to-Z claims closed', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-4.jpg', 'desc' => 'One refunded, one denied, neither with an Order Defect Rate impact', 'ar' => 0.35],
+        ['title' => 'A-to-Z claim closed after a refund', 'cat' => 'A to Z Claim', 'img' => 'a-to-z-claims/a-to-z-claim-granted-odr-reversed-5.jpg', 'desc' => 'Claim closed with no Order Defect Rate impact', 'ar' => 0.175],
 
         // ACCOUNT HEALTH
         ['title' => 'Account Health Safety', 'cat' => 'Account Health', 'img' => 'account-health/amazon-account-health-dashboard.jpg', 'desc' => 'Seller Central dashboard with every policy healthy', 'ar' => 0.497],
@@ -163,53 +169,53 @@
         ['title' => 'Keyword Optimization', 'cat' => 'Keyword Research', 'img' => 'keyword-research/amazon-keyword-research-competitor-matrix.jpg', 'desc' => 'Competitor keyword matrix with search volumes', 'ar' => 0.412],
 
         // LISTING ISSUES
-        ['title' => 'Listing Fix', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-1.jpg', 'desc' => 'Stranded inventory fixed', 'ar' => 0.387],
-        ['title' => 'Listing Fix', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-2.jpg', 'desc' => 'Category approvals', 'ar' => 0.52],
-        ['title' => 'Listing Fix', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-3.jpg', 'desc' => 'Suppressed listing active', 'ar' => 0.554],
-        ['title' => 'Listing Fix', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-4.jpg', 'desc' => 'Error 5665 / 8541 resolution', 'ar' => 0.628],
+        ['title' => 'Error 8541: conflicting brand name', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-1.jpg', 'desc' => 'Listing blocked because the brand name did not match the Amazon catalog', 'ar' => 0.387],
+        ['title' => 'Variation error on two colors', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-2.jpg', 'desc' => 'Child SKUs rejected because their product IDs matched no ASIN', 'ar' => 0.52],
+        ['title' => 'Error 8572: product ID mismatch', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-3.jpg', 'desc' => 'Amazon asking for a GS1 certificate or a letter from the brand', 'ar' => 0.554],
+        ['title' => 'UPC not matching brand records', 'cat' => 'Listing Issues', 'img' => 'listing-issues/amazon-listing-issue-resolved-4.jpg', 'desc' => 'Product ID rejected on a new electrical outlet listing', 'ar' => 0.628],
 
         // LISTING OPTIMIZATION
-        ['title' => 'Listing Rank Boost', 'cat' => 'Listing Optimization', 'img' => 'listing-optimization/amazon-listing-quality-score-analysis.jpg', 'desc' => 'Listing Quality Score analysis scoring 10 of 10', 'ar' => 0.355],
+        ['title' => 'Listing quality score: 10 of 10', 'cat' => 'Listing Optimization', 'img' => 'listing-optimization/amazon-listing-quality-score-analysis.jpg', 'desc' => 'Listing Quality Score analysis with every copy and image check passed', 'ar' => 0.355],
 
         // MAP ENFORCEMENT
         ['title' => 'Pricing Control', 'cat' => 'MAP Enforcement', 'img' => 'map-enforcement/map-enforcement-violation-tracker.png', 'desc' => 'MAP violation tracker across monitored resellers', 'ar' => 0.573],
 
         // PPC OPTIMIZATION
-        ['title' => 'PPC ACOS Drop', 'cat' => 'Amazon PPC Optimization', 'img' => 'ppc-management/amazon-ppc-campaign-performance.jpg', 'desc' => 'Sponsored Products spend and sales trend', 'ar' => 0.492],
-        ['title' => 'PPC Sales Boost', 'cat' => 'Amazon PPC Optimization', 'img' => 'ppc-management/amazon-ppc-campaign-manager-dashboard.jpg', 'desc' => 'Amazon Ads campaign manager performance dashboard', 'ar' => 0.492],
+        ['title' => 'Ad account at 12.54% ACoS', 'cat' => 'Amazon PPC Optimization', 'img' => 'ppc-management/amazon-ppc-campaign-performance.jpg', 'desc' => 'Amazon Ads: $8,350.53 spend and $66,607.71 sales, September to November 2025', 'ar' => 0.492],
+        ['title' => 'Ad account with $433,865 in ad sales', 'cat' => 'Amazon PPC Optimization', 'img' => 'ppc-management/amazon-ppc-campaign-manager-dashboard.jpg', 'desc' => 'Amazon Ads: $31,068.90 spend and 2,350 orders, September to November 2025', 'ar' => 0.492],
 
         // A+ PREMIUM
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-2.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-3.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
+        ['title' => 'A+ for a pop-out wall outlet', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-2.jpg', 'desc' => 'A+ Content modules for an electrical outlet listing', 'ar' => 1.8],
+        ['title' => 'A+ for LED filament bulbs', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-3.jpg', 'desc' => 'A+ Content modules for a light bulb listing', 'ar' => 1.8],
         ['title' => 'A+ Content Build', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-ceiling-fan.jpg', 'desc' => 'A+ modules for a smart ceiling fan listing', 'ar' => 1.8],
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-4.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-5.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-6.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-7.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
-        ['title' => 'A+ Module Design', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-8.jpg', 'desc' => 'Brand registry EBC', 'ar' => 1.8],
+        ['title' => 'A+ for a 52-inch ceiling fan', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-4.jpg', 'desc' => 'A+ Content modules for a smart ceiling fan listing', 'ar' => 1.8],
+        ['title' => 'A+ for a rechargeable table lamp', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-5.jpg', 'desc' => 'A+ Content modules for a cordless lamp listing', 'ar' => 1.8],
+        ['title' => 'A+ for a slim LED downlight', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-6.jpg', 'desc' => 'A+ Content modules for a round ceiling light listing', 'ar' => 1.8],
+        ['title' => 'A+ for an LED bi-pin lamp', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-7.jpg', 'desc' => 'A+ Content modules for a replacement lamp listing', 'ar' => 1.8],
+        ['title' => 'A+ for a pendant light socket', 'cat' => 'A+ Premium', 'img' => 'a-plus-content/amazon-a-plus-content-module-8.jpg', 'desc' => 'A+ Content modules for a pendant socket listing', 'ar' => 1.8],
 
         // STOREFRONT
         ['title' => 'Storefront Build', 'cat' => 'Storefront Creation', 'img' => 'storefront/amazon-brand-storefront-nitrile-gloves.jpg', 'desc' => 'Amazon Brand Store built for a nitrile glove range', 'ar' => 1.8],
         ['title' => 'Storefront Design', 'cat' => 'Storefront Creation', 'img' => 'storefront/amazon-brand-storefront-design.jpg', 'desc' => 'Multi-page Amazon Brand Store layout', 'ar' => 1.8],
 
         // COUPON & PROMO
-        ['title' => 'Promo Success', 'cat' => 'Coupon & Promotion', 'img' => 'coupon-promotions/amazon-coupon-setup.png', 'desc' => 'Sales velocity increment', 'ar' => 0.437],
-        ['title' => 'Promo Success', 'cat' => 'Coupon & Promotion', 'img' => 'coupon-promotions/amazon-running-coupon.png', 'desc' => 'Velocity campaign', 'ar' => 0.461],
+        ['title' => 'Coupon history by product', 'cat' => 'Coupon & Promotion', 'img' => 'coupon-promotions/amazon-coupon-setup.png', 'desc' => 'Past coupons with clips, redemptions and sales', 'ar' => 0.437],
+        ['title' => 'A live 20% off coupon', 'cat' => 'Coupon & Promotion', 'img' => 'coupon-promotions/amazon-running-coupon.png', 'desc' => 'Coupon settings, budget and redemptions in Seller Central', 'ar' => 0.461],
 
         // REIMBURSEMENT
         ['title' => 'Label Refunds', 'cat' => 'Reimbursement', 'img' => 'reimbursement/fba-shipping-label-reimbursement.jpg', 'desc' => 'Unused FBA shipping labels reimbursed', 'ar' => 0.34],
-        ['title' => 'FBA Reimbursement', 'cat' => 'Reimbursement', 'img' => 'reimbursement/fba-reimbursement-approved-2.jpg', 'desc' => 'Lost inventory recovered', 'ar' => 0.348],
-        ['title' => 'FBA Reimbursement', 'cat' => 'Reimbursement', 'img' => 'reimbursement/fba-reimbursement-approved-3.jpg', 'desc' => 'Lost inventory recovered', 'ar' => 0.228],
+        ['title' => 'Lost FBA units reimbursed', 'cat' => 'Reimbursement', 'img' => 'reimbursement/fba-reimbursement-approved-2.jpg', 'desc' => 'Amazon confirming reimbursement for lost units', 'ar' => 0.348],
+        ['title' => 'FBA fees refunded after re-measuring', 'cat' => 'Reimbursement', 'img' => 'reimbursement/fba-reimbursement-approved-3.jpg', 'desc' => 'Amazon correcting the product dimensions and refunding fees', 'ar' => 0.228],
 
         // SUCCESS STORIES
-        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-march-2024.jpg', 'desc' => 'Yearly growth metrics', 'ar' => 0.506],
-        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-last-quarter-2025.jpg', 'desc' => 'Quarterly progress', 'ar' => 0.5],
-        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-q1-2024.jpg', 'desc' => 'Sales explosion', 'ar' => 0.506],
-        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-q4-2024.jpg', 'desc' => 'Peak season review', 'ar' => 0.509],
-        ['title' => 'Amazon Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-september-2024.jpg', 'desc' => 'Constant momentum', 'ar' => 0.505],
+        ['title' => 'Amazon brand sales, March 2024', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-march-2024.jpg', 'desc' => '$288,423.84 in ordered product sales', 'ar' => 0.506],
+        ['title' => 'Amazon brand sales, Sep 2024 to Nov 2025', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-last-quarter-2025.jpg', 'desc' => '$9,226,488.00 in ordered product sales', 'ar' => 0.5],
+        ['title' => 'Amazon brand sales, Q1 2024', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-q1-2024.jpg', 'desc' => '$976,715.50 in ordered product sales', 'ar' => 0.506],
+        ['title' => 'Amazon brand sales, Q4 2024', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-q4-2024.jpg', 'desc' => '$2,086,577.20 in ordered product sales', 'ar' => 0.509],
+        ['title' => 'Amazon brand sales, September 2024', 'cat' => 'Success Stories', 'img' => 'case-study-amazon-brand/sales-september-2024.jpg', 'desc' => '$658,138.75 in ordered product sales', 'ar' => 0.505],
 
-        ['title' => 'Toy Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-toy-brand/sales-q1-2024.png', 'desc' => 'Bestseller rankings', 'ar' => 0.556],
-        ['title' => 'Toy Brand Growth', 'cat' => 'Success Stories', 'img' => 'case-study-toy-brand/sales-q4-2024.png', 'desc' => 'Holiday rush sales', 'ar' => 0.555],
+        ['title' => 'Toy brand sales, Q1 2024', 'cat' => 'Success Stories', 'img' => 'case-study-toy-brand/sales-q1-2024.png', 'desc' => '$32,361.37 in ordered product sales', 'ar' => 0.556],
+        ['title' => 'Toy brand sales, Q4 2024', 'cat' => 'Success Stories', 'img' => 'case-study-toy-brand/sales-q4-2024.png', 'desc' => '$214,036.28 in ordered product sales', 'ar' => 0.555],
         ];
         @endphp
 
